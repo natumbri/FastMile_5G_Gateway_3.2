@@ -1,0 +1,16 @@
+Package: libcjson
+Version: 1.7.15-3
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/cjson-1.7.15/cjson
+SourceName: libcjson
+License: MIT
+LicenseFiles: LICENSE
+Section: libs
+SourceDateEpoch: 1642399839
+CPE-ID: cpe:/a:cjson_project:cjson
+Maintainer: Karl Palsson <karlp@etactica.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 14539
+Description:  Ultralightweight JSON parser in ANSI C.
+ cJSON aims to be the dumbest possible parser that you can get your
+ job done with. It's a single file of C, and a single header file.

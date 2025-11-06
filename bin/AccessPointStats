@@ -1,0 +1,45 @@
+#!/bin/bash
+#P1: property
+#echo "\"$1\":\"\""
+
+fct_get_one_object()
+{
+	#P1: property
+	#P2: data path
+	local i line key value
+	cfgcli -G $2 2>/dev/null |tail -n +3 >/tmp/GetOneProperty_tmp
+	i=0
+	if [ ${start_property} -eq 1 ];then
+	  output="${output} {"
+	else
+	  output="${output}, {"
+  fi
+
+  while read line 
+  do
+    line=$(echo $line)
+    [ "R${line}" = "R" ] && continue
+    key=$(echo "$line" | awk '{print $1}')
+    value=$(echo "$line" | awk -F= '{print $2}')
+    value=$(echo $value)
+    if [ $i -eq 0 ];then
+      output="${output} \"${key}\":\"$value\""
+    else
+      output="$output, \"${key}\":\"$value\""
+    fi
+    i=$(( $i  + 1 ))
+  done </tmp/GetOneProperty_tmp
+	output="${output} }"
+#	fct_output 0 "" "$output"
+}
+
+###############main###################
+output="\"$1\":["
+start_property=1
+for (( i = 1; i <= 2 ; i ++ )) 
+do
+	fct_get_one_object $1 InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.AccessPoint.${i}.X_ALU-COM_AccessPointStats.
+	start_property=0
+done	
+output="${output} ]"
+echo "${output}"

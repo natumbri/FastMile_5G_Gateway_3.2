@@ -1,0 +1,4 @@
+/etc/init.d/libmodem_afe_service
+/usr/include/modem_afe_ctrl.h
+/usr/lib/libmodemafectrl.so
+/usr/bin/libmodem-afe-ctrl-server-bin

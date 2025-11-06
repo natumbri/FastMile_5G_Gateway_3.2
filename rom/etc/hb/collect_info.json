@@ -1,0 +1,226 @@
+{
+      "CollectInfoList": [
+          {
+              "Type": "Command",
+              "Name": "COLOR=N d 1",
+              "ArchiveFile": "general.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "Command",
+              "Name": "COLOR=N d 6",
+              "ArchiveFile": "netifd.log",
+              "FileType": "NetLog"
+          },
+          {
+              "Type": "Command",
+              "Name": "df -h ",
+              "ArchiveFile": "df_info",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "Command",
+              "Name": "free",
+              "ArchiveFile": "free_info",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "Command",
+              "Name": "ps -efH",
+              "ArchiveFile": "ps_info",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "Command",
+              "Name": "COLOR=N d 4",
+              "ArchiveFile": "meminfo",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "Command",
+              "Name": "iptables-save",
+              "ArchiveFile": "iptables.log",
+              "FileType": "NetLog"
+          },
+          {
+              "Type": "Command",
+              "Name": "ip6tables-save",
+              "ArchiveFile": "ip6tables.log",
+              "FileType": "NetLog"
+          },
+          {
+              "Type": "Command",
+              "Name": "syscfg show",
+              "ArchiveFile": "syscfg.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/sys/kernel/debug/ipc_logging/ep-pcie-short/log",
+              "ArchiveFile": "pcie.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/lowSeverity",
+              "ArchiveFile": "lowSeverity",
+              "FileType": "OSLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/lowSeverity.1",
+              "ArchiveFile": "lowSeverity.1",
+              "FileType": "OSLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/os/highSeverity",
+              "ArchiveFile": "highSeverity",
+              "FileType": "OSLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/os/highSeverity.1",
+              "ArchiveFile": "highSeverity.1",
+              "FileType": "OSLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/os/local7",
+              "ArchiveFile": "local7",
+              "FileType": "WebLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/os/local7.1",
+              "ArchiveFile": "local7.1",
+              "FileType": "WebLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/watchdog.log",
+              "ArchiveFile": "watchdog.log",
+              "FileType": "WDLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/proc/bt.log",
+              "ArchiveFile": "bt.log",
+              "FileType": "BTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/configs/uptime",
+              "ArchiveFile": "uptime",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/configs/date.conf",
+              "ArchiveFile": "date.conf",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/tmp/platform.log",
+              "ArchiveFile": "platform.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/tmp/pcd.log",
+              "ArchiveFile": "pcd.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/tmp/init_script.log",
+              "ArchiveFile": "init_script.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/tmp/xlat.log",
+              "ArchiveFile": "xlat.log",
+              "FileType": "NetLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/proc/meminfo",
+              "ArchiveFile": "meminfo_proc.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/configs/reset_counter",
+              "ArchiveFile": "reset_counter.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/configs/reboot_history",
+              "ArchiveFile": "reboot_history.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/configs/wd_reset_counter",
+              "ArchiveFile": "wd_reset_counter.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/configs/wd_reset_history",
+              "ArchiveFile": "wd_reset_history.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/configs/SWMState",
+              "ArchiveFile": "SWMState.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/configs/ModemSWMState",
+              "ArchiveFile": "ModemSWMState.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/tmp/RebootCounter",
+              "ArchiveFile": "RebootCounter.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/root/.ash_history",
+              "ArchiveFile": "CommandHistory.log",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/local6",
+              "ArchiveFile": "local6",
+              "FileType": "AppLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/log/local6.1",
+              "ArchiveFile": "local6.1",
+              "FileType": "AppLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/tmp/RANDOM_NBR",
+              "ArchiveFile": "RANDOM_NBR",
+              "FileType": "PLTLog"
+          },
+          {
+              "Type": "File",
+              "Name": "/proc/mounts",
+              "ArchiveFile": "mounts",
+              "FileType": "PLTLog"
+          }
+      ]
+}    

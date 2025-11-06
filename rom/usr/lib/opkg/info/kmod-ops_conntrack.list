@@ -1,0 +1,3 @@
+/lib/modules/5.4.179/ops_conntrack.ko
+/etc/modules.d/60-ops_conntrack
+/etc/modules-boot.d/60-ops_conntrack

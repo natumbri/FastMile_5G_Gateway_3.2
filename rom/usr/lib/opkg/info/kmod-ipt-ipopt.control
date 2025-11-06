@@ -1,0 +1,23 @@
+Package: kmod-ipt-ipopt
+Version: 5.4.179-1
+Depends: kernel (=5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core
+Source: package/kernel/linux
+SourceName: kmod-ipt-ipopt
+License: GPL-2.0
+Section: kernel
+SourceDateEpoch: 1651899105
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 8883
+Description:  Netfilter (IPv4) modules for matching/changing IP packet options
+ Includes:
+ - CLASSIFY
+ - dscp/DSCP
+ - ecn/ECN
+ - hl/HL
+ - length
+ - mark/MARK
+ - statistic
+ - tcpmss
+ - time
+ - ttl/TTL
+ - unclean

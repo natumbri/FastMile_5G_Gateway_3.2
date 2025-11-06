@@ -1,0 +1,31 @@
+#!/bin/sh /etc/rc.common
+
+USE_PROCD=1
+
+START=53
+
+NAME=lppe_service
+PROG=/usr/bin/lppe_service
+
+start_service() {
+	echo "start lppe_service"
+	procd_open_instance
+	procd_set_param command /usr/bin/lppe_service
+	procd_set_param respawn
+	# forward stdout and stderr of the command to logd
+	procd_set_param stdout 1
+	procd_set_param stderr 1
+	procd_close_instance
+}
+
+reload_service() {
+	echo "reload lppe_service"
+	stop
+	start
+}
+
+#start_service() {
+#	echo "start lppe_service"
+#	/usr/bin/lppe_service &
+#}
+

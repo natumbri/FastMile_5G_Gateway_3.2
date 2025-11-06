@@ -1,0 +1,3 @@
+/usr/lib/alsa-lib/libasound_module_pcm_mtk_phonecall.so
+/etc/asound.conf
+/usr/lib/alsa-lib/libasound_module_ctl_mtk_phonecall.so

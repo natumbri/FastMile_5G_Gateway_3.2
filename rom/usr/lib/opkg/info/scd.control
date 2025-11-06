@@ -1,0 +1,10 @@
+Package: scd
+Version: 1.0-1
+Depends: libc, mipc, libubox20210516
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/scd
+SourceName: scd
+Section: MTK Properties
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 7209
+Description:  System Control Daemon -application.

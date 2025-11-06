@@ -1,0 +1,10 @@
+Package: sspm
+Version: 1.0
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/firmware/tinysys/sspm_img_mt6890
+SourceName: sspm
+Section: opt
+SourceDateEpoch: 1650253131
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 105
+Description:  secondary spm

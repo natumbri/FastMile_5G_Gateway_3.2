@@ -1,0 +1,2777 @@
+251106-23:18:00.538347 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [1]
+
+251106-23:18:00.538621 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:18:00.538646 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:18:00.538668 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:18:00.538690 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:18:00.538712 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[qyzUzk98]
+
+251106-23:18:00.538733 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:18:00.538754 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:18:00.538776 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:18:00.538797 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:18:00.538818 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:18:00.538840 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [1]
+
+251106-23:18:00.538862 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:18:00.538883 [DDM,debug,8792]  - - - ddm_parseRadioObj:1214:radio querObj is parsed id [1]
+
+251106-23:18:00.538905 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ifname]
+
+251106-23:18:00.538926 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [ifname]
+
+251106-23:18:00.538947 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [medium]
+
+251106-23:18:00.538968 [DDM,debug,8792]  - - - ddm_parseRadioObj:1221:key [medium]
+
+251106-23:18:00.538991 [DDM,debug,8792]  - - - ddm_parseRadioObj:1233:key [medium] radioId[3]
+
+251106-23:18:00.539012 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [medium]
+
+251106-23:18:00.539069 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [wifi-standard]
+
+251106-23:18:00.539092 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [wifi-standard]
+
+251106-23:18:00.539114 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ssids]
+
+251106-23:18:00.539136 [DDM,debug,8792]  - - - ddm_parseSsidObj:1278:ssid Quer Obj is parsed array length [2]
+
+251106-23:18:00.539157 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [0]
+
+251106-23:18:00.539179 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:18:00.539201 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:18:00.539222 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:18:00.539244 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:18:00.539265 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[NOKIA-0AAF]
+
+251106-23:18:00.539286 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:18:00.539308 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:18:00.539329 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:18:00.539350 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:18:00.539371 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:18:00.539393 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [0]
+
+251106-23:18:00.539414 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:18:00.539436 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [1]
+
+251106-23:18:00.539457 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:18:00.539479 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:18:00.539500 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:18:00.539521 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:18:00.539543 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[ncjIdZhn]
+
+251106-23:18:00.539574 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:18:00.539596 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:18:00.539618 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:18:00.539639 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:18:00.539660 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:18:00.539681 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [1]
+
+251106-23:18:00.539703 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:18:00.539725 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1144:able to parse key in json obj, parse mesh obj
+
+251106-23:18:00.539751 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-24ghz-csa]
+
+251106-23:18:00.539777 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-24ghz-ecsa]
+
+251106-23:18:00.539800 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-5ghz-csa]
+
+251106-23:18:00.539824 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-5ghz-ecsa]
+
+251106-23:18:00.539847 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-dfs]
+
+251106-23:18:00.539870 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1156:able to parse mesh obj, cmp with ram copy
+
+251106-23:18:00.539892 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1184:detected no change in mesh cap, donot notify portal 
+
+251106-23:18:00.539960 [DDM,debug,8792]  - - - ddm_getAllWifiDevices:1211:Got [0] wifi devices from nal
+251106-23:18:00.540037 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [8c:70:5a:f4:fc:a8][185804384792716] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:18:00.540088 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:18:00.540118 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [28:74:f5:72:0a:b8][202355017872424] radioId [0] ssid [0] l2State [0] ifType [7] ops[]
+
+251106-23:18:00.540140 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:18:00.540168 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [26:14:fc:84:a1:e3][250282860352550] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:18:00.540190 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:18:00.540218 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [6c:97:6d:6d:5a:fb][276365801527148] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:18:00.540240 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:18:00.540264 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1550:Empty State Update Event Sent to Root
+251106-23:18:00.540288 [DDM,debug,8792]  - - - ddm_asyncthreadHandler:1890:Async Handler Waiting in Queue
+
+251106-23:18:00.540314 [DDM,debug,8792]  - - - deQueue:128:DEBUG : Read queue 2
+
+251106-23:18:06.316332 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:18:06.316387 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:06.316412 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:18:06.316435 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:06.316457 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:06.316478 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:06.316503 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:06.316528 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:06.316576 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:06.316599 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:06.316621 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:06.316642 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:18:06.316667 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:18:06.316688 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:18:06.316710 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:18:06.321131 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:18:06.321181 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:18:06.321207 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:18:06.321231 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:18:06.321255 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:18:06.321278 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:18:06.321302 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:18:06.321326 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:18:06.321349 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:18:06.321372 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:18:06.321395 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:18:06.321418 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 26
+
+251106-23:18:06.321440 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:18:06.321467 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:06.321491 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:18:06.321515 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:06.321546 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:18:06.321569 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:18:06.321592 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:18:06.321614 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:18:06.321638 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:18:06.321661 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e7680]
+
+251106-23:18:06.321685 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:18:06.321707 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e7680]
+
+251106-23:18:06.321739 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e798b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:18:06.321766 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:18:06.321791 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:18:06.321816 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:18:06.321855 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:18:06.321879 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:18:06.321901 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:18:06.321927 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:06.321950 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:18:06.321973 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:18:06.321999 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:18:06.322022 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:18:06.322044 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:18:06.322069 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:18:06.322128 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:18:06.322155 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:18:06.322211 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:18:06.322234 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:18:06.322257 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:18:06.322281 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:18:06.322303 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:18:06.322326 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:18:06.322351 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:06.322375 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:06.322398 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:18:06.322422 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:18:06.322446 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [6]
+251106-23:18:06.322869 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:18:06.322906 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:18:06.322929 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:18:06.322953 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:06.322979 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:16.316453 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:18:16.316631 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:16.316730 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:18:16.316819 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:16.316906 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:16.316991 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:16.317080 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:16.317172 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:16.317272 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:16.317359 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:16.317445 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:16.317529 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:18:16.317624 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:18:16.317708 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:18:16.317791 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:18:16.325047 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:18:16.325098 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:18:16.325124 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:18:16.325148 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:18:16.325171 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:18:16.325195 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:18:16.325219 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:18:16.325242 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:18:16.325265 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:18:16.325288 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:18:16.325311 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:18:16.325334 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 6
+
+251106-23:18:16.325356 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:18:16.325383 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:16.325407 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:18:16.325431 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:16.325462 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:18:16.325485 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:18:16.325508 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:18:16.325530 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:18:16.325553 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:18:16.325576 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e7680]
+
+251106-23:18:16.325615 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:18:16.325638 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e7680]
+
+251106-23:18:16.325670 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e798b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:18:16.325697 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:18:16.325722 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:18:16.325747 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:18:16.325771 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:18:16.325795 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:18:16.325816 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:18:16.325841 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:16.325865 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:18:16.325888 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:18:16.325913 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:18:16.325936 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:18:16.325958 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:18:16.325983 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:18:16.326044 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:18:16.326101 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:18:16.326162 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:18:16.326186 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:18:16.326209 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:18:16.326233 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:18:16.326255 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:18:16.326278 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:18:16.326303 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:16.326327 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:16.326350 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:18:16.326374 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:18:16.326398 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [9]
+251106-23:18:16.326743 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:18:16.326777 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:18:16.326799 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:18:16.326824 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:16.326849 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:26.316458 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:18:26.316594 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:26.316690 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:18:26.316777 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:26.316864 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:26.316950 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:26.317038 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:26.317316 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:26.317422 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:26.317512 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:26.317598 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:26.317683 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:18:26.317779 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:18:26.317862 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:18:26.317947 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:18:26.322369 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:18:26.322420 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:18:26.322446 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:18:26.322470 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:18:26.322493 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:18:26.322517 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:18:26.322541 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:18:26.322594 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:18:26.322620 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:18:26.322643 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:18:26.322667 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:18:26.322690 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 16
+
+251106-23:18:26.322712 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:18:26.322739 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:26.322763 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:18:26.322787 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:26.322818 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:18:26.322858 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:18:26.322882 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:18:26.322904 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:18:26.322928 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:18:26.322951 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:18:26.322975 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:18:26.322997 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:18:26.323029 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:18:26.323056 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:18:26.323081 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:18:26.323106 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:18:26.323130 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:18:26.323153 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:18:26.323175 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:18:26.323200 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:26.323223 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:18:26.323247 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:18:26.323272 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:18:26.323295 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:18:26.323317 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:18:26.323342 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:18:26.323403 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:18:26.323429 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:18:26.323485 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:18:26.323508 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:18:26.323531 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:18:26.323555 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:18:26.323577 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:18:26.323601 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:18:26.323625 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:26.323660 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:26.323683 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:18:26.323708 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:18:26.323731 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [5]
+251106-23:18:26.324114 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:18:26.324147 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:18:26.324169 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:18:26.324194 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:26.324220 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:36.316552 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:18:36.316687 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:36.316782 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:18:36.316870 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:36.316956 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:36.317041 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:36.317130 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:36.317223 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:36.317323 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:36.317410 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:36.317495 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:36.317634 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:18:36.317741 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:18:36.317827 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:18:36.317912 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:18:36.322911 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:18:36.322961 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:18:36.322988 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:18:36.323011 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:18:36.323035 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:18:36.323058 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:18:36.323082 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:18:36.323106 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:18:36.323129 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:18:36.323151 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:18:36.323175 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:18:36.323213 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 26
+
+251106-23:18:36.323235 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:18:36.323262 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:36.323286 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:18:36.323310 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:36.323341 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:18:36.323365 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:18:36.323388 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:18:36.323410 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:18:36.323433 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:18:36.323456 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:18:36.323480 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:18:36.323502 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:18:36.323534 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:18:36.323560 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:18:36.323586 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:18:36.323610 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:18:36.323634 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:18:36.323657 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:18:36.323679 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:18:36.323704 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:36.323727 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:18:36.323751 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:18:36.323776 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:18:36.323799 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:18:36.323821 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:18:36.323846 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:18:36.323906 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:18:36.323932 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:18:36.323987 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:18:36.324010 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:18:36.324042 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:18:36.324066 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:18:36.324088 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:18:36.324112 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:18:36.324137 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:36.324161 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:36.324183 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:18:36.324207 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:18:36.324231 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [7]
+251106-23:18:36.324582 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:18:36.324622 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:18:36.324645 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:18:36.324669 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:36.324727 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:46.316375 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:18:46.316428 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:46.316453 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:18:46.316475 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:46.316497 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:46.316519 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:46.316543 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:46.316567 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:46.316594 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:46.316616 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:46.316638 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:46.316659 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:18:46.316683 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:18:46.316704 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:18:46.316726 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:18:46.325005 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:18:46.325141 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:18:46.325238 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:18:46.325331 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:18:46.325424 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:18:46.325552 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:18:46.325701 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:18:46.325796 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:18:46.325887 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:18:46.325979 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:18:46.326304 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:18:46.326431 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 6
+
+251106-23:18:46.326522 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:18:46.326626 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:46.326722 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:18:46.326817 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:46.326937 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:18:46.327029 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:18:46.327119 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:18:46.327205 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:18:46.327295 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:18:46.327384 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:18:46.327477 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:18:46.327566 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:18:46.327689 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:18:46.327792 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:18:46.327891 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:18:46.327992 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:18:46.328081 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:18:46.328160 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:18:46.328197 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:18:46.328223 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:46.328247 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:18:46.328270 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:18:46.328295 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:18:46.328318 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:18:46.328340 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:18:46.328378 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:18:46.328440 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:18:46.328500 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:18:46.328564 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:18:46.328588 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:18:46.328611 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:18:46.328634 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:18:46.328656 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:18:46.328680 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:18:46.328705 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:46.328728 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:46.328751 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:18:46.328775 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:18:46.328799 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [12]
+251106-23:18:46.329142 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:18:46.329176 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:18:46.329199 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:18:46.329223 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:46.329250 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:56.316325 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:18:56.316407 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:56.316435 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:18:56.316458 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:56.316480 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:56.316502 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:56.316526 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:56.316551 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:18:56.316577 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:18:56.316599 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:18:56.316620 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:18:56.316642 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:18:56.316666 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:18:56.316687 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:18:56.316730 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:18:56.323463 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:18:56.323574 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:18:56.323648 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:18:56.323837 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:18:56.323908 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:18:56.323976 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:18:56.324047 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:18:56.324114 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:18:56.324181 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:18:56.324248 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:18:56.324315 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:18:56.324382 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 16
+
+251106-23:18:56.324445 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:18:56.324520 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:56.324591 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:18:56.324660 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:56.324833 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:18:56.324911 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:18:56.324979 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:18:56.325043 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:18:56.325110 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:18:56.325175 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:18:56.325243 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:18:56.325309 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:18:56.325401 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:18:56.325477 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:18:56.325551 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:18:56.325670 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:18:56.325744 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:18:56.325900 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:18:56.325975 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:18:56.326050 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:18:56.326219 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:18:56.326292 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:18:56.326365 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:18:56.326432 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:18:56.326496 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:18:56.326568 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:18:56.326701 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:18:56.326777 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:18:56.327034 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:18:56.327112 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:18:56.327179 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:18:56.327248 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:18:56.327312 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:18:56.327379 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:18:56.327449 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:56.327517 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:18:56.327584 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:18:56.327651 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:18:56.327719 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [11]
+251106-23:18:56.328529 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:18:56.328624 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:18:56.328689 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:18:56.328756 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:18:56.328828 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:00.527661 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:19:00.527670 [DDM,debug,8792]  - - - updateQueuecounters:234:DEBUG : queue 2 waiting for mutex lock
+
+251106-23:19:00.527744 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:00.527773 [DDM,debug,8792]  - - - updateQueuecounters:236:DEBUG : queue 2 acquired mutex lock
+
+251106-23:19:00.527786 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:19:00.527809 [DDM,debug,8792]  - - - updateQueuecounters:271:DEBUG : queue 2 released mutex lock
+
+251106-23:19:00.527820 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:00.527842 [DDM,debug,8792]  - - - deQueue:153:DEBUG : Reading queue 2 success
+
+251106-23:19:00.527887 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:00.527913 [DDM,debug,8792]  - - - ddm_asyncthreadHandler:1899:Read data with len [48] type [3]
+251106-23:19:00.527922 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:00.527948 [DDM,debug,8792]  - - - ddm_asyncthreadHandler:1946:DDM_EVENT_L2STATE
+
+251106-23:19:00.527961 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:00.527982 [DDM,debug,8792]  - - - ddm_handleAssocDevPollingTimeout:2238:Received timer callback event type [3]
+251106-23:19:00.527998 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:00.528014 [DDM,debug,8792]  - - - ddm_handleAssocDevPollingTimeout:2255:12 counts remaining to report stats
+251106-23:19:00.528048 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1495:Data framing for timer type [3]
+251106-23:19:00.528079 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1499:collecting wifi and eth  dev data
+251106-23:19:00.528175 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1506:hdrlen : 8, datalen : 176
+
+251106-23:19:00.528250 [DDM,debug,8792]  - - - ddm_getAllEthDevices:1444:ethDevCount = 256 Get Len = 256
+
+251106-23:19:00.528285 [DDM,debug,8792]  - - - ddm_getAllEthDevices:1446:BackHaul port received from Meshctl: 0
+
+251106-23:19:00.528321 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:175:get session info url [http://127.0.0.1:18090/1/aps/clients/sensing-data]
+
+251106-23:19:00.531894 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:220:aps obj is parsed array length [1] 
+
+251106-23:19:00.531946 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:223:apObj querObj is parsed id [0]
+
+251106-23:19:00.531971 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:232:key  [192459413222440]
+
+251106-23:19:00.531994 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[hostname]
+
+251106-23:19:00.532016 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:236:key[router-id]
+
+251106-23:19:00.532038 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[router-id]
+
+251106-23:19:00.532060 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[router-id-str]
+
+251106-23:19:00.532081 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[serial-num]
+
+251106-23:19:00.532103 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[ip-address]
+
+251106-23:19:00.532124 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[ipv6-local-address]
+
+251106-23:19:00.532146 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[ipv6-global-address]
+
+251106-23:19:00.532167 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[mac-address]
+
+251106-23:19:00.532189 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[uptime-sec]
+
+251106-23:19:00.532210 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[online]
+
+251106-23:19:00.532232 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[is-backhaul-connected]
+
+251106-23:19:00.532253 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[backhaul-quality]
+
+251106-23:19:00.532275 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[gateway]
+
+251106-23:19:00.532296 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[cost-to-gateway]
+
+251106-23:19:00.532319 [DDM,debug,8792]  - - - ddm_parseEthClientsObj:99:ethClients obj is parsed array length [0] 
+
+251106-23:19:00.532381 [DDM,debug,8792]  - - - ddm_getAllEthernetDevicesInfo:321:Total Ethernet devices obtained from NAL polling 0
+
+251106-23:19:00.532404 [DDM,debug,8792]  - - - ddm_getAllEthernetDevicesInfo:352:Total Ethernet devices obtained after backhaul check 0
+
+251106-23:19:00.532427 [DDM,debug,8792]  - - - ddm_getAllEthDevices:1448:Got [0] eth devices from nal
+251106-23:19:00.532477 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:664:compare btree device : mac [8c:70:5a:f4:fc:a8][185804384792716] port [1] l2State [3] ifType [1]
+
+251106-23:19:00.532500 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:674:compare eth   device : none
+
+251106-23:19:00.532523 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:677:ddm_cmpBtreeCalcEthDevStatusCb LPL2243007A4 LPL2243007A4 1 
+
+251106-23:19:00.532550 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:664:compare btree device : mac [28:74:f5:72:0a:b8][202355017872424] port [0] l2State [0] ifType [7]
+
+251106-23:19:00.532571 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:674:compare eth   device : none
+
+251106-23:19:00.532594 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:677:ddm_cmpBtreeCalcEthDevStatusCb  LPL2243007A4 0 
+
+251106-23:19:00.532621 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:664:compare btree device : mac [26:14:fc:84:a1:e3][250282860352550] port [1] l2State [3] ifType [1]
+
+251106-23:19:00.532642 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:674:compare eth   device : none
+
+251106-23:19:00.532664 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:677:ddm_cmpBtreeCalcEthDevStatusCb LPL2243007A4 LPL2243007A4 1 
+
+251106-23:19:00.532691 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:664:compare btree device : mac [6c:97:6d:6d:5a:fb][276365801527148] port [1] l2State [3] ifType [1]
+
+251106-23:19:00.532712 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:674:compare eth   device : none
+
+251106-23:19:00.532734 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:677:ddm_cmpBtreeCalcEthDevStatusCb LPL2243007A4 LPL2243007A4 1 
+
+251106-23:19:00.532757 [DDM,debug,8792]  - - - ddm_getAllEthDevices:1467:eth dev framed [0] 
+251106-23:19:00.532780 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1510:Node Role[0]RootIP[192.168.1.1]
+251106-23:19:00.532806 [DDM,debug,8792]  - - - ddm_getAllWifiDevices:1191:ethDevCount = 256 Get Len = 256
+
+251106-23:19:00.532829 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:988:get session info url [http://127.0.0.1:18090/1/aps/clients/sensing-data]
+
+251106-23:19:00.535307 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1033: ddm_getSensingDataObjectByKey maxRadio[2] totalMBSS[4]!
+
+251106-23:19:00.535350 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1054:aps obj is parsed array length [1] 
+
+251106-23:19:00.535373 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1057:apObj querObj is parsed id [0]
+
+251106-23:19:00.535397 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1064:key  [192459413222440]
+
+251106-23:19:00.535420 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[hostname]
+
+251106-23:19:00.535441 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1088:key[router-id]
+
+251106-23:19:00.535464 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[router-id]
+
+251106-23:19:00.535486 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[router-id-str]
+
+251106-23:19:00.535507 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[serial-num]
+
+251106-23:19:00.535528 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[ip-address]
+
+251106-23:19:00.535550 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[ipv6-local-address]
+
+251106-23:19:00.535571 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[ipv6-global-address]
+
+251106-23:19:00.535620 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[mac-address]
+
+251106-23:19:00.535644 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[uptime-sec]
+
+251106-23:19:00.535666 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[online]
+
+251106-23:19:00.535688 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[is-backhaul-connected]
+
+251106-23:19:00.535710 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[backhaul-quality]
+
+251106-23:19:00.535752 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[gateway]
+
+251106-23:19:00.535775 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1103:key[cost-to-gateway]
+
+251106-23:19:00.535798 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[cost-to-gateway]
+
+251106-23:19:00.535819 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[ethernet-clients]
+
+251106-23:19:00.535842 [DDM,debug,8792]  - - - ddm_parseRadioObj:1210:radio obj is parsed array length [2] 
+
+251106-23:19:00.535864 [DDM,debug,8792]  - - - ddm_parseRadioObj:1214:radio querObj is parsed id [0]
+
+251106-23:19:00.535886 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ifname]
+
+251106-23:19:00.535908 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [ifname]
+
+251106-23:19:00.535930 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [medium]
+
+251106-23:19:00.535951 [DDM,debug,8792]  - - - ddm_parseRadioObj:1221:key [medium]
+
+251106-23:19:00.535974 [DDM,debug,8792]  - - - ddm_parseRadioObj:1233:key [medium] radioId[0]
+
+251106-23:19:00.535996 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [medium]
+
+251106-23:19:00.536017 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [wifi-standard]
+
+251106-23:19:00.536038 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [wifi-standard]
+
+251106-23:19:00.536059 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ssids]
+
+251106-23:19:00.536178 [DDM,debug,8792]  - - - ddm_parseSsidObj:1278:ssid Quer Obj is parsed array length [2]
+
+251106-23:19:00.536201 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [0]
+
+251106-23:19:00.536224 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:19:00.536247 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:19:00.536269 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:19:00.536291 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:19:00.536313 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[NOKIA-0AAF]
+
+251106-23:19:00.536334 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:19:00.536356 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:19:00.536378 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:19:00.536399 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:19:00.536420 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:19:00.536442 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [0]
+
+251106-23:19:00.536465 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:19:00.536487 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [1]
+
+251106-23:19:00.536509 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:19:00.536531 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:19:00.536552 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:19:00.536574 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:19:00.536596 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[qyzUzk98]
+
+251106-23:19:00.536617 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:19:00.536638 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:19:00.536660 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:19:00.536682 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:19:00.536703 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:19:00.536725 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [1]
+
+251106-23:19:00.536747 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:19:00.536768 [DDM,debug,8792]  - - - ddm_parseRadioObj:1214:radio querObj is parsed id [1]
+
+251106-23:19:00.536809 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ifname]
+
+251106-23:19:00.536831 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [ifname]
+
+251106-23:19:00.536853 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [medium]
+
+251106-23:19:00.536874 [DDM,debug,8792]  - - - ddm_parseRadioObj:1221:key [medium]
+
+251106-23:19:00.536897 [DDM,debug,8792]  - - - ddm_parseRadioObj:1233:key [medium] radioId[3]
+
+251106-23:19:00.536918 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [medium]
+
+251106-23:19:00.536939 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [wifi-standard]
+
+251106-23:19:00.536961 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [wifi-standard]
+
+251106-23:19:00.536982 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ssids]
+
+251106-23:19:00.537005 [DDM,debug,8792]  - - - ddm_parseSsidObj:1278:ssid Quer Obj is parsed array length [2]
+
+251106-23:19:00.537026 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [0]
+
+251106-23:19:00.537048 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:19:00.537070 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:19:00.537092 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:19:00.537113 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:19:00.537135 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[NOKIA-0AAF]
+
+251106-23:19:00.537157 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:19:00.537178 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:19:00.537200 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:19:00.537221 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:19:00.537242 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:19:00.537264 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [0]
+
+251106-23:19:00.537286 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:19:00.537308 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [1]
+
+251106-23:19:00.537330 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:19:00.537351 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:19:00.537373 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:19:00.537395 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:19:00.537416 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[ncjIdZhn]
+
+251106-23:19:00.537438 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:19:00.537459 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:19:00.537481 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:19:00.537502 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:19:00.537523 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:19:00.537545 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [1]
+
+251106-23:19:00.537567 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:19:00.537590 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1144:able to parse key in json obj, parse mesh obj
+
+251106-23:19:00.537617 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-24ghz-csa]
+
+251106-23:19:00.537644 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-24ghz-ecsa]
+
+251106-23:19:00.537667 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-5ghz-csa]
+
+251106-23:19:00.537691 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-5ghz-ecsa]
+
+251106-23:19:00.537714 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-dfs]
+
+251106-23:19:00.537748 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1156:able to parse mesh obj, cmp with ram copy
+
+251106-23:19:00.537772 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1184:detected no change in mesh cap, donot notify portal 
+
+251106-23:19:00.537851 [DDM,debug,8792]  - - - ddm_getAllWifiDevices:1211:Got [0] wifi devices from nal
+251106-23:19:00.537887 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [8c:70:5a:f4:fc:a8][185804384792716] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:19:00.537910 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:19:00.537939 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [28:74:f5:72:0a:b8][202355017872424] radioId [0] ssid [0] l2State [0] ifType [7] ops[]
+
+251106-23:19:00.537960 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:19:00.537988 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [26:14:fc:84:a1:e3][250282860352550] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:19:00.538009 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:19:00.538037 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [6c:97:6d:6d:5a:fb][276365801527148] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:19:00.538058 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:19:00.538082 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1550:Empty State Update Event Sent to Root
+251106-23:19:00.538106 [DDM,debug,8792]  - - - ddm_asyncthreadHandler:1890:Async Handler Waiting in Queue
+
+251106-23:19:00.538132 [DDM,debug,8792]  - - - deQueue:128:DEBUG : Read queue 2
+
+251106-23:19:06.316328 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:19:06.316381 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:06.316405 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:19:06.316428 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:06.316449 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:06.316471 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:06.316495 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:06.316520 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:06.316546 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:06.316568 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:06.316589 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:06.316611 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:19:06.316635 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:19:06.316656 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:19:06.316678 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:19:06.320950 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:19:06.321002 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:19:06.321027 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:19:06.321051 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:19:06.321075 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:19:06.321114 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:19:06.321139 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:19:06.321162 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:19:06.321186 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:19:06.321209 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:19:06.321232 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:19:06.321255 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 26
+
+251106-23:19:06.321277 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:19:06.321303 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:06.321328 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:19:06.321351 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:06.321382 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:19:06.321406 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:19:06.321429 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:19:06.321451 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:19:06.321474 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:19:06.321497 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:19:06.321521 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:19:06.321543 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:19:06.321576 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:19:06.321603 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:19:06.321628 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:19:06.321653 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:19:06.321678 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:19:06.321701 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:19:06.321723 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:19:06.321748 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:06.321771 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:19:06.321795 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:19:06.321820 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:19:06.321843 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:19:06.321865 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:19:06.321897 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:19:06.321958 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:19:06.321985 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:19:06.322041 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:19:06.322064 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:19:06.322087 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:19:06.322111 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:19:06.322133 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:19:06.322156 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:19:06.322181 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:06.322205 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:06.322228 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:19:06.322252 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:19:06.322276 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [6]
+251106-23:19:06.322603 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:19:06.322638 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:19:06.322661 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:19:06.322685 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:06.322711 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:16.316331 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:19:16.316376 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:16.316401 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:19:16.316423 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:16.316445 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:16.316466 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:16.316490 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:16.316515 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:16.316540 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:16.316562 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:16.316583 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:16.316604 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:19:16.316629 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:19:16.316650 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:19:16.316685 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:19:16.320185 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:19:16.320233 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:19:16.320259 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:19:16.320283 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:19:16.320306 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:19:16.320329 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:19:16.320353 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:19:16.320377 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:19:16.320400 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:19:16.320422 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:19:16.320446 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:19:16.320469 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 6
+
+251106-23:19:16.320490 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:19:16.320517 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:16.320541 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:19:16.320565 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:16.320596 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:19:16.320620 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:19:16.320643 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:19:16.320664 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:19:16.320688 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:19:16.320711 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:19:16.320735 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:19:16.320757 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:19:16.320789 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:19:16.320816 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:19:16.320842 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:19:16.320867 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:19:16.320891 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:19:16.321021 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:19:16.321051 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:19:16.321078 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:16.321117 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:19:16.321142 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:19:16.321168 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:19:16.321192 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:19:16.321214 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:19:16.321239 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:19:16.321293 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:19:16.321320 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:19:16.321385 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:19:16.321409 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:19:16.321431 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:19:16.321455 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:19:16.321477 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:19:16.321500 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:19:16.321525 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:16.321549 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:16.321572 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:19:16.321596 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:19:16.321619 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [5]
+251106-23:19:16.322037 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:19:16.322083 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:19:16.322106 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:19:16.322131 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:16.322157 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:26.316329 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:19:26.316383 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:26.316408 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:19:26.316430 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:26.316452 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:26.316474 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:26.316498 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:26.316544 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:26.316571 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:26.316593 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:26.316615 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:26.316636 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:19:26.316660 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:19:26.316681 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:19:26.316703 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:19:26.324828 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:19:26.324965 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:19:26.325063 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:19:26.325156 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:19:26.325249 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:19:26.325340 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:19:26.325435 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:19:26.325526 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:19:26.325742 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:19:26.325838 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:19:26.325930 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:19:26.326021 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 16
+
+251106-23:19:26.326277 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:19:26.326389 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:26.326486 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:19:26.326581 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:26.326702 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:19:26.326793 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:19:26.326883 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:19:26.326968 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:19:26.327059 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:19:26.327433 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:19:26.327548 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:19:26.327641 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:19:26.327769 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:19:26.327872 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:19:26.327971 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:19:26.328110 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:19:26.328203 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:19:26.328251 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:19:26.328276 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:19:26.328301 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:26.328324 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:19:26.328348 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:19:26.328372 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:19:26.328395 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:19:26.328417 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:19:26.328442 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:19:26.328506 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:19:26.328564 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:19:26.328624 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:19:26.328647 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:19:26.328670 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:19:26.328694 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:19:26.328716 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:19:26.328740 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:19:26.328765 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:26.328788 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:26.328811 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:19:26.328835 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:19:26.328859 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [12]
+251106-23:19:26.329241 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:19:26.329273 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:19:26.329296 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:19:26.329320 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:26.329363 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:36.316563 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:19:36.316697 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:36.316792 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:19:36.316880 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:36.316966 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:36.317050 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:36.317139 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:36.317232 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:36.317332 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:36.317419 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:36.317505 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:36.317589 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:19:36.317684 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:19:36.317767 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:19:36.317851 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:19:36.322434 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:19:36.322485 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:19:36.322512 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:19:36.322536 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:19:36.322559 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:19:36.322582 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:19:36.322607 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:19:36.322630 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:19:36.322653 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:19:36.322676 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:19:36.322699 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:19:36.322722 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 26
+
+251106-23:19:36.322744 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:19:36.322770 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:36.322794 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:19:36.322818 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:36.322849 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:19:36.322873 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:19:36.322895 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:19:36.322917 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:19:36.322941 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:19:36.322978 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:19:36.323004 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:19:36.323026 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:19:36.323059 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:19:36.323085 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:19:36.323111 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:19:36.323136 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:19:36.323161 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:19:36.323184 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:19:36.323206 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:19:36.323230 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:36.323253 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:19:36.323277 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:19:36.323302 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:19:36.323325 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:19:36.323347 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:19:36.323371 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:19:36.323431 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:19:36.323458 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:19:36.323517 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:19:36.323541 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:19:36.323563 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:19:36.323587 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:19:36.323609 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:19:36.323632 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:19:36.323657 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:36.323681 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:36.323704 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:19:36.323741 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:19:36.323766 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [6]
+251106-23:19:36.324176 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:19:36.324219 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:19:36.324241 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:19:36.324266 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:36.324292 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:46.316322 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:19:46.316374 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:46.316399 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:19:46.316421 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:46.316443 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:46.316465 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:46.316489 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:46.316514 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:46.316541 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:46.316564 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:46.316639 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:46.316677 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:19:46.316711 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:19:46.316740 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:19:46.316769 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:19:46.321598 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:19:46.321657 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:19:46.321691 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:19:46.321788 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:19:46.321822 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:19:46.321854 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:19:46.321886 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:19:46.321917 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:19:46.321947 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:19:46.321978 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:19:46.322009 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:19:46.322040 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 6
+
+251106-23:19:46.322069 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:19:46.322105 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:46.322137 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:19:46.322168 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:46.322227 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:19:46.322260 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:19:46.322291 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:19:46.322320 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:19:46.322351 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:19:46.322381 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:19:46.322412 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:19:46.322442 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:19:46.322484 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:19:46.322519 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:19:46.322627 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:19:46.322673 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:19:46.322708 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:19:46.322778 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:19:46.322814 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:19:46.322849 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:46.322881 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:19:46.322912 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:19:46.322945 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:19:46.322976 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:19:46.323005 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:19:46.323039 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:19:46.323105 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:19:46.323142 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:19:46.323222 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:19:46.323254 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:19:46.323284 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:19:46.323315 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:19:46.323345 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:19:46.323375 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:19:46.323425 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:46.323458 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:46.323489 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:19:46.323521 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:19:46.323552 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [7]
+251106-23:19:46.323941 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:19:46.323984 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:19:46.324014 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:19:46.324046 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:46.324080 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:56.316467 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:19:56.316602 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:56.316699 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:19:56.316787 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:56.316873 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:56.316958 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:56.317047 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:56.317140 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:19:56.317326 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:19:56.317426 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:19:56.317513 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:19:56.317598 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:19:56.317694 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:19:56.317777 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:19:56.317860 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:19:56.322890 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:19:56.322941 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:19:56.322967 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:19:56.322991 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:19:56.323015 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:19:56.323038 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:19:56.323062 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:19:56.323085 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:19:56.323108 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:19:56.323131 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:19:56.323169 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:19:56.323193 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 16
+
+251106-23:19:56.323215 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:19:56.323242 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:56.323267 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:19:56.323290 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:56.323321 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:19:56.323345 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:19:56.323367 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:19:56.323389 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:19:56.323412 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:19:56.323435 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:19:56.323459 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:19:56.323481 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:19:56.323513 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:19:56.323539 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:19:56.323565 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:19:56.323633 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:19:56.323661 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:19:56.323685 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:19:56.323707 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:19:56.323732 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:19:56.323756 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:19:56.323780 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:19:56.323805 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:19:56.323828 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:19:56.323850 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:19:56.323875 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:19:56.323933 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:19:56.323960 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:19:56.324019 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:19:56.324056 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:19:56.324080 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:19:56.324104 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:19:56.324126 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:19:56.324150 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:19:56.324175 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:56.324198 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:19:56.324221 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:19:56.324245 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:19:56.324268 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [7]
+251106-23:19:56.324675 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:19:56.324711 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:19:56.324734 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:19:56.324759 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:19:56.324785 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:00.527648 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:20:00.527700 [DDM,debug,8792]  - - - updateQueuecounters:234:DEBUG : queue 2 waiting for mutex lock
+
+251106-23:20:00.527709 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:00.527777 [DDM,debug,8792]  - - - updateQueuecounters:236:DEBUG : queue 2 acquired mutex lock
+
+251106-23:20:00.527799 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:20:00.527813 [DDM,debug,8792]  - - - updateQueuecounters:271:DEBUG : queue 2 released mutex lock
+
+251106-23:20:00.527833 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:00.527846 [DDM,debug,8792]  - - - deQueue:153:DEBUG : Reading queue 2 success
+
+251106-23:20:00.527866 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:00.527886 [DDM,debug,8792]  - - - ddm_asyncthreadHandler:1899:Read data with len [48] type [3]
+251106-23:20:00.527898 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:00.527918 [DDM,debug,8792]  - - - ddm_asyncthreadHandler:1946:DDM_EVENT_L2STATE
+
+251106-23:20:00.527932 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:00.527951 [DDM,debug,8792]  - - - ddm_handleAssocDevPollingTimeout:2238:Received timer callback event type [3]
+251106-23:20:00.527967 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:00.527984 [DDM,debug,8792]  - - - ddm_handleAssocDevPollingTimeout:2255:11 counts remaining to report stats
+251106-23:20:00.528018 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1495:Data framing for timer type [3]
+251106-23:20:00.528048 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1499:collecting wifi and eth  dev data
+251106-23:20:00.528099 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1506:hdrlen : 8, datalen : 176
+
+251106-23:20:00.528135 [DDM,debug,8792]  - - - ddm_getAllEthDevices:1444:ethDevCount = 256 Get Len = 256
+
+251106-23:20:00.528167 [DDM,debug,8792]  - - - ddm_getAllEthDevices:1446:BackHaul port received from Meshctl: 0
+
+251106-23:20:00.528202 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:175:get session info url [http://127.0.0.1:18090/1/aps/clients/sensing-data]
+
+251106-23:20:00.531941 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:220:aps obj is parsed array length [1] 
+
+251106-23:20:00.531990 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:223:apObj querObj is parsed id [0]
+
+251106-23:20:00.532015 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:232:key  [192459413222440]
+
+251106-23:20:00.532038 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[hostname]
+
+251106-23:20:00.532059 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:236:key[router-id]
+
+251106-23:20:00.532081 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[router-id]
+
+251106-23:20:00.532103 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[router-id-str]
+
+251106-23:20:00.532124 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[serial-num]
+
+251106-23:20:00.532145 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[ip-address]
+
+251106-23:20:00.532167 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[ipv6-local-address]
+
+251106-23:20:00.532188 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[ipv6-global-address]
+
+251106-23:20:00.532209 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[mac-address]
+
+251106-23:20:00.532230 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[uptime-sec]
+
+251106-23:20:00.532252 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[online]
+
+251106-23:20:00.532273 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[is-backhaul-connected]
+
+251106-23:20:00.532294 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[backhaul-quality]
+
+251106-23:20:00.532316 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[gateway]
+
+251106-23:20:00.532337 [DDM,debug,8792]  - - - ddm_getAllEthernetDevices:265:not req key[cost-to-gateway]
+
+251106-23:20:00.532360 [DDM,debug,8792]  - - - ddm_parseEthClientsObj:99:ethClients obj is parsed array length [0] 
+
+251106-23:20:00.532420 [DDM,debug,8792]  - - - ddm_getAllEthernetDevicesInfo:321:Total Ethernet devices obtained from NAL polling 0
+
+251106-23:20:00.532444 [DDM,debug,8792]  - - - ddm_getAllEthernetDevicesInfo:352:Total Ethernet devices obtained after backhaul check 0
+
+251106-23:20:00.532467 [DDM,debug,8792]  - - - ddm_getAllEthDevices:1448:Got [0] eth devices from nal
+251106-23:20:00.532501 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:664:compare btree device : mac [8c:70:5a:f4:fc:a8][185804384792716] port [1] l2State [3] ifType [1]
+
+251106-23:20:00.532522 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:674:compare eth   device : none
+
+251106-23:20:00.532546 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:677:ddm_cmpBtreeCalcEthDevStatusCb LPL2243007A4 LPL2243007A4 1 
+
+251106-23:20:00.532573 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:664:compare btree device : mac [28:74:f5:72:0a:b8][202355017872424] port [0] l2State [0] ifType [7]
+
+251106-23:20:00.532594 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:674:compare eth   device : none
+
+251106-23:20:00.532617 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:677:ddm_cmpBtreeCalcEthDevStatusCb  LPL2243007A4 0 
+
+251106-23:20:00.532643 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:664:compare btree device : mac [26:14:fc:84:a1:e3][250282860352550] port [1] l2State [3] ifType [1]
+
+251106-23:20:00.532664 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:674:compare eth   device : none
+
+251106-23:20:00.532687 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:677:ddm_cmpBtreeCalcEthDevStatusCb LPL2243007A4 LPL2243007A4 1 
+
+251106-23:20:00.532731 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:664:compare btree device : mac [6c:97:6d:6d:5a:fb][276365801527148] port [1] l2State [3] ifType [1]
+
+251106-23:20:00.532753 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:674:compare eth   device : none
+
+251106-23:20:00.532776 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcEthDevStatusCb:677:ddm_cmpBtreeCalcEthDevStatusCb LPL2243007A4 LPL2243007A4 1 
+
+251106-23:20:00.532798 [DDM,debug,8792]  - - - ddm_getAllEthDevices:1467:eth dev framed [0] 
+251106-23:20:00.532822 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1510:Node Role[0]RootIP[192.168.1.1]
+251106-23:20:00.532847 [DDM,debug,8792]  - - - ddm_getAllWifiDevices:1191:ethDevCount = 256 Get Len = 256
+
+251106-23:20:00.532871 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:988:get session info url [http://127.0.0.1:18090/1/aps/clients/sensing-data]
+
+251106-23:20:00.535007 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1033: ddm_getSensingDataObjectByKey maxRadio[2] totalMBSS[4]!
+
+251106-23:20:00.535055 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1054:aps obj is parsed array length [1] 
+
+251106-23:20:00.535079 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1057:apObj querObj is parsed id [0]
+
+251106-23:20:00.535102 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1064:key  [192459413222440]
+
+251106-23:20:00.535126 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[hostname]
+
+251106-23:20:00.535147 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1088:key[router-id]
+
+251106-23:20:00.535170 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[router-id]
+
+251106-23:20:00.535191 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[router-id-str]
+
+251106-23:20:00.535213 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[serial-num]
+
+251106-23:20:00.535235 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[ip-address]
+
+251106-23:20:00.535256 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[ipv6-local-address]
+
+251106-23:20:00.535278 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[ipv6-global-address]
+
+251106-23:20:00.535299 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[mac-address]
+
+251106-23:20:00.535320 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[uptime-sec]
+
+251106-23:20:00.535342 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[online]
+
+251106-23:20:00.535363 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[is-backhaul-connected]
+
+251106-23:20:00.535384 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[backhaul-quality]
+
+251106-23:20:00.535406 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[gateway]
+
+251106-23:20:00.535427 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1103:key[cost-to-gateway]
+
+251106-23:20:00.535449 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[cost-to-gateway]
+
+251106-23:20:00.535471 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1119:not req key[ethernet-clients]
+
+251106-23:20:00.535493 [DDM,debug,8792]  - - - ddm_parseRadioObj:1210:radio obj is parsed array length [2] 
+
+251106-23:20:00.535515 [DDM,debug,8792]  - - - ddm_parseRadioObj:1214:radio querObj is parsed id [0]
+
+251106-23:20:00.535537 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ifname]
+
+251106-23:20:00.535559 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [ifname]
+
+251106-23:20:00.535580 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [medium]
+
+251106-23:20:00.535601 [DDM,debug,8792]  - - - ddm_parseRadioObj:1221:key [medium]
+
+251106-23:20:00.535625 [DDM,debug,8792]  - - - ddm_parseRadioObj:1233:key [medium] radioId[0]
+
+251106-23:20:00.535646 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [medium]
+
+251106-23:20:00.535667 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [wifi-standard]
+
+251106-23:20:00.535758 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [wifi-standard]
+
+251106-23:20:00.535784 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ssids]
+
+251106-23:20:00.535807 [DDM,debug,8792]  - - - ddm_parseSsidObj:1278:ssid Quer Obj is parsed array length [2]
+
+251106-23:20:00.535829 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [0]
+
+251106-23:20:00.535851 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:20:00.535873 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:20:00.535895 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:20:00.535917 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:20:00.535939 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[NOKIA-0AAF]
+
+251106-23:20:00.535960 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:20:00.535982 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:20:00.536003 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:20:00.536025 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:20:00.536046 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:20:00.536199 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [0]
+
+251106-23:20:00.536234 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:20:00.536258 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [1]
+
+251106-23:20:00.536280 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:20:00.536302 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:20:00.536324 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:20:00.536346 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:20:00.536367 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[qyzUzk98]
+
+251106-23:20:00.536389 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:20:00.536410 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:20:00.536432 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:20:00.536454 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:20:00.536475 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:20:00.536497 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [1]
+
+251106-23:20:00.536519 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:20:00.536541 [DDM,debug,8792]  - - - ddm_parseRadioObj:1214:radio querObj is parsed id [1]
+
+251106-23:20:00.536563 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ifname]
+
+251106-23:20:00.536585 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [ifname]
+
+251106-23:20:00.536606 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [medium]
+
+251106-23:20:00.536627 [DDM,debug,8792]  - - - ddm_parseRadioObj:1221:key [medium]
+
+251106-23:20:00.536650 [DDM,debug,8792]  - - - ddm_parseRadioObj:1233:key [medium] radioId[3]
+
+251106-23:20:00.536672 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [medium]
+
+251106-23:20:00.536693 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [wifi-standard]
+
+251106-23:20:00.536714 [DDM,debug,8792]  - - - ddm_parseRadioObj:1237:not req [wifi-standard]
+
+251106-23:20:00.536736 [DDM,debug,8792]  - - - ddm_parseRadioObj:1219:radio Obj key [ssids]
+
+251106-23:20:00.536758 [DDM,debug,8792]  - - - ddm_parseSsidObj:1278:ssid Quer Obj is parsed array length [2]
+
+251106-23:20:00.536779 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [0]
+
+251106-23:20:00.536801 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:20:00.536823 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:20:00.536854 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:20:00.536877 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:20:00.536899 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[NOKIA-0AAF]
+
+251106-23:20:00.536920 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:20:00.536942 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:20:00.536963 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:20:00.536985 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:20:00.537006 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:20:00.537028 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [0]
+
+251106-23:20:00.537050 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:20:00.537071 [DDM,debug,8792]  - - - ddm_parseSsidObj:1282:ssid QuerObj is parsed id [1]
+
+251106-23:20:00.537093 [DDM,debug,8792]  - - - ddm_parseSsidObj:1287:key [index], parse its value
+
+251106-23:20:00.537115 [DDM,debug,8792]  - - - ddm_parseSsidObj:1295:key [index] ssid[0]
+
+251106-23:20:00.537136 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [index]
+
+251106-23:20:00.537158 [DDM,debug,8792]  - - - ddm_parseSsidObj:1301:key [ssid], parse its value
+
+251106-23:20:00.537179 [DDM,debug,8792]  - - - ddm_parseSsidObj:1309:key [ssid] ssid_name[ncjIdZhn]
+
+251106-23:20:00.537201 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [ssid]
+
+251106-23:20:00.537222 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [bssid]
+
+251106-23:20:00.537243 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [fast-bss-transition]
+
+251106-23:20:00.537264 [DDM,debug,8792]  - - - ddm_parseSsidObj:1315:key [encrypted]
+
+251106-23:20:00.537286 [DDM,debug,8792]  - - - ddm_parseSsidObj:1328:not req [encrypted]
+
+251106-23:20:00.537307 [DDM,debug,8792]  - - - ddm_parseSsidObj:1333:reached clientObj for ssid loop [1]
+
+251106-23:20:00.537329 [DDM,debug,8792]  - - - ddm_parseClientObj:1377:client obj is parsed array length [0] 
+
+251106-23:20:00.537352 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1144:able to parse key in json obj, parse mesh obj
+
+251106-23:20:00.537379 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-24ghz-csa]
+
+251106-23:20:00.537405 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-24ghz-ecsa]
+
+251106-23:20:00.537428 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-5ghz-csa]
+
+251106-23:20:00.537479 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-5ghz-ecsa]
+
+251106-23:20:00.537503 [DDM,debug,8792]  - - - ddm_meshGetCapability:1672:key of CapabilityObj [capable-dfs]
+
+251106-23:20:00.537527 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1156:able to parse mesh obj, cmp with ram copy
+
+251106-23:20:00.537549 [DDM,debug,8792]  - - - ddm_getSensingDataObjectByKey:1184:detected no change in mesh cap, donot notify portal 
+
+251106-23:20:00.537625 [DDM,debug,8792]  - - - ddm_getAllWifiDevices:1211:Got [0] wifi devices from nal
+251106-23:20:00.537660 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [8c:70:5a:f4:fc:a8][185804384792716] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:20:00.537683 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:20:00.537711 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [28:74:f5:72:0a:b8][202355017872424] radioId [0] ssid [0] l2State [0] ifType [7] ops[]
+
+251106-23:20:00.537733 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:20:00.537761 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [26:14:fc:84:a1:e3][250282860352550] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:20:00.537790 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:20:00.537819 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:555:compare btree device : mac [6c:97:6d:6d:5a:fb][276365801527148] radioId [0] ssid [1] l2State [3] ifType [1] ops[LPL2243007A4]
+
+251106-23:20:00.537840 [DDM,debug,8792]  - - - ddm_cmpBtreeCalcWifiDevStatusCb:559:compare wifi  device : none
+
+251106-23:20:00.537864 [DDM,debug,8792]  - - - ddm_frameAndSendWifiEthDevData:1550:Empty State Update Event Sent to Root
+251106-23:20:00.537889 [DDM,debug,8792]  - - - ddm_asyncthreadHandler:1890:Async Handler Waiting in Queue
+
+251106-23:20:00.537915 [DDM,debug,8792]  - - - deQueue:128:DEBUG : Read queue 2
+
+251106-23:20:06.316506 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:20:06.316640 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:06.316736 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:20:06.316825 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:06.316911 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:06.316997 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:06.317085 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:06.317179 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:06.317277 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:06.317364 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:06.317450 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:06.317535 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:20:06.317631 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:20:06.317714 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:20:06.317798 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:20:06.324818 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:20:06.324869 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:20:06.324896 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:20:06.324920 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:20:06.324944 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:20:06.324967 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:20:06.324992 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:20:06.325015 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:20:06.325038 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:20:06.325061 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:20:06.325084 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:20:06.325107 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 26
+
+251106-23:20:06.325130 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:20:06.325156 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:06.325180 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:20:06.325204 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:06.325250 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:20:06.325275 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:20:06.325298 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:20:06.325320 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:20:06.325343 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:20:06.325366 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:20:06.325390 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:20:06.325412 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:20:06.325444 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:20:06.325471 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:20:06.325496 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:20:06.325521 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:20:06.325546 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:20:06.325569 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:20:06.325591 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:20:06.325616 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:06.325639 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:20:06.325663 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:20:06.325688 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:20:06.325711 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:20:06.325733 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:20:06.325758 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:20:06.325853 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:20:06.325883 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:20:06.325940 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:20:06.325963 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:20:06.325986 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:20:06.326010 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:20:06.326032 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:20:06.326055 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:20:06.326128 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:06.326153 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:06.326176 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:20:06.326201 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:20:06.326224 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [9]
+251106-23:20:06.326558 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:20:06.326589 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:20:06.326611 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:20:06.326636 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:06.326662 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:16.316332 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:20:16.316386 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:16.316410 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:20:16.316433 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:16.316455 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:16.316504 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:16.316534 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:16.316560 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:16.316588 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:16.316610 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:16.316631 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:16.316653 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:20:16.316677 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:20:16.316698 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:20:16.316720 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:20:16.323390 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:20:16.323525 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:20:16.323624 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:20:16.323835 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:20:16.323943 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:20:16.324037 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:20:16.324133 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:20:16.324225 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:20:16.324316 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:20:16.324407 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:20:16.324535 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:20:16.324628 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 6
+
+251106-23:20:16.324715 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:20:16.324929 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:16.325037 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:20:16.325134 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:16.325254 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:20:16.325345 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:20:16.325436 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:20:16.325522 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:20:16.325612 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:20:16.325701 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:20:16.325793 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:20:16.325992 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:20:16.326199 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:20:16.326316 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:20:16.326417 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:20:16.326516 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:20:16.326612 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:20:16.326702 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:20:16.326790 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:20:16.326888 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:16.327099 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:20:16.327200 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:20:16.327299 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:20:16.327390 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:20:16.327477 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:20:16.327574 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:20:16.327757 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:20:16.327860 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:20:16.328196 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:20:16.328332 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:20:16.328425 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:20:16.328519 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:20:16.328604 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:20:16.328695 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:20:16.328790 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:16.328883 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:16.328973 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:20:16.329065 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:20:16.329277 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [13]
+251106-23:20:16.330142 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:20:16.330367 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:20:16.330458 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:20:16.330548 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:16.330640 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:26.316449 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:20:26.316582 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:26.316676 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:20:26.316761 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:26.316846 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:26.316929 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:26.317016 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:26.317107 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:26.317204 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:26.317289 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:26.317372 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:26.317454 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:20:26.317548 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:20:26.317629 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:20:26.317711 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:20:26.325752 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:20:26.325803 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:20:26.325829 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:20:26.325852 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:20:26.325891 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:20:26.325915 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:20:26.325939 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:20:26.325962 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:20:26.325985 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:20:26.326008 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:20:26.326031 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:20:26.326054 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 16
+
+251106-23:20:26.326113 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:20:26.326143 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:26.326167 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:20:26.326191 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:26.326222 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:20:26.326246 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:20:26.326268 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:20:26.326290 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:20:26.326313 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:20:26.326336 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:20:26.326360 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:20:26.326382 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:20:26.326413 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:20:26.326440 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:20:26.326466 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:20:26.326492 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:20:26.326516 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:20:26.326539 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:20:26.326562 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:20:26.326586 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:26.326610 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:20:26.326633 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:20:26.326658 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:20:26.326681 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:20:26.326715 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:20:26.326741 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:20:26.326795 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:20:26.326822 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:20:26.326880 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:20:26.326904 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:20:26.326927 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:20:26.326950 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:20:26.326972 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:20:26.326996 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:20:26.327021 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:26.327044 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:26.327067 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:20:26.327091 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:20:26.327115 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [10]
+251106-23:20:26.327446 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:20:26.327479 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:20:26.327501 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:20:26.327526 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:26.327552 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:36.316450 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:20:36.316585 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:36.316682 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:20:36.316770 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:36.316856 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:36.316941 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:36.317030 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:36.317124 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:36.317222 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:36.317310 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:36.317396 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:36.317480 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:20:36.317614 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:20:36.317701 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:20:36.317786 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:20:36.322652 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:20:36.322703 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:20:36.322729 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:20:36.322752 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:20:36.322776 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:20:36.322799 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:20:36.322823 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:20:36.322846 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:20:36.322869 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:20:36.322892 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:20:36.322915 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:20:36.322937 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 26
+
+251106-23:20:36.322959 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:20:36.322986 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:36.323010 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:20:36.323034 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:36.323065 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:20:36.323088 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:20:36.323111 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:20:36.323132 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:20:36.323156 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:20:36.323178 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:20:36.323202 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:20:36.323225 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:20:36.323256 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:20:36.323283 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:20:36.323308 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:20:36.323333 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:20:36.323357 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:20:36.323381 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:20:36.323418 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:20:36.323444 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:36.323467 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:20:36.323491 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:20:36.323516 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:20:36.323539 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:20:36.323561 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:20:36.323586 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:20:36.323647 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:20:36.323673 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:20:36.323727 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:20:36.323750 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:20:36.323773 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:20:36.323797 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:20:36.323819 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:20:36.323843 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:20:36.323868 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:36.323891 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:36.323914 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:20:36.323938 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:20:36.323962 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [6]
+251106-23:20:36.324354 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:20:36.324391 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:20:36.324413 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:20:36.324438 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:36.324464 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:46.316332 [DDM,debug,5921]  - - - deQueue:142:DEBUG : Reading queue 1 interupted reading again
+
+251106-23:20:46.316385 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:46.316409 [DDM,debug,5921]  - - - deQueue:137:DEBUG : Read error. queue : 1 error no:14 fd: 13
+
+251106-23:20:46.316431 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:46.316453 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:46.316495 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:46.316521 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:46.316546 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+
+251106-23:20:46.316572 [DDM,debug,5921]  - - - updateQueuecounters:234:DEBUG : queue 1 waiting for mutex lock
+
+251106-23:20:46.316594 [DDM,debug,5921]  - - - updateQueuecounters:236:DEBUG : queue 1 acquired mutex lock
+
+251106-23:20:46.316615 [DDM,debug,5921]  - - - updateQueuecounters:271:DEBUG : queue 1 released mutex lock
+
+251106-23:20:46.316636 [DDM,debug,5921]  - - - deQueue:153:DEBUG : Reading queue 1 success
+
+251106-23:20:46.316661 [DDM,debug,5921]  - - - ddm_eventHandler:2716:Read data with len [48] type [80] buf[0]
+251106-23:20:46.316682 [DDM,debug,5921]  - - - ddm_eventHandler:2932:DDM_EVENT_MESH_POLLING
+251106-23:20:46.316703 [DDM,debug,5921]  - - - mesh_handleMeshPolling:512:Mesh topo processing time
+251106-23:20:46.320954 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:678:[JSON Validate]Total no of aps in the json 1 
+
+251106-23:20:46.321006 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:681:[JSON Validate]AP Count 1: 
+
+251106-23:20:46.321033 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:686:[JSON Validate]Node MAC Address: 28-74-f5-72-0a-af
+
+251106-23:20:46.321056 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:692:[JSON Validate]Node IP Address: 192.168.1.1
+
+251106-23:20:46.321080 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:698:[JSON Validate]Backhaul Mac Address: 28-74-f5-72-0a-af
+
+251106-23:20:46.321104 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:703:[JSON Validate]Gateway: 1
+
+251106-23:20:46.321128 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:715:[JSON Validate]Backhaul IP Address: 192.168.1.1
+
+251106-23:20:46.321151 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:721:[JSON Validate]Backhaul Quality: good
+
+251106-23:20:46.321174 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:726:[JSON Validate]Online: 1
+
+251106-23:20:46.321197 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:731:[JSON Validate]Backhaul Connected: 1
+
+251106-23:20:46.321240 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:736:[JSON Validate]Cost To Gateway: 0
+
+251106-23:20:46.321266 [DDM,debug,5921]  - - - meshctl_jsonDataValidate:741:[JSON Validate]Seconds Since Updated: 6
+
+251106-23:20:46.321289 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:185:[getUniumMesh]Filling structure from json data.
+
+251106-23:20:46.321316 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:46.321340 [DDM,debug,5921]  - - - meshctl_jsonDataStructFill:790:Role:[ROOT] mac:[28:74:f5:72:0a:af]
+251106-23:20:46.321364 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:46.321395 [DDM,debug,5921]  - - - meshctl_getUniumMeshTopoInfo:211:[getUniumMesh]Releasing resorces for json data and structure.
+
+251106-23:20:46.321419 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:223:[Fill AP Struct]Filling Mesh Network Info from json data
+
+251106-23:20:46.321442 [DDM,debug,5921]  - - - meshctl_getApsCount:942:[ApsCount]Total no of aps in the json 1 
+
+251106-23:20:46.321463 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:231:[Fill AP Struct]Releasing old memory
+251106-23:20:46.321487 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:245:[Fill AP Struct]Allocating memory [size: 2]
+
+251106-23:20:46.321509 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:253:[Fill AP Struct]Memory Allocated [0x55b12e6c20]
+
+251106-23:20:46.321533 [DDM,debug,5921]  - - - fillAPSStructure:958:[APS Struct Fill]Total no of aps in the json 1 
+
+251106-23:20:46.321556 [DDM,debug,5921]  - - - fillAPSStructure:961:[APS Struct Fill]Filling Ap[0 0x55b12e6c20]
+
+251106-23:20:46.321587 [DDM,debug,5921]  - - - fillBackhaulNodesStructure:1051:[Backhaul Struct Fill]Filling AP Backhauls[0x55b12e6f2b][MAC: 28-74-f5-72-0a-af]
+
+251106-23:20:46.321630 [DDM,debug,5921]  - - - fillSSIDStructure:1086:[SSID Struct Fill]Total no of ssids in the json array 4 
+
+251106-23:20:46.321657 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:ba]
+251106-23:20:46.321682 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:be]
+251106-23:20:46.321707 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:267:[meshctl] Time taken by Ap struct fill[meshctl_fillMeshNetworkInfo] is [0]
+251106-23:20:46.321730 [DDM,debug,5921]  - - - fillLinksStructure:1128:[Link Struct Fill]Updating Links from current mesh topo.
+251106-23:20:46.321752 [DDM,debug,5921]  - - - fillLinksStructure:1133:[Ethernet Ports][Mesh Port Value: 0]
+251106-23:20:46.321843 [DDM,debug,5921]  - - - meshctl_changeMacFormat:2090:[changing mac format]converted MACAddress is:[28:74:f5:72:0a:af]
+251106-23:20:46.321870 [DDM,debug,5921]  - - - meshctl_GetOPS:37:[getting OPS] request recieved to get OPS of node:[28:74:f5:72:0a:af]
+251106-23:20:46.321911 [DDM,debug,5921]  - - - meshctl_GetOPS:44:[getting ops] node:[28:74:f5:72:0a:af] has OPS:[LPL2243007A4]
+251106-23:20:46.322009 [DDM,debug,5921]  - - - fillLinksStructure:1177:[Link Struct Fill]Total no of mesh-links in the ap[0] json array 0
+
+251106-23:20:46.322111 [DDM,debug,5921]  - - - meshctl_asymmtricLinksCheck:2671:[AsymmtricLinkCheck]Checking for asymmtric links[Link Count: 0]...
+251106-23:20:46.322198 [DDM,debug,5921]  - - - fillDerivedData:1781:[Update DerivedData]Going to update derived data with current links...
+
+251106-23:20:46.322293 [DDM,debug,5921]  - - - updateDerivedData:2208:[UpdateDerivedData]Terminating prevDerivedData Loop Due to Blank Entry at [index: 0]
+
+251106-23:20:46.322470 [DDM,debug,5921]  - - - fillLinksStructure:1262:[meshctl-unium] Total Backhaul ports = 0
+251106-23:20:46.322570 [DDM,debug,5921]  - - - meshctl_fillMeshNetworkInfo:276:[meshctl] Time taken by link struct fill[meshctl_fillMeshNetworkInfo] is [1]
+251106-23:20:46.322771 [DDM,debug,5921]  - - - meshctl_updateModelName:2755:[UpdateNodeModelName]Node mac[28:74:f5:72:0a:af] Model Name[FastMile 5G Gateway 3.2]
+251106-23:20:46.322861 [DDM,debug,5921]  - - - meshctl_getTopoInfo:163:[unium get] total no of node is[1]
+251106-23:20:46.322948 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:376:[updating network table]total no of:[1] node recieved from current mesh topo
+251106-23:20:46.323040 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:385:[updating network table]meshctl current status:[Mesh Topo Learnt][currMeshNodes: 1][meshNodes: 1]
+251106-23:20:46.323123 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:567:[updating network table] handling mesh topo learnt case
+251106-23:20:46.323212 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1725:[TopoChanged]MeshNodes[1]CurrentUniumNodes[1]
+251106-23:20:46.323305 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1760:Debug for online status : currentMeshTopo[g_index].meshNodeOnline = 1, currentMeshTopo[g_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:46.323396 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1761:Debug for online status : meshNetworkTable[l_index].meshNodeStatus = ONLINE, meshNetworkTable[l_index].meshNodeMACAddress = 28:74:f5:72:0a:af
+
+251106-23:20:46.323483 [DDM,debug,5921]  - - - meshctl_UpdateMeshNodeStatus:1770:[updating node status] Node MACAddress:[28:74:f5:72:0a:af] status:[ONLINE]
+251106-23:20:46.323573 [DDM,debug,5921]  - - - meshctl_UpdateMeshNetworkTable:570:[updating network table]mesh topo changed:[FALSE]
+251106-23:20:46.323661 [DDM,debug,5921]  - - - mesh_handleMeshPolling:530:[meshctl] Time taken by Unium Poll[mesh_handleMeshPolling] is [7]
+251106-23:20:46.324612 [DDM,debug,5921]  - - - ddm_intf_getWorkRole:33:WorkRole is OK Value is Controller
+
+251106-23:20:46.324734 [DDM,debug,5921]  - - - ddm_isAsyncNotificationEnabled:100:asyncNotificationStatus = 0 option : 16
+
+251106-23:20:46.324821 [DDM,debug,5921]  - - - meshctl_proccessSessionCommandLinks:2277:mobile session not alive
+
+251106-23:20:46.324947 [DDM,debug,5921]  - - - ddm_eventHandler:2705:msg [0x7fd940e718] 
+
+251106-23:20:46.325046 [DDM,debug,5921]  - - - deQueue:128:DEBUG : Read queue 1
+

@@ -1,0 +1,12 @@
+/usr/bin/run_aicontroller.sh
+/usr/bin/aci
+/usr/etc/localrrm/agent_scan.conf
+/usr/lib/libnillocalRRM.so
+/usr/bin/run_localrrm.sh
+/usr/bin/run_aiagent.sh
+/usr/etc/localrrm/ReleaseNotes
+/usr/lib/libmeshmsg.so
+/usr/bin/ai-agent
+/usr/etc/localrrm/ai-configs.conf
+/usr/bin/get_localrrm_log.sh
+/usr/bin/ai_controller

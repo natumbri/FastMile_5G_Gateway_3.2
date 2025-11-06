@@ -1,0 +1,10 @@
+Package: ubuswrapper
+Version: 1
+Depends: libc, libubus20210630, libubox20210516, libblobmsg-json20210516, libstdcpp6
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/feeds/MW/CSL/ubuswrapper
+SourceName: ubuswrapper
+Section: nokia
+SourceDateEpoch: 1635756946
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 172790
+Description:  ubuswrapper driver support library and utility

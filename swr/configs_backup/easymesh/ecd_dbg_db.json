@@ -1,0 +1,22 @@
+{
+    "version": "1.0.0",
+    "last updated": "Thursday Nov 06 2025 13:32:32.52178 CET",
+    "log-destination": "null",
+    "map-log-configuration": {
+        "map.1905": "info",
+        "map.library": "info",
+        "map.controller": "info",
+        "map.vendor-ipc": "info"
+    },
+    "ecd-log-configuration": {
+        "root": "info",
+        "root.graph": "info",
+        "root.configuration": "info",
+        "root.rest": "info",
+        "root.steering": "info",
+        "root.mgmt": "info",
+        "root.data": "info",
+        "root.controller": "info",
+        "root.de": "info"
+    }
+}

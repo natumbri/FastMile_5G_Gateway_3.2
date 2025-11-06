@@ -1,0 +1,14 @@
+Package: libxml2
+Version: 2.9.12-1
+Depends: libc, libpthread, zlib
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/libs/libxml2
+SourceName: libxml2
+License: MIT
+LicenseFiles: COPYING
+Section: libs
+SourceDateEpoch: 1649813324
+CPE-ID: cpe:/a:xmlsoft:libxml2
+Maintainer: Michael Heimpold <mhei@heimpold.de>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 621537
+Description:  A library for manipulating XML and HTML resources.

@@ -1,0 +1,14 @@
+Package: rtty-openssl
+Version: 6.6.1-1
+Depends: libc, libuwsc-openssl
+Provides: rtty
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/rtty-6.6.1/rtty
+SourceName: rtty-openssl
+License: LGPL-2.1
+LicenseFiles: LICENSE
+Section: utils
+SourceDateEpoch: 1617344732
+Maintainer: Jianhui Zhao <jianhuizhao329@gmail.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 17298
+Description:  Access your terminals from anywhere via the web

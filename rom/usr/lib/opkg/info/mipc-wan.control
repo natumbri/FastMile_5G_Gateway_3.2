@@ -1,0 +1,12 @@
+Package: mipc-wan
+Version: 1.0-1
+Depends: libc, mipc, libubus20210630, libubox20210516, libjson-c5, libuci20130104, libdtmf_detect
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/network/utils/mipc-wan
+SourceName: mipc-wan
+License: GPL-2.0
+Section: MTK Properties
+SourceDateEpoch: 1651899105
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 47350
+Description:  mipc-wan is a command line tool for controlling Mediatek mobile broadband modems using
+ the MICP APIs.

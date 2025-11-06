@@ -1,0 +1,107 @@
+{
+    "Default": {
+       "Default": {
+  			"LogDetectorConfig": [
+  			  {
+  			    "LogFileName": "/log/lowSeverity",
+  			    "PatternMatch": false,
+  			    "PatternList": [
+  			    ],
+  			    "TriggerEvent": 1
+  			  },
+  			  {
+  			    "LogFileName": "/log/rmem/current",
+  			    "PatternMatch": false,
+  			    "PatternList": [
+  			    ],
+  			    "TriggerEvent": 2
+  			  }
+  			],
+  			"MQTTDetectorConfig": [
+  			],
+  			"UbusEventDetectorConfig": [
+  			],
+  			"DatabaseDetectorConfig": [
+  			],
+  			"ResourceDetectorconfig": [
+  			  {
+  			    "MonitorName": "systemFreeMem",
+  			    "Enabled": 0,
+  			    "Interval": 3600,
+  			    "NormalRangeMin": 30,
+  			    "NormalRangeMax": 512,
+  			    "YellowRangeMin": 5,
+  			    "YellowRangeMax": 30,
+  			    "RedRangeMin": 0,
+  			    "RedRangeMax": 5,
+  			    "YellowEventToTrigger": 10,
+  			    "RedEventToTrigger": 11,
+  			    "HistCount": 5,
+  			    "ParameterList":[]
+  			  },
+  			  {
+  			    "MonitorName": "sysCPULoadPercCurrent",
+  			    "Enabled": 0,
+  			    "Interval": 3600,
+  			    "NormalRangeMin": 0,
+  			    "NormalRangeMax": 400,
+  			    "YellowRangeMin": 400,
+  			    "YellowRangeMax": 600,
+  			    "RedRangeMin": 600,
+  			    "RedRangeMax": 65535,
+  			    "YellowEventToTrigger": 12,
+  			    "RedEventToTrigger": 13,
+  			    "HistCount": 3,
+  			    "ParameterList":[]
+  			  },
+  			  {
+  			    "MonitorName": "processMemUsageCurrent",
+  			    "Enabled": 0,
+  			    "Interval": 3600,
+  			    "NormalRangeMin": 0,
+  			    "NormalRangeMax": 18688,
+  			    "YellowRangeMin": 18688,
+  			    "YellowRangeMax": 21760,
+  			    "RedRangeMin": 21760,
+  			    "RedRangeMax": 65535,
+  			    "YellowEventToTrigger": 14,
+  			    "RedEventToTrigger": 15,
+  			    "HistCount": 3,
+  			    "ParameterList":["cfgmgr"]
+  			  },
+  			  {
+  			    "MonitorName": "processMemUsageCurrent",
+  			    "Enabled": 0,
+  			    "Interval": 3600,
+  			    "NormalRangeMin": 0,
+  			    "NormalRangeMax": 18688,
+  			    "YellowRangeMin": 18688,
+  			    "YellowRangeMax": 21760,
+  			    "RedRangeMin": 21760,
+  			    "RedRangeMax": 65535,
+  			    "YellowEventToTrigger": 16,
+  			    "RedEventToTrigger": 17,
+  			    "HistCount": 3,
+  			    "ParameterList":["tr_agent"]
+  			  }
+  			]
+ 		},
+       "FWAG": {
+ 		}
+  	},
+    "HB5GGW": {
+       "Default": {
+ 		},
+       "TMUS": {
+ 		}
+  	},
+    "5GGW3-OMNI-1": {
+       "Default": {
+ 		},
+       "FWAG": {
+ 		}
+  	}  	
+}
+
+
+

@@ -1,0 +1,26 @@
+251106-12:32:29.883294 [SyncMgr,info,3234] jsonConfig_Parser: length: 1
+251106-12:32:29.883399 [SyncMgr,info,3234] jsonConfig_Parser: ==============================sys config=========================
+251106-12:32:29.883422 [SyncMgr,info,3234] jsonConfig_Parser: ifNname           = lo
+251106-12:32:29.883443 [SyncMgr,info,3234] jsonConfig_Parser: Domain            = LocalModem
+251106-12:32:29.883463 [SyncMgr,info,3234] jsonConfig_Parser: AllInOne            = 1
+251106-12:32:29.883482 [SyncMgr,info,3234] jsonConfig_Parser: HeartBeatInterval = 1
+251106-12:32:29.883502 [SyncMgr,info,3234] jsonConfig_Parser: IPVersion         = 4
+251106-12:32:29.883522 [SyncMgr,info,3234] jsonConfig_Parser: timeout_count     = 3
+251106-12:32:29.883541 [SyncMgr,info,3234] jsonConfig_Parser: vlan_enable       = 0
+251106-12:32:29.883562 [SyncMgr,info,3234] jsonConfig_Parser: 0:Local          = /tmp/modem/log
+251106-12:32:29.883582 [SyncMgr,info,3234] jsonConfig_Parser: 0:Remote         = /log
+251106-12:32:29.883602 [SyncMgr,info,3234] jsonConfig_Parser: cfg->ControllerLoopbackIPVersion       = 4
+251106-12:32:29.883621 [SyncMgr,info,3234] jsonConfig_Parser: ==================================================================
+251106-12:32:29.884992 [SyncMgr,debug,3234] mqtt_init: wait for connecting to mqtt broker
+251106-12:32:29.927660 [SyncMgr,debug,3234] mqtt_init: wait for connecting to mqtt broker
+251106-12:32:29.928823 [SyncMgr,info,4579] syncMgr_connect_callback: succeed to connect to mqtt 
+251106-12:32:29.937812 [SyncMgr,info,3234] main: mqtt_init done!
+251106-12:32:29.937946 [SyncMgr,info,3234] main: pub main chip up
+251106-12:32:29.937973 [SyncMgr,info,3234] main_loop: Entering main loop, start initing socket
+251106-12:32:29.937995 [SyncMgr,info,3234] getIPAddr: getIPAddr enter into: ifName=lo
+251106-12:32:29.938096 [SyncMgr,info,3234] initMulticastSocket: create multicast socket
+251106-12:32:29.938131 [SyncMgr,info,3234] getIPAddr: getIPAddr enter into: ifName=lo
+251106-12:32:29.938184 [SyncMgr,info,3234] createUnicastSocket: Create unicast socket
+251106-12:32:29.938232 [SyncMgr,info,3234] sendMulticastPacket: send Multi package,content is !!!SensitiveInfo=>!!! {"MessageId":"SyncChannelConfig","Content":{"IPVersion":4,"IPAddr":"127.0.0.1","Port":53536,"DBUSPort":5001,"VLANId":0,"CommunicationKey":123456}}
+251106-12:32:30.814117 [SyncMgr,info,3234] main_loop: pub modem chip up
+251106-12:32:30.814216 [SyncMgr,info,3234] main_loop: Pub modem chip up alarm finished,pubbed_modem_chipdown is 0,syncMode is 1

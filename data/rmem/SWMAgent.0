@@ -1,0 +1,822 @@
+251106-22:12:32.878048 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3479, "Content": { "RequestMSGSequence": 3479 } } 
+251106-22:12:42.879963 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3480, "Content": { "RequestMSGSequence": 3480 } } 
+251106-22:12:52.877527 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3481, "Content": { "RequestMSGSequence": 3481 } } 
+251106-22:13:02.883190 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3482, "Content": { "RequestMSGSequence": 3482 } } 
+251106-22:13:12.879557 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3483, "Content": { "RequestMSGSequence": 3483 } } 
+251106-22:13:22.882676 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3484, "Content": { "RequestMSGSequence": 3484 } } 
+251106-22:13:32.877175 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3485, "Content": { "RequestMSGSequence": 3485 } } 
+251106-22:13:42.885302 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3486, "Content": { "RequestMSGSequence": 3486 } } 
+251106-22:13:52.876826 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3487, "Content": { "RequestMSGSequence": 3487 } } 
+251106-22:14:02.876325 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3488, "Content": { "RequestMSGSequence": 3488 } } 
+251106-22:14:12.884479 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3489, "Content": { "RequestMSGSequence": 3489 } } 
+251106-22:14:22.879252 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3490, "Content": { "RequestMSGSequence": 3490 } } 
+251106-22:14:32.877230 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3491, "Content": { "RequestMSGSequence": 3491 } } 
+251106-22:14:42.876547 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3492, "Content": { "RequestMSGSequence": 3492 } } 
+251106-22:14:52.882724 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3493, "Content": { "RequestMSGSequence": 3493 } } 
+251106-22:15:02.880091 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3494, "Content": { "RequestMSGSequence": 3494 } } 
+251106-22:15:12.878430 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3495, "Content": { "RequestMSGSequence": 3495 } } 
+251106-22:15:22.880533 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3496, "Content": { "RequestMSGSequence": 3496 } } 
+251106-22:15:32.880497 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3497, "Content": { "RequestMSGSequence": 3497 } } 
+251106-22:15:42.880465 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3498, "Content": { "RequestMSGSequence": 3498 } } 
+251106-22:15:52.878092 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3499, "Content": { "RequestMSGSequence": 3499 } } 
+251106-22:16:02.882839 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3500, "Content": { "RequestMSGSequence": 3500 } } 
+251106-22:16:12.883456 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3501, "Content": { "RequestMSGSequence": 3501 } } 
+251106-22:16:22.876775 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3502, "Content": { "RequestMSGSequence": 3502 } } 
+251106-22:16:32.878467 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3503, "Content": { "RequestMSGSequence": 3503 } } 
+251106-22:16:42.876312 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3504, "Content": { "RequestMSGSequence": 3504 } } 
+251106-22:16:52.878684 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3505, "Content": { "RequestMSGSequence": 3505 } } 
+251106-22:17:02.880281 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3506, "Content": { "RequestMSGSequence": 3506 } } 
+251106-22:17:12.882321 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3507, "Content": { "RequestMSGSequence": 3507 } } 
+251106-22:17:22.880883 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3508, "Content": { "RequestMSGSequence": 3508 } } 
+251106-22:17:32.879286 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3509, "Content": { "RequestMSGSequence": 3509 } } 
+251106-22:17:42.877695 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3510, "Content": { "RequestMSGSequence": 3510 } } 
+251106-22:17:52.882921 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3511, "Content": { "RequestMSGSequence": 3511 } } 
+251106-22:18:02.879418 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3512, "Content": { "RequestMSGSequence": 3512 } } 
+251106-22:18:12.879579 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3513, "Content": { "RequestMSGSequence": 3513 } } 
+251106-22:18:22.885268 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3514, "Content": { "RequestMSGSequence": 3514 } } 
+251106-22:18:32.880335 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3515, "Content": { "RequestMSGSequence": 3515 } } 
+251106-22:18:42.877032 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3516, "Content": { "RequestMSGSequence": 3516 } } 
+251106-22:18:52.876856 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3517, "Content": { "RequestMSGSequence": 3517 } } 
+251106-22:19:02.877808 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3518, "Content": { "RequestMSGSequence": 3518 } } 
+251106-22:19:12.879552 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3519, "Content": { "RequestMSGSequence": 3519 } } 
+251106-22:19:22.882309 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3520, "Content": { "RequestMSGSequence": 3520 } } 
+251106-22:19:32.879631 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3521, "Content": { "RequestMSGSequence": 3521 } } 
+251106-22:19:42.883284 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3522, "Content": { "RequestMSGSequence": 3522 } } 
+251106-22:19:52.884112 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3523, "Content": { "RequestMSGSequence": 3523 } } 
+251106-22:20:02.880788 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3524, "Content": { "RequestMSGSequence": 3524 } } 
+251106-22:20:12.876814 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3525, "Content": { "RequestMSGSequence": 3525 } } 
+251106-22:20:22.884645 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3526, "Content": { "RequestMSGSequence": 3526 } } 
+251106-22:20:32.876293 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3527, "Content": { "RequestMSGSequence": 3527 } } 
+251106-22:20:42.878296 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3528, "Content": { "RequestMSGSequence": 3528 } } 
+251106-22:20:52.881251 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3529, "Content": { "RequestMSGSequence": 3529 } } 
+251106-22:21:02.878231 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3530, "Content": { "RequestMSGSequence": 3530 } } 
+251106-22:21:12.879813 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3531, "Content": { "RequestMSGSequence": 3531 } } 
+251106-22:21:22.877456 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3532, "Content": { "RequestMSGSequence": 3532 } } 
+251106-22:21:32.880965 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3533, "Content": { "RequestMSGSequence": 3533 } } 
+251106-22:21:42.881258 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3534, "Content": { "RequestMSGSequence": 3534 } } 
+251106-22:21:52.877368 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3535, "Content": { "RequestMSGSequence": 3535 } } 
+251106-22:22:02.882687 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3536, "Content": { "RequestMSGSequence": 3536 } } 
+251106-22:22:12.878871 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3537, "Content": { "RequestMSGSequence": 3537 } } 
+251106-22:22:22.877049 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3538, "Content": { "RequestMSGSequence": 3538 } } 
+251106-22:22:32.882291 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3539, "Content": { "RequestMSGSequence": 3539 } } 
+251106-22:22:42.878204 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3540, "Content": { "RequestMSGSequence": 3540 } } 
+251106-22:22:52.884157 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3541, "Content": { "RequestMSGSequence": 3541 } } 
+251106-22:23:02.881524 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3542, "Content": { "RequestMSGSequence": 3542 } } 
+251106-22:23:12.876670 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3543, "Content": { "RequestMSGSequence": 3543 } } 
+251106-22:23:22.880661 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3544, "Content": { "RequestMSGSequence": 3544 } } 
+251106-22:23:32.881265 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3545, "Content": { "RequestMSGSequence": 3545 } } 
+251106-22:23:42.883277 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3546, "Content": { "RequestMSGSequence": 3546 } } 
+251106-22:23:52.877100 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3547, "Content": { "RequestMSGSequence": 3547 } } 
+251106-22:24:02.884663 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3548, "Content": { "RequestMSGSequence": 3548 } } 
+251106-22:24:12.876296 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3549, "Content": { "RequestMSGSequence": 3549 } } 
+251106-22:24:22.877676 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3550, "Content": { "RequestMSGSequence": 3550 } } 
+251106-22:24:32.879120 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3551, "Content": { "RequestMSGSequence": 3551 } } 
+251106-22:24:42.879235 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3552, "Content": { "RequestMSGSequence": 3552 } } 
+251106-22:24:52.879588 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3553, "Content": { "RequestMSGSequence": 3553 } } 
+251106-22:25:02.876737 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3554, "Content": { "RequestMSGSequence": 3554 } } 
+251106-22:25:12.878248 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3555, "Content": { "RequestMSGSequence": 3555 } } 
+251106-22:25:22.877898 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3556, "Content": { "RequestMSGSequence": 3556 } } 
+251106-22:25:32.884328 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3557, "Content": { "RequestMSGSequence": 3557 } } 
+251106-22:25:42.880410 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3558, "Content": { "RequestMSGSequence": 3558 } } 
+251106-22:25:52.877663 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3559, "Content": { "RequestMSGSequence": 3559 } } 
+251106-22:26:02.883324 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3560, "Content": { "RequestMSGSequence": 3560 } } 
+251106-22:26:12.877446 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3561, "Content": { "RequestMSGSequence": 3561 } } 
+251106-22:26:22.884721 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3562, "Content": { "RequestMSGSequence": 3562 } } 
+251106-22:26:32.878088 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3563, "Content": { "RequestMSGSequence": 3563 } } 
+251106-22:26:42.877185 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3564, "Content": { "RequestMSGSequence": 3564 } } 
+251106-22:26:52.880710 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3565, "Content": { "RequestMSGSequence": 3565 } } 
+251106-22:27:02.876382 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3566, "Content": { "RequestMSGSequence": 3566 } } 
+251106-22:27:12.876444 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3567, "Content": { "RequestMSGSequence": 3567 } } 
+251106-22:27:22.877480 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3568, "Content": { "RequestMSGSequence": 3568 } } 
+251106-22:27:32.877925 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3569, "Content": { "RequestMSGSequence": 3569 } } 
+251106-22:27:42.884281 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3570, "Content": { "RequestMSGSequence": 3570 } } 
+251106-22:27:52.878879 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3571, "Content": { "RequestMSGSequence": 3571 } } 
+251106-22:28:02.878596 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3572, "Content": { "RequestMSGSequence": 3572 } } 
+251106-22:28:12.877019 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3573, "Content": { "RequestMSGSequence": 3573 } } 
+251106-22:28:22.881264 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3574, "Content": { "RequestMSGSequence": 3574 } } 
+251106-22:28:32.882546 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3575, "Content": { "RequestMSGSequence": 3575 } } 
+251106-22:28:42.879253 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3576, "Content": { "RequestMSGSequence": 3576 } } 
+251106-22:28:52.882237 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3577, "Content": { "RequestMSGSequence": 3577 } } 
+251106-22:29:02.877105 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3578, "Content": { "RequestMSGSequence": 3578 } } 
+251106-22:29:12.880751 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3579, "Content": { "RequestMSGSequence": 3579 } } 
+251106-22:29:22.877943 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3580, "Content": { "RequestMSGSequence": 3580 } } 
+251106-22:29:32.880447 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3581, "Content": { "RequestMSGSequence": 3581 } } 
+251106-22:29:42.876966 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3582, "Content": { "RequestMSGSequence": 3582 } } 
+251106-22:29:52.877394 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3583, "Content": { "RequestMSGSequence": 3583 } } 
+251106-22:30:02.886242 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3584, "Content": { "RequestMSGSequence": 3584 } } 
+251106-22:30:12.879309 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3585, "Content": { "RequestMSGSequence": 3585 } } 
+251106-22:30:22.876222 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3586, "Content": { "RequestMSGSequence": 3586 } } 
+251106-22:30:32.880341 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3587, "Content": { "RequestMSGSequence": 3587 } } 
+251106-22:30:42.879467 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3588, "Content": { "RequestMSGSequence": 3588 } } 
+251106-22:30:52.877215 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3589, "Content": { "RequestMSGSequence": 3589 } } 
+251106-22:31:02.876732 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3590, "Content": { "RequestMSGSequence": 3590 } } 
+251106-22:31:12.881510 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3591, "Content": { "RequestMSGSequence": 3591 } } 
+251106-22:31:22.883270 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3592, "Content": { "RequestMSGSequence": 3592 } } 
+251106-22:31:32.875995 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3593, "Content": { "RequestMSGSequence": 3593 } } 
+251106-22:31:42.878964 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3594, "Content": { "RequestMSGSequence": 3594 } } 
+251106-22:31:52.881977 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3595, "Content": { "RequestMSGSequence": 3595 } } 
+251106-22:32:02.880393 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3596, "Content": { "RequestMSGSequence": 3596 } } 
+251106-22:32:12.883907 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3597, "Content": { "RequestMSGSequence": 3597 } } 
+251106-22:32:22.878933 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3598, "Content": { "RequestMSGSequence": 3598 } } 
+251106-22:32:32.879855 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3599, "Content": { "RequestMSGSequence": 3599 } } 
+251106-22:32:42.876830 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3600, "Content": { "RequestMSGSequence": 3600 } } 
+251106-22:32:52.883442 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3601, "Content": { "RequestMSGSequence": 3601 } } 
+251106-22:33:02.877470 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3602, "Content": { "RequestMSGSequence": 3602 } } 
+251106-22:33:12.876529 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3603, "Content": { "RequestMSGSequence": 3603 } } 
+251106-22:33:22.884277 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3604, "Content": { "RequestMSGSequence": 3604 } } 
+251106-22:33:32.884013 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3605, "Content": { "RequestMSGSequence": 3605 } } 
+251106-22:33:42.877662 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3606, "Content": { "RequestMSGSequence": 3606 } } 
+251106-22:33:52.877594 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3607, "Content": { "RequestMSGSequence": 3607 } } 
+251106-22:34:02.876758 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3608, "Content": { "RequestMSGSequence": 3608 } } 
+251106-22:34:12.880837 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3609, "Content": { "RequestMSGSequence": 3609 } } 
+251106-22:34:22.876700 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3610, "Content": { "RequestMSGSequence": 3610 } } 
+251106-22:34:32.881211 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3611, "Content": { "RequestMSGSequence": 3611 } } 
+251106-22:34:42.876567 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3612, "Content": { "RequestMSGSequence": 3612 } } 
+251106-22:34:52.876698 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3613, "Content": { "RequestMSGSequence": 3613 } } 
+251106-22:35:02.884306 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3614, "Content": { "RequestMSGSequence": 3614 } } 
+251106-22:35:12.878342 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3615, "Content": { "RequestMSGSequence": 3615 } } 
+251106-22:35:22.881450 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3616, "Content": { "RequestMSGSequence": 3616 } } 
+251106-22:35:32.877193 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3617, "Content": { "RequestMSGSequence": 3617 } } 
+251106-22:35:42.880280 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3618, "Content": { "RequestMSGSequence": 3618 } } 
+251106-22:35:52.876703 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3619, "Content": { "RequestMSGSequence": 3619 } } 
+251106-22:36:02.877624 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3620, "Content": { "RequestMSGSequence": 3620 } } 
+251106-22:36:12.876274 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3621, "Content": { "RequestMSGSequence": 3621 } } 
+251106-22:36:22.884580 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3622, "Content": { "RequestMSGSequence": 3622 } } 
+251106-22:36:32.879067 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3623, "Content": { "RequestMSGSequence": 3623 } } 
+251106-22:36:42.877651 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3624, "Content": { "RequestMSGSequence": 3624 } } 
+251106-22:36:52.877529 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3625, "Content": { "RequestMSGSequence": 3625 } } 
+251106-22:37:02.884498 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3626, "Content": { "RequestMSGSequence": 3626 } } 
+251106-22:37:12.878852 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3627, "Content": { "RequestMSGSequence": 3627 } } 
+251106-22:37:22.883191 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3628, "Content": { "RequestMSGSequence": 3628 } } 
+251106-22:37:32.883412 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3629, "Content": { "RequestMSGSequence": 3629 } } 
+251106-22:37:42.876645 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3630, "Content": { "RequestMSGSequence": 3630 } } 
+251106-22:37:52.877967 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3631, "Content": { "RequestMSGSequence": 3631 } } 
+251106-22:38:02.880294 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3632, "Content": { "RequestMSGSequence": 3632 } } 
+251106-22:38:12.879976 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3633, "Content": { "RequestMSGSequence": 3633 } } 
+251106-22:38:22.875923 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3634, "Content": { "RequestMSGSequence": 3634 } } 
+251106-22:38:32.879212 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3635, "Content": { "RequestMSGSequence": 3635 } } 
+251106-22:38:42.878180 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3636, "Content": { "RequestMSGSequence": 3636 } } 
+251106-22:38:52.885118 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3637, "Content": { "RequestMSGSequence": 3637 } } 
+251106-22:39:02.876432 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3638, "Content": { "RequestMSGSequence": 3638 } } 
+251106-22:39:12.878022 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3639, "Content": { "RequestMSGSequence": 3639 } } 
+251106-22:39:22.880995 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3640, "Content": { "RequestMSGSequence": 3640 } } 
+251106-22:39:32.881651 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3641, "Content": { "RequestMSGSequence": 3641 } } 
+251106-22:39:42.875905 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3642, "Content": { "RequestMSGSequence": 3642 } } 
+251106-22:39:52.882838 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3643, "Content": { "RequestMSGSequence": 3643 } } 
+251106-22:40:02.885215 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3644, "Content": { "RequestMSGSequence": 3644 } } 
+251106-22:40:12.880556 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3645, "Content": { "RequestMSGSequence": 3645 } } 
+251106-22:40:22.878910 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3646, "Content": { "RequestMSGSequence": 3646 } } 
+251106-22:40:32.877257 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3647, "Content": { "RequestMSGSequence": 3647 } } 
+251106-22:40:42.882001 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3648, "Content": { "RequestMSGSequence": 3648 } } 
+251106-22:40:52.880213 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3649, "Content": { "RequestMSGSequence": 3649 } } 
+251106-22:41:02.879860 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3650, "Content": { "RequestMSGSequence": 3650 } } 
+251106-22:41:12.878672 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3651, "Content": { "RequestMSGSequence": 3651 } } 
+251106-22:41:22.878138 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3652, "Content": { "RequestMSGSequence": 3652 } } 
+251106-22:41:32.880757 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3653, "Content": { "RequestMSGSequence": 3653 } } 
+251106-22:41:42.876431 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3654, "Content": { "RequestMSGSequence": 3654 } } 
+251106-22:41:52.879369 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3655, "Content": { "RequestMSGSequence": 3655 } } 
+251106-22:42:02.877074 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3656, "Content": { "RequestMSGSequence": 3656 } } 
+251106-22:42:12.885615 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3657, "Content": { "RequestMSGSequence": 3657 } } 
+251106-22:42:22.879091 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3658, "Content": { "RequestMSGSequence": 3658 } } 
+251106-22:42:32.876780 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3659, "Content": { "RequestMSGSequence": 3659 } } 
+251106-22:42:42.878335 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3660, "Content": { "RequestMSGSequence": 3660 } } 
+251106-22:42:52.878516 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3661, "Content": { "RequestMSGSequence": 3661 } } 
+251106-22:43:02.879266 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3662, "Content": { "RequestMSGSequence": 3662 } } 
+251106-22:43:12.883092 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3663, "Content": { "RequestMSGSequence": 3663 } } 
+251106-22:43:22.884067 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3664, "Content": { "RequestMSGSequence": 3664 } } 
+251106-22:43:32.877219 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3665, "Content": { "RequestMSGSequence": 3665 } } 
+251106-22:43:42.880201 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3666, "Content": { "RequestMSGSequence": 3666 } } 
+251106-22:43:52.879229 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3667, "Content": { "RequestMSGSequence": 3667 } } 
+251106-22:44:02.885279 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3668, "Content": { "RequestMSGSequence": 3668 } } 
+251106-22:44:12.876296 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3669, "Content": { "RequestMSGSequence": 3669 } } 
+251106-22:44:22.882204 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3670, "Content": { "RequestMSGSequence": 3670 } } 
+251106-22:44:32.877719 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3671, "Content": { "RequestMSGSequence": 3671 } } 
+251106-22:44:42.883603 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3672, "Content": { "RequestMSGSequence": 3672 } } 
+251106-22:44:52.879525 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3673, "Content": { "RequestMSGSequence": 3673 } } 
+251106-22:45:02.878183 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3674, "Content": { "RequestMSGSequence": 3674 } } 
+251106-22:45:12.877301 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3675, "Content": { "RequestMSGSequence": 3675 } } 
+251106-22:45:22.882647 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3676, "Content": { "RequestMSGSequence": 3676 } } 
+251106-22:45:32.876328 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3677, "Content": { "RequestMSGSequence": 3677 } } 
+251106-22:45:42.883233 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3678, "Content": { "RequestMSGSequence": 3678 } } 
+251106-22:45:52.883859 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3679, "Content": { "RequestMSGSequence": 3679 } } 
+251106-22:46:02.877436 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3680, "Content": { "RequestMSGSequence": 3680 } } 
+251106-22:46:12.880283 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3681, "Content": { "RequestMSGSequence": 3681 } } 
+251106-22:46:22.878323 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3682, "Content": { "RequestMSGSequence": 3682 } } 
+251106-22:46:32.876045 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3683, "Content": { "RequestMSGSequence": 3683 } } 
+251106-22:46:42.876433 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3684, "Content": { "RequestMSGSequence": 3684 } } 
+251106-22:46:52.880889 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3685, "Content": { "RequestMSGSequence": 3685 } } 
+251106-22:47:02.883565 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3686, "Content": { "RequestMSGSequence": 3686 } } 
+251106-22:47:12.877076 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3687, "Content": { "RequestMSGSequence": 3687 } } 
+251106-22:47:22.882158 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3688, "Content": { "RequestMSGSequence": 3688 } } 
+251106-22:47:32.880868 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3689, "Content": { "RequestMSGSequence": 3689 } } 
+251106-22:47:42.876433 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3690, "Content": { "RequestMSGSequence": 3690 } } 
+251106-22:47:52.883611 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3691, "Content": { "RequestMSGSequence": 3691 } } 
+251106-22:48:02.876440 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3692, "Content": { "RequestMSGSequence": 3692 } } 
+251106-22:48:12.878439 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3693, "Content": { "RequestMSGSequence": 3693 } } 
+251106-22:48:22.879077 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3694, "Content": { "RequestMSGSequence": 3694 } } 
+251106-22:48:32.886120 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3695, "Content": { "RequestMSGSequence": 3695 } } 
+251106-22:48:42.876986 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3696, "Content": { "RequestMSGSequence": 3696 } } 
+251106-22:48:52.876998 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3697, "Content": { "RequestMSGSequence": 3697 } } 
+251106-22:49:02.879941 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3698, "Content": { "RequestMSGSequence": 3698 } } 
+251106-22:49:12.876622 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3699, "Content": { "RequestMSGSequence": 3699 } } 
+251106-22:49:22.877926 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3700, "Content": { "RequestMSGSequence": 3700 } } 
+251106-22:49:32.886469 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3701, "Content": { "RequestMSGSequence": 3701 } } 
+251106-22:49:42.878087 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3702, "Content": { "RequestMSGSequence": 3702 } } 
+251106-22:49:52.880153 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3703, "Content": { "RequestMSGSequence": 3703 } } 
+251106-22:50:02.879645 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3704, "Content": { "RequestMSGSequence": 3704 } } 
+251106-22:50:12.878379 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3705, "Content": { "RequestMSGSequence": 3705 } } 
+251106-22:50:22.881649 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3706, "Content": { "RequestMSGSequence": 3706 } } 
+251106-22:50:32.876539 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3707, "Content": { "RequestMSGSequence": 3707 } } 
+251106-22:50:42.878721 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3708, "Content": { "RequestMSGSequence": 3708 } } 
+251106-22:50:52.883310 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3709, "Content": { "RequestMSGSequence": 3709 } } 
+251106-22:51:02.878296 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3710, "Content": { "RequestMSGSequence": 3710 } } 
+251106-22:51:12.876668 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3711, "Content": { "RequestMSGSequence": 3711 } } 
+251106-22:51:22.882500 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3712, "Content": { "RequestMSGSequence": 3712 } } 
+251106-22:51:32.878563 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3713, "Content": { "RequestMSGSequence": 3713 } } 
+251106-22:51:42.882164 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3714, "Content": { "RequestMSGSequence": 3714 } } 
+251106-22:51:52.882393 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3715, "Content": { "RequestMSGSequence": 3715 } } 
+251106-22:52:02.879058 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3716, "Content": { "RequestMSGSequence": 3716 } } 
+251106-22:52:12.876667 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3717, "Content": { "RequestMSGSequence": 3717 } } 
+251106-22:52:22.879069 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3718, "Content": { "RequestMSGSequence": 3718 } } 
+251106-22:52:32.876804 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3719, "Content": { "RequestMSGSequence": 3719 } } 
+251106-22:52:42.883452 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3720, "Content": { "RequestMSGSequence": 3720 } } 
+251106-22:52:52.876109 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3721, "Content": { "RequestMSGSequence": 3721 } } 
+251106-22:53:02.879541 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3722, "Content": { "RequestMSGSequence": 3722 } } 
+251106-22:53:12.882015 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3723, "Content": { "RequestMSGSequence": 3723 } } 
+251106-22:53:22.877752 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3724, "Content": { "RequestMSGSequence": 3724 } } 
+251106-22:53:32.878204 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3725, "Content": { "RequestMSGSequence": 3725 } } 
+251106-22:53:42.881839 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3726, "Content": { "RequestMSGSequence": 3726 } } 
+251106-22:53:52.878931 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3727, "Content": { "RequestMSGSequence": 3727 } } 
+251106-22:54:02.879693 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3728, "Content": { "RequestMSGSequence": 3728 } } 
+251106-22:54:12.883904 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3729, "Content": { "RequestMSGSequence": 3729 } } 
+251106-22:54:22.884039 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3730, "Content": { "RequestMSGSequence": 3730 } } 
+251106-22:54:32.877117 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3731, "Content": { "RequestMSGSequence": 3731 } } 
+251106-22:54:42.880282 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3732, "Content": { "RequestMSGSequence": 3732 } } 
+251106-22:54:52.882004 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3733, "Content": { "RequestMSGSequence": 3733 } } 
+251106-22:55:02.884583 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3734, "Content": { "RequestMSGSequence": 3734 } } 
+251106-22:55:12.886227 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3735, "Content": { "RequestMSGSequence": 3735 } } 
+251106-22:55:22.884003 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3736, "Content": { "RequestMSGSequence": 3736 } } 
+251106-22:55:32.878988 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3737, "Content": { "RequestMSGSequence": 3737 } } 
+251106-22:55:42.876794 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3738, "Content": { "RequestMSGSequence": 3738 } } 
+251106-22:55:52.878858 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3739, "Content": { "RequestMSGSequence": 3739 } } 
+251106-22:56:02.879938 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3740, "Content": { "RequestMSGSequence": 3740 } } 
+251106-22:56:12.878435 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3741, "Content": { "RequestMSGSequence": 3741 } } 
+251106-22:56:22.882812 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3742, "Content": { "RequestMSGSequence": 3742 } } 
+251106-22:56:32.878427 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3743, "Content": { "RequestMSGSequence": 3743 } } 
+251106-22:56:42.880357 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3744, "Content": { "RequestMSGSequence": 3744 } } 
+251106-22:56:52.876602 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3745, "Content": { "RequestMSGSequence": 3745 } } 
+251106-22:57:02.878273 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3746, "Content": { "RequestMSGSequence": 3746 } } 
+251106-22:57:12.880090 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3747, "Content": { "RequestMSGSequence": 3747 } } 
+251106-22:57:22.878978 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3748, "Content": { "RequestMSGSequence": 3748 } } 
+251106-22:57:32.880062 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3749, "Content": { "RequestMSGSequence": 3749 } } 
+251106-22:57:42.884495 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3750, "Content": { "RequestMSGSequence": 3750 } } 
+251106-22:57:52.876273 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3751, "Content": { "RequestMSGSequence": 3751 } } 
+251106-22:58:02.881706 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3752, "Content": { "RequestMSGSequence": 3752 } } 
+251106-22:58:12.881203 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3753, "Content": { "RequestMSGSequence": 3753 } } 
+251106-22:58:22.883595 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3754, "Content": { "RequestMSGSequence": 3754 } } 
+251106-22:58:32.875881 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3755, "Content": { "RequestMSGSequence": 3755 } } 
+251106-22:58:42.880353 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3756, "Content": { "RequestMSGSequence": 3756 } } 
+251106-22:58:52.883716 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3757, "Content": { "RequestMSGSequence": 3757 } } 
+251106-22:59:02.880071 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3758, "Content": { "RequestMSGSequence": 3758 } } 
+251106-22:59:12.879747 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3759, "Content": { "RequestMSGSequence": 3759 } } 
+251106-22:59:22.879572 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3760, "Content": { "RequestMSGSequence": 3760 } } 
+251106-22:59:32.881565 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3761, "Content": { "RequestMSGSequence": 3761 } } 
+251106-22:59:42.880942 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3762, "Content": { "RequestMSGSequence": 3762 } } 
+251106-22:59:52.880004 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3763, "Content": { "RequestMSGSequence": 3763 } } 
+251106-23:00:02.882451 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3764, "Content": { "RequestMSGSequence": 3764 } } 
+251106-23:00:12.879117 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3765, "Content": { "RequestMSGSequence": 3765 } } 
+251106-23:00:22.882115 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3766, "Content": { "RequestMSGSequence": 3766 } } 
+251106-23:00:32.883990 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3767, "Content": { "RequestMSGSequence": 3767 } } 
+251106-23:00:42.882370 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3768, "Content": { "RequestMSGSequence": 3768 } } 
+251106-23:00:52.878538 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3769, "Content": { "RequestMSGSequence": 3769 } } 
+251106-23:01:02.876343 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3770, "Content": { "RequestMSGSequence": 3770 } } 
+251106-23:01:12.886749 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3771, "Content": { "RequestMSGSequence": 3771 } } 
+251106-23:01:22.877646 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3772, "Content": { "RequestMSGSequence": 3772 } } 
+251106-23:01:32.882347 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3773, "Content": { "RequestMSGSequence": 3773 } } 
+251106-23:01:42.878158 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3774, "Content": { "RequestMSGSequence": 3774 } } 
+251106-23:01:52.876730 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3775, "Content": { "RequestMSGSequence": 3775 } } 
+251106-23:02:02.879465 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3776, "Content": { "RequestMSGSequence": 3776 } } 
+251106-23:02:12.878287 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3777, "Content": { "RequestMSGSequence": 3777 } } 
+251106-23:02:22.879895 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3778, "Content": { "RequestMSGSequence": 3778 } } 
+251106-23:02:32.875982 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3779, "Content": { "RequestMSGSequence": 3779 } } 
+251106-23:02:42.875999 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3780, "Content": { "RequestMSGSequence": 3780 } } 
+251106-23:02:52.876780 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3781, "Content": { "RequestMSGSequence": 3781 } } 
+251106-23:03:02.877009 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3782, "Content": { "RequestMSGSequence": 3782 } } 
+251106-23:03:12.878179 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3783, "Content": { "RequestMSGSequence": 3783 } } 
+251106-23:03:22.877897 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3784, "Content": { "RequestMSGSequence": 3784 } } 
+251106-23:03:32.883196 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3785, "Content": { "RequestMSGSequence": 3785 } } 
+251106-23:03:42.879816 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3786, "Content": { "RequestMSGSequence": 3786 } } 
+251106-23:03:52.882344 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3787, "Content": { "RequestMSGSequence": 3787 } } 
+251106-23:04:02.877795 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3788, "Content": { "RequestMSGSequence": 3788 } } 
+251106-23:04:12.884088 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3789, "Content": { "RequestMSGSequence": 3789 } } 
+251106-23:04:22.877660 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3790, "Content": { "RequestMSGSequence": 3790 } } 
+251106-23:04:32.878013 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3791, "Content": { "RequestMSGSequence": 3791 } } 
+251106-23:04:42.884773 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3792, "Content": { "RequestMSGSequence": 3792 } } 
+251106-23:04:52.882250 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3793, "Content": { "RequestMSGSequence": 3793 } } 
+251106-23:05:02.881622 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3794, "Content": { "RequestMSGSequence": 3794 } } 
+251106-23:05:12.884771 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3795, "Content": { "RequestMSGSequence": 3795 } } 
+251106-23:05:22.877599 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3796, "Content": { "RequestMSGSequence": 3796 } } 
+251106-23:05:32.880817 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3797, "Content": { "RequestMSGSequence": 3797 } } 
+251106-23:05:42.878336 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3798, "Content": { "RequestMSGSequence": 3798 } } 
+251106-23:05:52.879452 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3799, "Content": { "RequestMSGSequence": 3799 } } 
+251106-23:06:02.880339 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3800, "Content": { "RequestMSGSequence": 3800 } } 
+251106-23:06:12.877265 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3801, "Content": { "RequestMSGSequence": 3801 } } 
+251106-23:06:22.885023 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3802, "Content": { "RequestMSGSequence": 3802 } } 
+251106-23:06:32.884309 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3803, "Content": { "RequestMSGSequence": 3803 } } 
+251106-23:06:42.876130 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3804, "Content": { "RequestMSGSequence": 3804 } } 
+251106-23:06:52.881375 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3805, "Content": { "RequestMSGSequence": 3805 } } 
+251106-23:07:02.876027 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3806, "Content": { "RequestMSGSequence": 3806 } } 
+251106-23:07:12.879708 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3807, "Content": { "RequestMSGSequence": 3807 } } 
+251106-23:07:22.881526 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3808, "Content": { "RequestMSGSequence": 3808 } } 
+251106-23:07:32.877221 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3809, "Content": { "RequestMSGSequence": 3809 } } 
+251106-23:07:42.884026 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3810, "Content": { "RequestMSGSequence": 3810 } } 
+251106-23:07:52.881572 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3811, "Content": { "RequestMSGSequence": 3811 } } 
+251106-23:08:02.882256 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3812, "Content": { "RequestMSGSequence": 3812 } } 
+251106-23:08:12.879722 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3813, "Content": { "RequestMSGSequence": 3813 } } 
+251106-23:08:22.881597 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3814, "Content": { "RequestMSGSequence": 3814 } } 
+251106-23:08:32.875865 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3815, "Content": { "RequestMSGSequence": 3815 } } 
+251106-23:08:42.882798 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3816, "Content": { "RequestMSGSequence": 3816 } } 
+251106-23:08:52.879108 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3817, "Content": { "RequestMSGSequence": 3817 } } 
+251106-23:09:02.877998 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3818, "Content": { "RequestMSGSequence": 3818 } } 
+251106-23:09:12.878284 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3819, "Content": { "RequestMSGSequence": 3819 } } 
+251106-23:09:22.877556 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3820, "Content": { "RequestMSGSequence": 3820 } } 
+251106-23:09:32.879671 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3821, "Content": { "RequestMSGSequence": 3821 } } 
+251106-23:09:42.881106 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3822, "Content": { "RequestMSGSequence": 3822 } } 
+251106-23:09:52.878699 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3823, "Content": { "RequestMSGSequence": 3823 } } 
+251106-23:10:02.876987 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3824, "Content": { "RequestMSGSequence": 3824 } } 
+251106-23:10:12.880284 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3825, "Content": { "RequestMSGSequence": 3825 } } 
+251106-23:10:22.880516 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3826, "Content": { "RequestMSGSequence": 3826 } } 
+251106-23:10:32.881266 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3827, "Content": { "RequestMSGSequence": 3827 } } 
+251106-23:10:42.876838 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3828, "Content": { "RequestMSGSequence": 3828 } } 
+251106-23:10:52.880837 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3829, "Content": { "RequestMSGSequence": 3829 } } 
+251106-23:11:02.881935 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3830, "Content": { "RequestMSGSequence": 3830 } } 
+251106-23:11:12.879277 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3831, "Content": { "RequestMSGSequence": 3831 } } 
+251106-23:11:22.877126 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3832, "Content": { "RequestMSGSequence": 3832 } } 
+251106-23:11:32.878698 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3833, "Content": { "RequestMSGSequence": 3833 } } 
+251106-23:11:42.885294 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3834, "Content": { "RequestMSGSequence": 3834 } } 
+251106-23:11:52.882978 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3835, "Content": { "RequestMSGSequence": 3835 } } 
+251106-23:12:02.877649 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3836, "Content": { "RequestMSGSequence": 3836 } } 
+251106-23:12:12.880010 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3837, "Content": { "RequestMSGSequence": 3837 } } 
+251106-23:12:22.885076 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3838, "Content": { "RequestMSGSequence": 3838 } } 
+251106-23:12:32.881399 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3839, "Content": { "RequestMSGSequence": 3839 } } 
+251106-23:12:42.878088 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3840, "Content": { "RequestMSGSequence": 3840 } } 
+251106-23:12:52.878947 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3841, "Content": { "RequestMSGSequence": 3841 } } 
+251106-23:13:02.880411 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3842, "Content": { "RequestMSGSequence": 3842 } } 
+251106-23:13:12.879716 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3843, "Content": { "RequestMSGSequence": 3843 } } 
+251106-23:13:22.880699 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3844, "Content": { "RequestMSGSequence": 3844 } } 
+251106-23:13:32.879604 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3845, "Content": { "RequestMSGSequence": 3845 } } 
+251106-23:13:42.878286 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3846, "Content": { "RequestMSGSequence": 3846 } } 
+251106-23:13:52.882576 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3847, "Content": { "RequestMSGSequence": 3847 } } 
+251106-23:14:02.877502 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3848, "Content": { "RequestMSGSequence": 3848 } } 
+251106-23:14:12.880646 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3849, "Content": { "RequestMSGSequence": 3849 } } 
+251106-23:14:22.879928 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3850, "Content": { "RequestMSGSequence": 3850 } } 
+251106-23:14:32.878777 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3851, "Content": { "RequestMSGSequence": 3851 } } 
+251106-23:14:42.877618 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3852, "Content": { "RequestMSGSequence": 3852 } } 
+251106-23:14:52.876859 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3853, "Content": { "RequestMSGSequence": 3853 } } 
+251106-23:15:02.881238 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3854, "Content": { "RequestMSGSequence": 3854 } } 
+251106-23:15:12.876787 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3855, "Content": { "RequestMSGSequence": 3855 } } 
+251106-23:15:22.879395 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3856, "Content": { "RequestMSGSequence": 3856 } } 
+251106-23:15:32.884464 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3857, "Content": { "RequestMSGSequence": 3857 } } 
+251106-23:15:42.885221 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3858, "Content": { "RequestMSGSequence": 3858 } } 
+251106-23:15:52.876728 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3859, "Content": { "RequestMSGSequence": 3859 } } 
+251106-23:16:02.880435 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3860, "Content": { "RequestMSGSequence": 3860 } } 
+251106-23:16:12.885078 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3861, "Content": { "RequestMSGSequence": 3861 } } 
+251106-23:16:22.879547 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3862, "Content": { "RequestMSGSequence": 3862 } } 
+251106-23:16:32.884687 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3863, "Content": { "RequestMSGSequence": 3863 } } 
+251106-23:16:42.882472 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3864, "Content": { "RequestMSGSequence": 3864 } } 
+251106-23:16:52.881490 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3865, "Content": { "RequestMSGSequence": 3865 } } 
+251106-23:17:02.878158 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3866, "Content": { "RequestMSGSequence": 3866 } } 
+251106-23:17:12.879031 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3867, "Content": { "RequestMSGSequence": 3867 } } 
+251106-23:17:22.880287 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3868, "Content": { "RequestMSGSequence": 3868 } } 
+251106-23:17:32.879773 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3869, "Content": { "RequestMSGSequence": 3869 } } 
+251106-23:17:42.878516 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3870, "Content": { "RequestMSGSequence": 3870 } } 
+251106-23:17:52.879563 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3871, "Content": { "RequestMSGSequence": 3871 } } 
+251106-23:18:02.884448 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3872, "Content": { "RequestMSGSequence": 3872 } } 
+251106-23:18:12.880473 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3873, "Content": { "RequestMSGSequence": 3873 } } 
+251106-23:18:22.881546 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3874, "Content": { "RequestMSGSequence": 3874 } } 
+251106-23:18:32.880748 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3875, "Content": { "RequestMSGSequence": 3875 } } 
+251106-23:18:42.877009 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3876, "Content": { "RequestMSGSequence": 3876 } } 
+251106-23:18:52.879970 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3877, "Content": { "RequestMSGSequence": 3877 } } 
+251106-23:19:02.880798 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3878, "Content": { "RequestMSGSequence": 3878 } } 
+251106-23:19:12.879396 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3879, "Content": { "RequestMSGSequence": 3879 } } 
+251106-23:19:22.880229 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3880, "Content": { "RequestMSGSequence": 3880 } } 
+251106-23:19:32.878220 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3881, "Content": { "RequestMSGSequence": 3881 } } 
+251106-23:19:42.878740 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3882, "Content": { "RequestMSGSequence": 3882 } } 
+251106-23:19:52.881010 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3883, "Content": { "RequestMSGSequence": 3883 } } 
+251106-23:20:02.880041 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3884, "Content": { "RequestMSGSequence": 3884 } } 
+251106-23:20:12.875975 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3885, "Content": { "RequestMSGSequence": 3885 } } 
+251106-23:20:22.880262 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3886, "Content": { "RequestMSGSequence": 3886 } } 
+251106-23:20:32.881451 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3887, "Content": { "RequestMSGSequence": 3887 } } 
+251106-23:20:42.876788 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3888, "Content": { "RequestMSGSequence": 3888 } } 
+251106-23:20:52.878622 [SWMAgent,info,21858] pub message topic = /HeartBeat/Response, data = 
+ { "MessageID": "HeartBeatResponse", "MessageSender": "SWMAgent", "MessageSequence": 3889, "Content": { "RequestMSGSequence": 3889 } } 

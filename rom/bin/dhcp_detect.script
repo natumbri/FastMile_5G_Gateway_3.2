@@ -1,0 +1,131 @@
+#!/bin/sh
+
+. /lib/functions.sh
+. /lib/netifd/netifd-proto.sh
+
+LOGFILE=/log/rmem/udhcpc.log
+LOGFILESIZE=100000
+
+ethwan_echo()
+{
+	local date="$(date -u '+%Y-%m-%d %H:%M:%S')"
+	local uptime="$(cat /proc/uptime | awk '{print $1}')"
+	[ ! -f ${LOGFILE} ] && {
+		touch ${LOGFILE}
+		chmod 600 ${LOGFILE}
+	}
+	echo -e "$(basename $0)[${date} ${uptime}] : ${*}" >>${LOGFILE}
+	return 0
+}
+
+ethwan_rotate_log_file()
+{
+	#P1:  log file
+	[ ! -f $1 ] && touch $1
+	local size=$(ls -l $1|awk '{print $5}')
+	if [ ${size} -gt ${LOGFILESIZE} ];then
+		[ -f ${1}.1 ]&& rm -rf ${1}.1
+		mv ${1} ${1}.1
+	fi
+}
+
+ethwan_udhcpc_dump()
+{
+	ethwan_echo "interface:$interface ip:$ip netmask:${subnet} broadcast:${broadcast} gateway:$router dns:$dns timesvr:$timesvr mtu:$mtu lease:$lease"
+}
+
+ethwan_proto_push_string() {
+	ethwan_echo "$1" "$2"
+	json_add_string "$1" "$2"
+}
+
+ethwan_proto_push_int() {
+	ethwan_echo "$1" "$2"
+	json_add_int "$1" "$2"
+}
+
+ethwan_interface_init() {
+	ethwan_udhcpc_dump
+
+	json_init
+	json_add_string proto "dhcp"
+	json_add_string interface "$interface"
+	json_add_string ip ""
+	json_add_string netmask ""
+	json_add_string dns ""
+	json_add_string gateway ""
+	json_add_int mtu "1500"
+	json_add_string connstate "Disconnected"
+	json_close_object
+
+	ubus call nokia.EthWanMgr.wan SetWanItfState "$(json_dump)"
+	ethwan_echo "$(json_dump)"
+}
+
+ethwan_proto_init() {
+
+	PROTO_KEEP=0
+	PROTO_INIT=1
+	PROTO_TUNNEL_OPEN=
+	PROTO_IPADDR=
+	PROTO_ROUTE=
+	PROTO_DNS=
+	PROTO_DNS_SEARCH=
+	PROTO_NEIGHBOR=
+	json_init
+	json_add_string proto "dhcp"
+	json_add_string "interface" "$interface"
+#	json_add_int action 0
+#	[ -n "$ifname" -a "*" != "$ifname" ] && json_add_string "ifname" "$ifname"
+}
+
+ethwan_proto_update() {
+	ubus call nokia.EthWanMgr.wan SetWanItfState "$(json_dump)"
+	ethwan_echo "$(json_dump)"
+}
+
+ethwan_setup_interface() {
+	ethwan_udhcpc_dump
+
+	ethwan_proto_init
+
+	ethwan_proto_push_string "ip" "$ip"
+	ethwan_proto_push_string "netmask" "${subnet:-255.255.255.0}"
+	newdns="${dns// /,}"
+	ethwan_proto_push_string "dns" "$newdns"
+	[ -n "$router" ] && [ "$router" != "0.0.0.0" ] && [ "$router" != "255.255.255.255" ] && {
+		ethwan_proto_push_string "gateway" "$router"
+	}
+	ethwan_proto_push_int "mtu" "$mtu"
+	ethwan_proto_push_string "connstate" "Connected"
+	json_close_object
+
+    echo "$interface" >> /tmp/dhcp_detect
+	#ethwan_proto_update
+
+}
+
+deconfig_interface() {
+	ethwan_interface_init
+	return
+	proto_init_update "*" 0
+	proto_send_update "$INTERFACE"
+}
+
+
+
+exec 1>>${LOGFILE} 2>&1
+ethwan_rotate_log_file ${LOGFILE}
+case "$1" in
+	deconfig)
+		ethwan_echo "$1"
+		#deconfig_interface
+	;;
+	renew|bound)
+		ethwan_echo "$1"
+		ethwan_setup_interface
+	;;
+esac
+ethwan_echo "$1 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
+
+exit 0

@@ -1,0 +1,66 @@
+#!/bin/sh
+help() {
+	cat <<EOF
+usage:
+	fw_printenv [key]
+	fw_printenv [-n] <key>
+
+EOF
+}
+
+if [ "$1" == "-h" ]; then
+	help
+	exit 1
+fi
+paramnum=$#
+case $paramnum in
+	0)
+		ipq_upgrade test read 2>/dev/null
+		if [ $? != 0 ] ;then
+			#echo "fw_printenv failed."
+			exit 4
+		fi
+		;;
+	1)
+		if [ "$1" == "-n" ]; then
+			echo "lack of key"
+			help
+			exit 2
+		fi
+		if [ "$1" = "RebootCounter" ] ;then
+			# ipq_upgrade test read "RebootTimes" 2>/dev/null
+			env=$(ipq_upgrade test read "RebootTimes" 2>/dev/null)
+			if [ "R$env" = "R" ] ;then
+				return 0
+			fi
+			echo ${env/'RebootTimes'/'RebootCounter'}
+		else
+		    ipq_upgrade test read "$1" 2>/dev/null
+		fi
+		if [ $? != 0 ] ;then
+			#echo "fw_printenv failed."
+			exit 4
+		fi
+		;;
+	2)
+		if [ "$1" == "-n" ]; then
+			if [ "$2" = "RebootCounter" ] ;then
+				ipq_upgrade test read "RebootTimes" 2>/dev/null | awk -F '=' '{print $2}'
+			else
+				ipq_upgrade test read "$2" 2>/dev/null | awk -F '=' '{print $2}'
+			fi
+			if [ $? != 0 ] ;then
+				#echo "fw_printenv failed."
+				exit 4
+			fi
+		else
+			echo "wrong parameter"
+			help
+			exit 3
+		fi
+		;;
+	*)
+		help
+		;;
+esac
+return 0

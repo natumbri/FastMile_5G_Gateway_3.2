@@ -1,0 +1,10 @@
+Package: gpssupportcheck
+Version: 1
+Depends: libc, libubox20210516, hwinfo
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_Tools_MT68XX/feeds/MW/HAL/gpssupportcheck
+SourceName: gpssupportcheck
+Section: nokia
+SourceDateEpoch: 1628560121
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 4866
+Description:  gpssupportcheck is a tool to check whether MTK HardWare support GPS.

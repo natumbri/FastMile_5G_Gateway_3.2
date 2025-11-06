@@ -1,0 +1,97 @@
+251106-12:32:27.467647 [EthWanMgr,info,3239] ethwanmgr_main.c:main:120|[May  7 2022 04:54:22] LOG.EthWanMgr starting ... 
+251106-12:32:29.615790 [EthWanMgr,debug,3239] ethwanmgr_main.c:register_signal_handler:86|error to install signal SIGINT
+251106-12:32:29.624921 [EthWanMgr,debug,3239] ethwanmgr_mqtt.c:ethwan_mqtt_init:163|mqtt_serverip:127.0.0.1, mqtt_serverport:1883
+251106-12:32:29.625058 [EthWanMgr,debug,3239] ethwanmgr_mqtt.c:ethwan_mqtt_init:173|mosquitto_new success.
+251106-12:32:29.635750 [EthWanMgr,debug,3239] ethwanmgr_wan.c:get_wanmode:218|wan mode:2
+251106-12:32:29.636071 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_ubus_init:600|connected as 1f2391ba
+251106-12:32:29.658447 [EthWanMgr,debug,3239] ethwanmgr_smi_e.c:ethwan_register_cfgmgr_mqttcallback:216|register CfgMgrMqtt success!
+251106-12:32:29.658612 [EthWanMgr,debug,4455] ethwanmgr_mqtt.c:connect_callback:91|mosquitto connect success
+251106-12:32:32.542283 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_devicewaninfo:16|callback_set_devicewaninfo enter.
+251106-12:32:32.542327 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_devicewaninfo:35|not support, newObj->ActiveWAN:
+251106-12:32:32.542347 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_devicewaninfo:40|callback_set_devicewaninfo exit.
+251106-12:32:32.670116 [EthWanMgr,debug,3239] ethwanmgr_wan.c:ethwan_init:1170|wan nums:1
+251106-12:32:32.673549 [EthWanMgr,debug,3239] ethwanmgr_utils.c:ethwan_call_sys_cmd:17|EthWanMgr -> ifconfig eth0 up
+251106-12:32:32.692063 [EthWanMgr,debug,3239] ethwanmgr_wan.c:ethwan_init:1183|wan itfname:eth0, set up
+251106-12:32:33.153295 [EthWanMgr,debug,3239] ethwanmgr_vlandetection.c:read_vlangroup_config:80|Vlan Config List:
+251106-12:32:33.229379 [EthWanMgr,debug,3239] ethwanmgr_vlandetection.c:read_vlangroup_config:87|Vlan Detection Result:
+251106-12:32:33.338005 [EthWanMgr,debug,3239] ethwanmgr_wan.c:ethwan_get_protocol:1144|X_ASB_COM_ConnType is 0.
+251106-12:32:33.420750 [EthWanMgr,debug,3239] ethwanmgr_wan.c:get_eth_ipwanobj:990|Get OID_WANIPCONN Obj Path:1.1.1, 
+251106-12:32:33.504661 [EthWanMgr,debug,3239] ethwanmgr_wan.c:get_eth_vlanid:1024|vlanid_value:1, vlanid: 1
+251106-12:32:33.504697 [EthWanMgr,debug,3239] ethwanmgr_wan.c:ethwan_init:1213|get vlanid: 1
+251106-12:32:33.636840 [EthWanMgr,debug,3239] ethwanmgr_wan.c:ethwan_start_pcd:940|rule.ruleName:udhcpc1, rule state:0
+251106-12:32:33.636892 [EthWanMgr,debug,3239] ethwanmgr_wan.c:ethwan_start_udhcpc:731|udhcpc1 -p /var/run/udhcpc-eth0.pid -t 0 -i eth0 -C -R starting
+251106-12:32:33.660552 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:121|callback_set_wanipconn enter.
+251106-12:32:33.660598 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:131|iid->currentDepth:3,iid->instance[0]:1,iid->instance[1]:1,iid->instance[2]:1,flag:0
+251106-12:32:33.660687 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:161|callback_set_wanipconn exit.
+251106-12:32:33.837038 [EthWanMgr,debug,3239] ethwanmgr_wan.c:ethwan_start_udhcpc:735|udhcpc1 : start success ... 
+251106-12:32:33.961991 [EthWanMgr,info,3239] ethwanmgr_wan.c:ethwan_link_status:630|Create detect_link_status thread = 548308449952 successfully.
+251106-12:32:33.962171 [EthWanMgr,info,3239] ethwanmgr_wan.c:ethwan_interface_status:702|Create thread = 548308306592 successfully.
+251106-12:32:33.965017 [EthWanMgr,info,7866] ethwanmgr_wan.c:ethwan_interface_status_cb:655|ifname: eth0
+251106-12:32:33.966779 [EthWanMgr,info,7865] ethwanmgr_wan.c:ethwan_link_status_thread_cb:383|ifname: eth0, port: 0
+251106-12:32:34.037562 [EthWanMgr,warning,3239] ethwanmgr_main.c:main:150|PCD_api_send_process_ready fail
+251106-12:32:34.282404 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:111|Enter ethwan_set_itfstate...
+251106-12:32:34.282456 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:120|ITFSTATE_INTERFACE:eth0
+251106-12:32:34.282478 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:126|ITFSTATE_PROTO:dhcp
+251106-12:32:34.282499 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:140|Found wanid:1
+251106-12:32:34.282535 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:155|ITFSTATE_IP:
+251106-12:32:34.282556 [EthWanMgr,err,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:159|Invalid ip:
+251106-12:32:35.251637 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:111|Enter ethwan_set_itfstate...
+251106-12:32:35.251688 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:120|ITFSTATE_INTERFACE:eth0
+251106-12:32:35.251709 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:126|ITFSTATE_PROTO:dhcp
+251106-12:32:35.251730 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:140|Found wanid:1
+251106-12:32:35.251750 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:155|ITFSTATE_IP:192.168.0.175
+251106-12:32:35.251771 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:175|ITFSTATE_MASK:255.255.255.0
+251106-12:32:35.251834 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:181|ITFSTATE_GATEWAY:192.168.0.205
+251106-12:32:35.251855 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:187|ITFSTATE_DNS:192.168.0.205
+251106-12:32:35.251875 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:193|ITFSTATE_MTU:0
+251106-12:32:35.251894 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:205|ITFSTATE_CONNSTATE:Connected
+251106-12:32:35.251935 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:230|ethwan_new.connstate:1
+251106-12:32:35.251958 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:508|EDIT_EXISTING
+251106-12:32:35.251978 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:509|======================================================================== 
+251106-12:32:35.252008 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:513|newwan->connstate:1,ipv4addr:192.168.0.175,ipv4mask:255.255.255.0,ipv4gateway:192.168.0.205,ipv4dns:192.168.0.205,itfname:,mtu:0,vlanid:0,vlaniftname:,realitfname:eth0,
+curwan->connstate:0,ipv4addr:,ipv4mask:,ipv4gateway:,ipv4dns:,itfname:eth0,mtu:1500,vlanid:1,vlaniftname:,realitfname:eth0 
+251106-12:32:35.252028 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:518|wanconfig changes
+251106-12:32:35.252067 [EthWanMgr,debug,3239] ethwanmgr_mqtt.c:ethwan_pub_state:243|wanobj->realitfname:eth0,vlanid:1
+251106-12:32:35.252181 [EthWanMgr,debug,3239] ethwanmgr_mqtt.c:ethwan_pub_state:305|/Device/Controller/State/EthWAN/1 PUB success. 
+251106-12:32:37.161526 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:121|callback_set_wanipconn enter.
+251106-12:32:37.161578 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:131|iid->currentDepth:3,iid->instance[0]:1,iid->instance[1]:1,iid->instance[2]:1,flag:0
+251106-12:32:37.161599 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:161|callback_set_wanipconn exit.
+251106-12:32:37.651334 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_devicewaninfo:16|callback_set_devicewaninfo enter.
+251106-12:32:37.651381 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_devicewaninfo:27|ActiveWan is Ethernet
+251106-12:32:37.651402 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_devicewaninfo:40|callback_set_devicewaninfo exit.
+251106-12:32:41.716484 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:121|callback_set_wanipconn enter.
+251106-12:32:41.716522 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:131|iid->currentDepth:3,iid->instance[0]:1,iid->instance[1]:1,iid->instance[2]:1,flag:0
+251106-12:32:41.716544 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:161|callback_set_wanipconn exit.
+251106-12:32:41.726854 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:121|callback_set_wanipconn enter.
+251106-12:32:41.726893 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:131|iid->currentDepth:3,iid->instance[0]:1,iid->instance[1]:1,iid->instance[2]:1,flag:0
+251106-12:32:41.726915 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:161|callback_set_wanipconn exit.
+251106-12:32:41.802019 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:121|callback_set_wanipconn enter.
+251106-12:32:41.802085 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:131|iid->currentDepth:3,iid->instance[0]:2,iid->instance[1]:1,iid->instance[2]:1,flag:0
+251106-12:32:41.802110 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:161|callback_set_wanipconn exit.
+251106-12:32:41.806230 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:121|callback_set_wanipconn enter.
+251106-12:32:41.806279 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:131|iid->currentDepth:3,iid->instance[0]:2,iid->instance[1]:1,iid->instance[2]:1,flag:0
+251106-12:32:41.806303 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:161|callback_set_wanipconn exit.
+251106-12:32:41.988369 [EthWanMgr,debug,7865] ethwanmgr_wan.c:ethwan_link_status_thread_cb:394|eth0 link:1
+251106-12:32:41.988495 [EthWanMgr,debug,7865] ethwanmgr_mqtt.c:ethwan_pub_linkstate:358|/Device/Controller/State/Link/EthWAN/1 PUB success. 
+251106-12:32:41.988528 [EthWanMgr,debug,7865] ethwanmgr_wan.c:dump_wandata:99|wandata:wanid:1,wan_action:0,ipv4addr:192.168.0.175,ipv4mask:255.255.255.0,ipv4gateway:192.168.0.205,        ipv4dns:192.168.0.205,itfname:eth0,mtu:0,name:eth_TR069_INTERNET,services:TR069,INTERNET,vlanid:1,vlanitfname:,realitfname:eth0
+251106-12:32:41.988560 [EthWanMgr,debug,7865] ethwanmgr_mqtt.c:ethwan_pub_state:243|wanobj->realitfname:eth0,vlanid:1
+251106-12:32:41.988639 [EthWanMgr,debug,7865] ethwanmgr_mqtt.c:ethwan_pub_state:305|/Device/Controller/State/EthWAN/1 PUB success. 
+251106-12:32:43.389789 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:121|callback_set_wanipconn enter.
+251106-12:32:43.389827 [EthWanMgr,debug,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:131|iid->currentDepth:3,iid->instance[0]:1,iid->instance[1]:1,iid->instance[2]:1,flag:0
+251106-12:32:43.389848 [EthWanMgr,info,4473] ethwanmgr_smi_e.c:callback_set_wanipconn:161|callback_set_wanipconn exit.
+251106-18:32:35.456942 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:111|Enter ethwan_set_itfstate...
+251106-18:32:35.457013 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:120|ITFSTATE_INTERFACE:eth0
+251106-18:32:35.457045 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:126|ITFSTATE_PROTO:dhcp
+251106-18:32:35.457076 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:140|Found wanid:1
+251106-18:32:35.457106 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:155|ITFSTATE_IP:192.168.0.175
+251106-18:32:35.457136 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:175|ITFSTATE_MASK:255.255.255.0
+251106-18:32:35.457166 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:181|ITFSTATE_GATEWAY:192.168.0.205
+251106-18:32:35.457254 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:187|ITFSTATE_DNS:192.168.0.205
+251106-18:32:35.457285 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:193|ITFSTATE_MTU:0
+251106-18:32:35.457315 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:205|ITFSTATE_CONNSTATE:Connected
+251106-18:32:35.457373 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:230|ethwan_new.connstate:1
+251106-18:32:35.457407 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:508|EDIT_EXISTING
+251106-18:32:35.457436 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:509|======================================================================== 
+251106-18:32:35.457480 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:513|newwan->connstate:1,ipv4addr:192.168.0.175,ipv4mask:255.255.255.0,ipv4gateway:192.168.0.205,ipv4dns:192.168.0.205,itfname:,mtu:0,vlanid:0,vlaniftname:,realitfname:eth0,
+curwan->connstate:1,ipv4addr:192.168.0.175,ipv4mask:255.255.255.0,ipv4gateway:192.168.0.205,ipv4dns:192.168.0.205,itfname:eth0,mtu:0,vlanid:1,vlaniftname:,realitfname:eth0 
+251106-18:32:35.457511 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:523|wanconfig no changes

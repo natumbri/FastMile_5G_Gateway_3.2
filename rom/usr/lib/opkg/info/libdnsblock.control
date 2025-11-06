@@ -1,0 +1,10 @@
+Package: libdnsblock
+Version: 1
+Depends: libc, liboamcore
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/feeds/common_libs/libdnsblock
+SourceName: libdnsblock
+Section: nokia
+SourceDateEpoch: 1623377418
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 74752
+Description:  The libdnsblock is legacy common library from RGW.

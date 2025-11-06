@@ -1,0 +1,237 @@
+#!/bin/bash
+TMPFILE=/tmp/gpv_tmp
+WAITTIMER=150
+TRAGENT_WAITTIMER=10
+
+. /usr/share/libubox/jshn.sh
+
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+  exit 
+}
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	cat /proc/uptime | awk '{print $1}' >>/tmp/get.date
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": 
+      $3
+}
+"
+	echo $output
+  exit 
+}
+
+fct_get_one_object()
+{
+	#P1: Object path
+	local i line key value dboutput cpid rc
+  echo >${TMPFILE}$$
+  chmod 600 ${TMPFILE}$$
+  if [ "${DataModel}" = "TR181" ];then
+  	fct_check_process tr_agent
+    CLI_TIMER=15 ${CMD} -G $1 --from-tr069 2>/dev/null  >${TMPFILE}$$ 
+    rc=$?
+  else
+  	[ "${DataModel}" = "ITR181" ] && fct_check_process tr_agent
+    CLI_TIMER=15 ${CMD} -G $1 2>/dev/null >${TMPFILE}$$ 
+    rc=$?
+  fi
+  
+  if [ ${rc} -ne 0 ];then
+  	rm -rf ${TMPFILE}$$
+  	fct_exit 1 "Fail to access database, please check data object path or try again later"
+  fi
+  
+  dboutput=$(cat ${TMPFILE}$$  |tail -n +3)
+  rm -rf ${TMPFILE}$$
+	
+#  dboutput=$(${CMD} -G $1 2>/dev/null |grep -v " failed" |tail -n +3)
+	i=0
+  json_add_object "$1" 
+  while read line 
+  do
+    line=$(echo $line)
+    [ "R${line}" = "R" ] && continue
+    key=$(echo "$line" | awk '{print $1}')
+    value=$(echo "$line" | awk '{for (i=3;i<=NF;i++)printf("%s ", $i);print ""}')
+    value=$(echo $value)
+    json_add_string "${key}" "${value}"
+  done <<< ${dboutput}
+  json_select ..
+}
+
+
+fct_get_one_parameter()
+{
+	#P1: Object path
+	local i line key value dboutput cpid rc
+  echo >${TMPFILE}$$
+  chmod 600 ${TMPFILE}$$
+  if [ "${DataModel}" = "TR181" ];then
+  	fct_check_process tr_agent
+    CLI_TIMER=15 ${CMD} -g $1 --from-tr069 2>/dev/null  >${TMPFILE}$$
+    rc=$?
+  else
+  	[ "${DataModel}" = "ITR181" ] && fct_check_process tr_agent
+    CLI_TIMER=15 ${CMD} -g $1 2>/dev/null   >${TMPFILE}$$
+    rc=$?
+  fi
+  
+  if [ ${rc} -ne 0 ];then
+  	rm -rf ${TMPFILE}$$
+  	fct_exit 1 "Fail to access database, please check data object path or try again later"
+  fi
+  
+  #dboutput=$(cat ${TMPFILE}$$  |tail -n 1 | awk -F = '{print $NF}')
+  #dboutput=$(cat ${TMPFILE}$$  |tail -n 1 |awk '{for (i=3;i<=NF;i++)printf("%s ", $i);print ""}')
+  dboutput=$(cat ${TMPFILE}$$  |tail -n 1 | sed "s/$1=//")
+  rm -rf ${TMPFILE}$$
+
+  json_add_string "$1" "${dboutput}"
+#	OUTPUT="${OUTPUT} \"$1\": \"${dboutput}\""
+}
+fct_check_process()
+{ 
+  #P1: process name
+  local i
+  pidof $1 &>/dev/null
+  if [ $? -ne 0 ];then
+  	if [ "$1" = "cfgmgr" ];then
+      fct_exit 1 "Database is not ready"
+    elif [ "$1" = "tr_agent" ];then
+      fct_exit 1 "tr_agent is not started, try again after successful WAN connection"
+    else
+      fct_exit 1 "Database is not ready"
+    fi
+  else
+  	if [ "$1" = "tr_agent" ]&&[ ! -e /tmp/cfg181_socket3 ];then
+  		for (( i = 0; i < ${TRAGENT_WAITTIMER} ; i ++ ))
+  		do
+  		  [ -e /tmp/cfg181_socket3 ] && break
+  		  sleep 1
+  		done
+  		if [ ! -e /tmp/cfg181_socket3 ];then
+  			fct_exit 1 "tr_agent socket is not ready, try again later"
+  		fi
+  	fi
+  fi
+
+}
+fct_check_input_vlaue()
+{
+	#P1: Input value to be checked
+  	[ "R$1" = "R" ] && fct_exit 1 "Wrong ParameterNames values assigned"
+	echo "$1" |grep  -F '$(' &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong ParameterNames values assigned"
+	echo "$1" |grep -F " " &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong ParameterNames values assigned"
+	echo "$1" |grep  "[*?&|/\`\]" &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong ParameterNames values assigned"
+}	
+
+main()
+{
+	#P1: originator
+	#P2: input json
+	local nbr ParameterNamesNbr i ParameterNames
+	set -o noglob
+	
+	
+	nbr=$(echo "$2" |jq '.paralist|length')
+	if [ "R$nbr" = "R" ] || [ "$nbr" = "null" ]||[ "$nbr" = "0" ];then
+		fct_exit 1 "No DataModel & ParameterNames are assigned in paralist list"
+	fi
+	
+	#Get DataModel
+	DataModel=
+	for (( i = 0 ; i < ${nbr} ; i ++ ))
+	do
+		echo "$2" |jq ".paralist[$i]"|grep '"DataModel"' &>/dev/null
+		if [ $? -eq 0 ];then
+			DataModel=$(echo "$2" |jq ".paralist[$i].DataModel"|sed 's/"//g')
+			DataModel=$(echo $DataModel |tr a-z A-Z )
+			break
+		fi
+  done
+  if [ "R${DataModel}" = "R" ];then
+  	DataModel=TR181
+  	CMD=tr181
+  elif [ "${DataModel}" = "TR098" ];then
+  	CMD=cfgcli
+  elif [ "${DataModel}" = "TR181" ];then
+  	CMD=tr181
+  elif [ "${DataModel}" = "ITR181" ];then
+  	CMD=tr181
+  else
+    CMD=cfgcli
+  fi
+
+  fct_check_process cfgmgr
+  
+  pn_nbr=
+	for (( i = 0 ; i < ${nbr} ; i ++ ))
+	do
+		echo "$2" |jq ".paralist[$i]"|grep '"ParameterNames"' &>/dev/null
+		if [ $? -eq 0 ];then
+			pn_nbr=${i}
+			break
+		fi
+  done
+  if [ "R${pn_nbr}" = "R" ];then
+  	fct_exit 1 "No ParameterNames is assigned in paralist list"
+  fi
+	
+	ParameterNamesNbr=$(echo "$2" |jq ".paralist[${pn_nbr}].ParameterNames|length"|sed 's/"//g')
+	if [ "R$ParameterNamesNbr" = "R" ] || [ "$ParameterNamesNbr" = "null" ]||[ "$ParameterNamesNbr" = "0" ];then
+	  fct_exit 1 "No ParameterNames is assigned in paralist list"
+	fi
+
+  json_init
+
+	OUTPUT=
+  first=1
+  ERROR=0
+  for (( i = 0 ; i < ${ParameterNamesNbr} ; i ++ ))
+  do
+  	ParameterNames=$(echo "$2" |jq ".paralist[${pn_nbr}].ParameterNames[$i]"|sed 's/"//g')
+  	ParameterNames=$(echo $ParameterNames)
+  	fct_check_input_vlaue "${ParameterNames}"
+  	
+  	echo "${ParameterNames}" |grep -E "\.$" &>/dev/null
+  	if [ $? -eq 0 ];then
+  		fct_get_one_object "${ParameterNames}"
+  		if [ "${ERROR}" = "1" ];then
+  			fct_exit 1 "Wrong data object path - ${ParameterNames}"
+  		fi
+  	else
+  	  fct_get_one_parameter "${ParameterNames}"
+  		if [ "${ERROR}" = "1" ];then
+  			fct_exit 1 "Wrong data object path - ${ParameterNames}"
+  		fi
+  	fi
+#  	if [ $i -ne $(( ${ParameterNamesNbr} - 1 )) ];then
+#    	OUTPUT="${OUTPUT},"
+#    fi
+  done
+  cat /proc/uptime | awk '{print $1}' >>/tmp/get.date
+  fct_output 0 "" "$(json_dump)"
+	
+}
+###################
+main "$1" "$2"

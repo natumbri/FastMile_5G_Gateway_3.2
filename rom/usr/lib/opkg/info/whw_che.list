@@ -1,0 +1,6 @@
+/usr/lib/libota.so
+/usr/configs/hie_cn_cacert.pem
+/usr/bin/cronprocess_check.sh
+/usr/lib/libotaSwAgent.so
+/usr/include/swmgnt_api.h
+/usr/bin/swmgnt

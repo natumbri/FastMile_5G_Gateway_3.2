@@ -1,0 +1,7 @@
+/usr/sbin/sshd
+/etc/security/access-sshd-local.conf
+/etc/ssh/sshd_config_ext
+/etc/init.d/sshd
+/etc/ssh/sshd_config
+/etc/pam.d/sshd
+/lib/preinit/99_10_failsafe_sshd

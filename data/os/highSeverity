@@ -1,0 +1,557 @@
+2025-11-06T21:00:25.263230+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.263319+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Content-Type: image/png
+2025-11-06T21:00:25.263344+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: ETag: "110202383"
+2025-11-06T21:00:25.263361+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.263374+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Content-Length: 2402
+2025-11-06T21:00:25.263387+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.263399+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.263412+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.263440+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.263453+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.263465+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.263478+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.263489+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: 
+2025-11-06T21:00:25.263784+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: GET /web_whw/assets/ethernet.png HTTP/1.1
+2025-11-06T21:00:25.263806+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.263818+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Connection: keep-alive
+2025-11-06T21:00:25.263831+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.263842+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: DNT: 1
+2025-11-06T21:00:25.263854+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.263866+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.263878+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.263890+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.263902+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.263913+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: 
+2025-11-06T21:00:25.264075+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.264088+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Content-Type: image/png
+2025-11-06T21:00:25.264100+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: ETag: "3844722189"
+2025-11-06T21:00:25.264112+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.264125+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Content-Length: 2069
+2025-11-06T21:00:25.264137+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.264149+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.264160+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.264172+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.264184+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.264196+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.264208+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.264219+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: 
+2025-11-06T21:00:25.272938+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: GET /dashboard_device_info_status_web_app.cgi HTTP/1.1
+2025-11-06T21:00:25.272965+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.272978+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Connection: keep-alive
+2025-11-06T21:00:25.272991+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.273003+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept: application/json, text/plain, */*
+2025-11-06T21:00:25.273014+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: DNT: 1
+2025-11-06T21:00:25.273026+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:25.273038+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.273049+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.273063+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.273075+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.273086+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: 
+2025-11-06T21:00:25.275422+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: GET /overview_get_web_app.cgi HTTP/1.1
+2025-11-06T21:00:25.275455+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.275472+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Connection: keep-alive
+2025-11-06T21:00:25.275506+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.275558+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Accept: application/json, text/plain, */*
+2025-11-06T21:00:25.275575+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: DNT: 1
+2025-11-06T21:00:25.275592+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:25.275608+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.275624+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.275640+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.275656+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.275671+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: 
+2025-11-06T21:00:25.276577+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: GET /web_whw/assets/icons/sms.svg HTTP/1.1
+2025-11-06T21:00:25.276614+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.276632+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Connection: keep-alive
+2025-11-06T21:00:25.276649+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.276665+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: DNT: 1
+2025-11-06T21:00:25.276681+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.276696+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.276712+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.276728+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.276743+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.276758+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: 
+2025-11-06T21:00:25.277091+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.277109+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Content-Type: image/svg+xml
+2025-11-06T21:00:25.277125+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: ETag: "4249046542"
+2025-11-06T21:00:25.278717+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.278917+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Content-Length: 536
+2025-11-06T21:00:25.279098+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.279274+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.279451+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.279693+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.279873+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.280058+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.280247+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.280434+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: 
+2025-11-06T21:00:25.280959+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: GET /dashboard_device_status_web_app.cgi HTTP/1.1
+2025-11-06T21:00:25.281216+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.281412+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Connection: keep-alive
+2025-11-06T21:00:25.281657+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.281944+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Accept: application/json, text/plain, */*
+2025-11-06T21:00:25.282164+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: DNT: 1
+2025-11-06T21:00:25.282363+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:25.282687+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.282925+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.283126+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.283317+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.283460+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: 
+2025-11-06T21:00:25.284267+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: GET /web_whw/assets/icons/Disconnected_X.svg HTTP/1.1
+2025-11-06T21:00:25.284561+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.284767+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Connection: keep-alive
+2025-11-06T21:00:25.284978+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.285171+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: DNT: 1
+2025-11-06T21:00:25.285337+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.285625+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.285788+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.285945+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.286150+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.286303+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: 
+2025-11-06T21:00:25.286734+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.286906+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Content-Type: image/svg+xml
+2025-11-06T21:00:25.287051+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: ETag: "275385870"
+2025-11-06T21:00:25.287191+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.287328+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Content-Length: 1981
+2025-11-06T21:00:25.287462+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.287594+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.287729+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.287860+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.287993+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.288143+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.288279+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.288410+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: 
+2025-11-06T21:00:25.288807+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: GET /web_whw/assets/icons/GatewayOffline.svg HTTP/1.1
+2025-11-06T21:00:25.288992+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.289236+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Connection: keep-alive
+2025-11-06T21:00:25.289400+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.289566+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: DNT: 1
+2025-11-06T21:00:25.289716+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.289742+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.289755+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.289768+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.289779+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.289942+00:00 [err] lighttpd 5058 (connections.c.770) fd:21 rqst: 
+2025-11-06T21:00:25.290267+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.290435+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Content-Type: image/svg+xml
+2025-11-06T21:00:25.290586+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: ETag: "1754435086"
+2025-11-06T21:00:25.290737+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.290882+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Content-Length: 1442
+2025-11-06T21:00:25.291037+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.291177+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.291315+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.291454+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.291590+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.291730+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.291865+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.291999+00:00 [err] lighttpd 5058 (response.c.164) fd:21 resp: 
+2025-11-06T21:00:25.292372+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: GET /web_whw/assets/icons/DevicesOffline.svg HTTP/1.1
+2025-11-06T21:00:25.292551+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.292781+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Connection: keep-alive
+2025-11-06T21:00:25.292933+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.293086+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: DNT: 1
+2025-11-06T21:00:25.293233+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.293376+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.293516+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.293658+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.293773+00:00 [crit]  - Web: A requested [/dashboard_device_info_status_web_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:00:25.293798+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.293814+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: 
+2025-11-06T21:00:25.294213+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.294385+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Content-Type: image/svg+xml
+2025-11-06T21:00:25.294531+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: ETag: "38424078"
+2025-11-06T21:00:25.294662+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.294785+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Content-Length: 1785
+2025-11-06T21:00:25.294906+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.295121+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.295260+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.295395+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.295522+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.295663+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.295788+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.295916+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: 
+2025-11-06T21:00:25.296331+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: GET /web_whw/assets/beacon.png HTTP/1.1
+2025-11-06T21:00:25.296543+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.296704+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Connection: keep-alive
+2025-11-06T21:00:25.296845+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.296982+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: DNT: 1
+2025-11-06T21:00:25.297110+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.297233+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.297351+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.297470+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.297591+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.297709+00:00 [err] lighttpd 5058 (connections.c.770) fd:19 rqst: 
+2025-11-06T21:00:25.297981+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.298121+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Content-Type: image/png
+2025-11-06T21:00:25.298246+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: ETag: "3204484621"
+2025-11-06T21:00:25.298368+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.298374+00:00 [crit]  - Web: A requested [/overview_get_web_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:00:25.298534+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Content-Length: 3408
+2025-11-06T21:00:25.298562+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.298576+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.298588+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.298723+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.298747+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.298760+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.298954+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.298976+00:00 [err] lighttpd 5058 (response.c.164) fd:19 resp: 
+2025-11-06T21:00:25.310114+00:00 [crit]  - Web: A requested [/dashboard_device_status_web_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:00:25.336617+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.336757+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:25.336813+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.336868+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:00:25.336919+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.336969+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.337020+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:00:25.337390+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.337484+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:00:25.337536+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.337604+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Content-Length: 184
+2025-11-06T21:00:25.337665+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.337716+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: 
+2025-11-06T21:00:25.410890+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.411066+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:25.411124+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:25.411180+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.411206+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:00:25.411219+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.411231+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.411243+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:00:25.411255+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.411267+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:00:25.411279+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.411291+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Content-Length: 664
+2025-11-06T21:00:25.411303+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.411315+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: 
+2025-11-06T21:00:25.418498+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.418526+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:25.418539+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.418551+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:00:25.418564+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.418576+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.418589+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:00:25.418601+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.418613+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:00:25.418625+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.418636+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Content-Length: 645
+2025-11-06T21:00:25.418649+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.418660+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: 
+2025-11-06T21:00:25.464011+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: GET /web_whw/assets/icons/GatewayOnline.svg HTTP/1.1
+2025-11-06T21:00:25.464076+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.464099+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Connection: keep-alive
+2025-11-06T21:00:25.464122+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.464143+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: DNT: 1
+2025-11-06T21:00:25.464164+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.464186+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.464207+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.464228+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.464249+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.464269+00:00 [err] lighttpd 5058 (connections.c.770) fd:17 rqst: 
+2025-11-06T21:00:25.464544+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.464587+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Content-Type: image/svg+xml
+2025-11-06T21:00:25.464608+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: ETag: "1926417934"
+2025-11-06T21:00:25.464630+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.464651+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Content-Length: 1258
+2025-11-06T21:00:25.464672+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.464694+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.464715+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.464735+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.464756+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.464777+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.464798+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.464818+00:00 [err] lighttpd 5058 (response.c.164) fd:17 resp: 
+2025-11-06T21:00:25.466702+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: GET /web_whw/assets/icons/ConnectedTick.svg HTTP/1.1
+2025-11-06T21:00:25.466727+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.466739+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Connection: keep-alive
+2025-11-06T21:00:25.466753+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.466764+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: DNT: 1
+2025-11-06T21:00:25.466776+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.466788+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.466828+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.466843+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.466855+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.466866+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: 
+2025-11-06T21:00:25.467051+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.467074+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Content-Type: image/svg+xml
+2025-11-06T21:00:25.467087+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: ETag: "1068649998"
+2025-11-06T21:00:25.467100+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.467112+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Content-Length: 1606
+2025-11-06T21:00:25.467124+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.467136+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.467148+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.467159+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.467171+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.467183+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.467195+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.467206+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: 
+2025-11-06T21:00:25.470078+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: GET /web_whw/assets/icons/ewan_Online.svg HTTP/1.1
+2025-11-06T21:00:25.470103+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.470116+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Connection: keep-alive
+2025-11-06T21:00:25.470129+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.470141+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: DNT: 1
+2025-11-06T21:00:25.470153+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.470165+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.470177+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.470189+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.470201+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.470212+00:00 [err] lighttpd 5058 (connections.c.770) fd:18 rqst: 
+2025-11-06T21:00:25.470429+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.470452+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Content-Type: image/svg+xml
+2025-11-06T21:00:25.470465+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: ETag: "2683375118"
+2025-11-06T21:00:25.470477+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.470489+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Content-Length: 2894
+2025-11-06T21:00:25.470502+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.470514+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.470526+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.470538+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.470550+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.470561+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.470573+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.470585+00:00 [err] lighttpd 5058 (response.c.164) fd:18 resp: 
+2025-11-06T21:00:25.479985+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: GET /web_whw/assets/icons/DevicesOnline.svg HTTP/1.1
+2025-11-06T21:00:25.480038+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Host: 192.168.1.1
+2025-11-06T21:00:25.480066+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Connection: keep-alive
+2025-11-06T21:00:25.480095+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36
+2025-11-06T21:00:25.480122+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: DNT: 1
+2025-11-06T21:00:25.480148+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+2025-11-06T21:00:25.480173+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Referer: http://192.168.1.1/web_whw/
+2025-11-06T21:00:25.480198+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept-Encoding: gzip, deflate
+2025-11-06T21:00:25.480223+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Accept-Language: en-AU,en;q=0.9,es-AR;q=0.8,es;q=0.7,en-GB;q=0.6,en-US;q=0.5
+2025-11-06T21:00:25.480248+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: Cookie: sid=xhJKdfmmdczcOamQ
+2025-11-06T21:00:25.480273+00:00 [err] lighttpd 5058 (connections.c.770) fd:20 rqst: 
+2025-11-06T21:00:25.480659+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:25.480708+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Content-Type: image/svg+xml
+2025-11-06T21:00:25.480736+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: ETag: "212487694"
+2025-11-06T21:00:25.480763+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Last-Modified: Sat, 07 May 2022 04:54:22 GMT
+2025-11-06T21:00:25.480788+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Content-Length: 1573
+2025-11-06T21:00:25.480814+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:25.480839+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-Frame-Options: DENY
+2025-11-06T21:00:25.480866+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:25.480891+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:25.480917+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:25.480943+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Accept-Ranges: bytes
+2025-11-06T21:00:25.480968+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: Date: Thu, 06 Nov 2025 21:00:25 GMT
+2025-11-06T21:00:25.480993+00:00 [err] lighttpd 5058 (response.c.164) fd:20 resp: 
+2025-11-06T21:00:26.376503+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: GET /parental_ctrl_nok_status_app.cgi?gmode=getallinfo HTTP/1.1
+2025-11-06T21:00:26.376531+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: Accept-Charset: UTF-8
+2025-11-06T21:00:26.376544+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:26.376557+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:26.376569+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: User-Agent: Dalvik/2.1.0 (Linux; U; Android 13; moto g62 5G Build/T1SSS33.1-119-8-16)
+2025-11-06T21:00:26.376581+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: Host: 192.168.1.1
+2025-11-06T21:00:26.376593+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: Connection: Keep-Alive
+2025-11-06T21:00:26.376604+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: Accept-Encoding: gzip
+2025-11-06T21:00:26.376617+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:26.376628+00:00 [err] lighttpd 5058 (connections.c.770) fd:34 rqst: 
+2025-11-06T21:00:26.395142+00:00 [crit]  - Web: A requested [/parental_ctrl_nok_status_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:00:26.669696+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:26.669723+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Access-Control-Allow-Origin: http://localhost:8080
+2025-11-06T21:00:26.669736+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Access-Control-Allow-Credentials: true
+2025-11-06T21:00:26.669748+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:26.669760+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Cache-Control: private,max-age=0;
+2025-11-06T21:00:26.669772+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:26.669784+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:00:26.669796+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:26.669808+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:26.669820+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:00:26.669832+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:26.669844+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:00:26.669856+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Accept-Ranges: bytes
+2025-11-06T21:00:26.669868+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Content-Length: 497
+2025-11-06T21:00:26.669880+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: Date: Thu, 06 Nov 2025 21:00:26 GMT
+2025-11-06T21:00:26.669892+00:00 [err] lighttpd 5058 (response.c.164) fd:34 resp: 
+2025-11-06T21:00:32.372684+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: GET /wlan_devices_status_app.cgi HTTP/1.1
+2025-11-06T21:00:32.372717+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Accept-Charset: UTF-8
+2025-11-06T21:00:32.372730+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:32.372743+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:32.372756+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: User-Agent: Dalvik/2.1.0 (Linux; U; Android 13; moto g62 5G Build/T1SSS33.1-119-8-16)
+2025-11-06T21:00:32.372767+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Host: 192.168.1.1
+2025-11-06T21:00:32.372779+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Connection: Keep-Alive
+2025-11-06T21:00:32.372791+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Accept-Encoding: gzip
+2025-11-06T21:00:32.372803+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:32.372814+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: 
+2025-11-06T21:00:32.391563+00:00 [crit]  - Web: A requested [/wlan_devices_status_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:00:32.391601+00:00 [err]  - [cgi-app]: calling wlan_devices_app_status() from CGIMain()
+2025-11-06T21:00:32.391630+00:00 [err]  - [cgi-app]: entering wlan_devices_status_app.cgi
+2025-11-06T21:00:32.416511+00:00 [err]  - [cgi-app]: exiting wlan_devices_status_app.cgi
+2025-11-06T21:00:32.416547+00:00 [err]  - [cgi-app]: exiting wlan_devices_app_status() from CGIMain()
+2025-11-06T21:00:32.418814+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:32.418845+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Access-Control-Allow-Origin: http://localhost:8080
+2025-11-06T21:00:32.418859+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Access-Control-Allow-Credentials: true
+2025-11-06T21:00:32.418872+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:32.418884+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Cache-Control: private,max-age=0;
+2025-11-06T21:00:32.418897+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:32.418909+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:00:32.418923+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:32.418935+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:32.418948+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:00:32.418961+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:32.418973+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Content-type: text/html; charset=UTF-8
+2025-11-06T21:00:32.418986+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Accept-Ranges: bytes
+2025-11-06T21:00:32.418998+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Content-Length: 47
+2025-11-06T21:00:32.419010+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Date: Thu, 06 Nov 2025 21:00:32 GMT
+2025-11-06T21:00:32.419023+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: 
+2025-11-06T21:00:38.380305+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: GET /wlan_list_app.cgi HTTP/1.1
+2025-11-06T21:00:38.380336+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: Accept-Charset: UTF-8
+2025-11-06T21:00:38.380350+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:38.380364+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:38.380378+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: User-Agent: Dalvik/2.1.0 (Linux; U; Android 13; moto g62 5G Build/T1SSS33.1-119-8-16)
+2025-11-06T21:00:38.380392+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: Host: 192.168.1.1
+2025-11-06T21:00:38.380405+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: Connection: Keep-Alive
+2025-11-06T21:00:38.380419+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: Accept-Encoding: gzip
+2025-11-06T21:00:38.380432+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:38.380489+00:00 [err] lighttpd 5058 (connections.c.770) fd:22 rqst: 
+2025-11-06T21:00:38.398135+00:00 [crit]  - Web: A requested [/wlan_list_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:00:38.897801+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:38.898082+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Access-Control-Allow-Origin: http://localhost:8080
+2025-11-06T21:00:38.898213+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Access-Control-Allow-Credentials: true
+2025-11-06T21:00:38.898329+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:38.898515+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Cache-Control: private,max-age=0;
+2025-11-06T21:00:38.898642+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:38.898761+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:00:38.898877+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:38.898996+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:38.899111+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:00:38.899227+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:38.899343+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:00:38.899548+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Accept-Ranges: bytes
+2025-11-06T21:00:38.899675+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Content-Length: 4206
+2025-11-06T21:00:38.899793+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: Date: Thu, 06 Nov 2025 21:00:38 GMT
+2025-11-06T21:00:38.899920+00:00 [err] lighttpd 5058 (response.c.164) fd:22 resp: 
+2025-11-06T21:00:44.383384+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: POST /websoc_session_app.cgi HTTP/1.1
+2025-11-06T21:00:44.383412+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: Accept-Charset: UTF-8
+2025-11-06T21:00:44.383425+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:44.383437+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:44.383450+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: User-Agent: Dalvik/2.1.0 (Linux; U; Android 13; moto g62 5G Build/T1SSS33.1-119-8-16)
+2025-11-06T21:00:44.383461+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: Host: 192.168.1.1
+2025-11-06T21:00:44.383473+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: Connection: Keep-Alive
+2025-11-06T21:00:44.383484+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: Accept-Encoding: gzip
+2025-11-06T21:00:44.383496+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:44.383508+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: Content-Length: 42
+2025-11-06T21:00:44.383519+00:00 [err] lighttpd 5058 (connections.c.770) fd:23 rqst: 
+2025-11-06T21:00:44.404923+00:00 [crit]  - Web: A requested [/websoc_session_app.cgi] with [POST] from [192.168.1.123]
+2025-11-06T21:00:44.409870+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:44.409904+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Access-Control-Allow-Origin: http://localhost:8080
+2025-11-06T21:00:44.409919+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Access-Control-Allow-Credentials: true
+2025-11-06T21:00:44.409933+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:44.409947+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Cache-Control: private,max-age=0;
+2025-11-06T21:00:44.409961+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:44.409974+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:00:44.409988+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:44.410022+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:44.410037+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:00:44.410051+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:44.410065+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:00:44.410079+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Content-Length: 23
+2025-11-06T21:00:44.410092+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: Date: Thu, 06 Nov 2025 21:00:43 GMT
+2025-11-06T21:00:44.410106+00:00 [err] lighttpd 5058 (response.c.164) fd:23 resp: 
+2025-11-06T21:00:50.410556+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: GET /wan_list_app.cgi HTTP/1.1
+2025-11-06T21:00:50.410650+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: Accept-Charset: UTF-8
+2025-11-06T21:00:50.410702+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:50.410750+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:50.410799+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: User-Agent: Dalvik/2.1.0 (Linux; U; Android 13; moto g62 5G Build/T1SSS33.1-119-8-16)
+2025-11-06T21:00:50.410845+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: Host: 192.168.1.1
+2025-11-06T21:00:50.410891+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: Connection: Keep-Alive
+2025-11-06T21:00:50.410939+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: Accept-Encoding: gzip
+2025-11-06T21:00:50.410987+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:50.411034+00:00 [err] lighttpd 5058 (connections.c.770) fd:24 rqst: 
+2025-11-06T21:00:50.427897+00:00 [crit]  - Web: A requested [/wan_list_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:00:50.493839+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: HTTP/1.1 200 OK
+2025-11-06T21:00:50.493872+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Access-Control-Allow-Origin: http://localhost:8080
+2025-11-06T21:00:50.493888+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Access-Control-Allow-Credentials: true
+2025-11-06T21:00:50.493902+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:00:50.493915+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Cache-Control: private,max-age=0;
+2025-11-06T21:00:50.493929+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:00:50.493942+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:00:50.493955+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:00:50.493969+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:00:50.493982+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:00:50.493996+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:00:50.494009+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:00:50.494023+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Accept-Ranges: bytes
+2025-11-06T21:00:50.494036+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Content-Length: 791
+2025-11-06T21:00:50.494050+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: Date: Thu, 06 Nov 2025 21:00:50 GMT
+2025-11-06T21:00:50.494063+00:00 [err] lighttpd 5058 (response.c.164) fd:24 resp: 
+2025-11-06T21:00:56.380001+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: GET /whw_beacon_mode_app.cgi?getWorkMode HTTP/1.1
+2025-11-06T21:00:56.380096+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: Accept-Charset: UTF-8
+2025-11-06T21:00:56.380150+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:56.380201+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:00:56.380250+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: User-Agent: Dalvik/2.1.0 (Linux; U; Android 13; moto g62 5G Build/T1SSS33.1-119-8-16)
+2025-11-06T21:00:56.380297+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: Host: 192.168.1.1
+2025-11-06T21:00:56.380343+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: Connection: Keep-Alive
+2025-11-06T21:00:56.380390+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: Accept-Encoding: gzip
+2025-11-06T21:00:56.380438+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:00:56.380485+00:00 [err] lighttpd 5058 (connections.c.770) fd:12 rqst: 
+2025-11-06T21:00:56.380818+00:00 [err] lighttpd 5058 (response.c.164) fd:12 resp: HTTP/1.1 404 Not Found
+2025-11-06T21:00:56.380871+00:00 [err] lighttpd 5058 (response.c.164) fd:12 resp: Content-Type: text/html
+2025-11-06T21:00:56.380919+00:00 [err] lighttpd 5058 (response.c.164) fd:12 resp: Content-Length: 341
+2025-11-06T21:00:56.380967+00:00 [err] lighttpd 5058 (response.c.164) fd:12 resp: Date: Thu, 06 Nov 2025 21:00:55 GMT
+2025-11-06T21:00:56.381019+00:00 [err] lighttpd 5058 (response.c.164) fd:12 resp: 
+2025-11-06T21:01:04.372374+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: GET /dhcpv4_server_status_app.cgi HTTP/1.1
+2025-11-06T21:01:04.372402+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Accept-Charset: UTF-8
+2025-11-06T21:01:04.372414+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:01:04.372426+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:01:04.372439+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: User-Agent: Dalvik/2.1.0 (Linux; U; Android 13; moto g62 5G Build/T1SSS33.1-119-8-16)
+2025-11-06T21:01:04.372450+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Host: 192.168.1.1
+2025-11-06T21:01:04.372462+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Connection: Keep-Alive
+2025-11-06T21:01:04.372473+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Accept-Encoding: gzip
+2025-11-06T21:01:04.372485+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:01:04.372497+00:00 [err] lighttpd 5058 (connections.c.770) fd:13 rqst: 
+2025-11-06T21:01:04.389803+00:00 [crit]  - Web: A requested [/dhcpv4_server_status_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:01:04.471823+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: HTTP/1.1 200 OK
+2025-11-06T21:01:04.471853+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Access-Control-Allow-Origin: http://localhost:8080
+2025-11-06T21:01:04.471866+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Access-Control-Allow-Credentials: true
+2025-11-06T21:01:04.471878+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:01:04.471892+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Cache-Control: private,max-age=0;
+2025-11-06T21:01:04.471905+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:01:04.471917+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:01:04.471929+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:01:04.471941+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:01:04.471954+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:01:04.471966+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:01:04.471978+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:01:04.472022+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Accept-Ranges: bytes
+2025-11-06T21:01:04.472040+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Content-Length: 1104
+2025-11-06T21:01:04.472054+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: Date: Thu, 06 Nov 2025 21:01:04 GMT
+2025-11-06T21:01:04.472067+00:00 [err] lighttpd 5058 (response.c.164) fd:13 resp: 
+2025-11-06T21:01:10.652920+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: GET /portmaps_status_app.cgi HTTP/1.1
+2025-11-06T21:01:10.653122+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Accept-Charset: UTF-8
+2025-11-06T21:01:10.653180+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:01:10.653232+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Content-Type: application/x-www-form-urlencoded
+2025-11-06T21:01:10.653281+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: User-Agent: Dalvik/2.1.0 (Linux; U; Android 13; moto g62 5G Build/T1SSS33.1-119-8-16)
+2025-11-06T21:01:10.653329+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Host: 192.168.1.1
+2025-11-06T21:01:10.653375+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Connection: Keep-Alive
+2025-11-06T21:01:10.653423+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Accept-Encoding: gzip
+2025-11-06T21:01:10.653471+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: Cookie: sid=oIxRdxTILgplYqyd; lsid=ngjaAazCGmzqgIER
+2025-11-06T21:01:10.653517+00:00 [err] lighttpd 5058 (connections.c.770) fd:14 rqst: 
+2025-11-06T21:01:10.672019+00:00 [crit]  - Web: A requested [/portmaps_status_app.cgi] with [GET] from [192.168.1.123]
+2025-11-06T21:01:10.797866+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: HTTP/1.1 200 OK
+2025-11-06T21:01:10.797894+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Access-Control-Allow-Origin: http://localhost:8080
+2025-11-06T21:01:10.797907+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Access-Control-Allow-Credentials: true
+2025-11-06T21:01:10.797919+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Cache-Control: no-store,max-age=0;
+2025-11-06T21:01:10.797931+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Cache-Control: private,max-age=0;
+2025-11-06T21:01:10.797942+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Cache-Control: no-store,max-age=0
+2025-11-06T21:01:10.797954+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: X-Frame-Options: SAMEORIGIN
+2025-11-06T21:01:10.797966+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: X-Content-Type-Options: nosniff
+2025-11-06T21:01:10.797977+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: X-XSS-Protection: 1; mode=block
+2025-11-06T21:01:10.797990+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval'
+2025-11-06T21:01:10.798002+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Strict-Transport-Security: max-age=7776000; includeSubdomains
+2025-11-06T21:01:10.798014+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Content-type: text/html;charset=UTF-8
+2025-11-06T21:01:10.798026+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Accept-Ranges: bytes
+2025-11-06T21:01:10.798038+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Content-Length: 74
+2025-11-06T21:01:10.798050+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: Date: Thu, 06 Nov 2025 21:01:10 GMT
+2025-11-06T21:01:10.798061+00:00 [err] lighttpd 5058 (response.c.164) fd:14 resp: 
+2025-11-06T21:09:38.962913+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:23:25.036497+00:00 [crit] kernel - [31921.196259] 7915@C00L0,CmdExtStaRecDeleteRsp() 1651: EID(0x25), CmdResult.u4Status = 0x0, StaRecValid:0 (Bss:0, Wcid:1, EleNum:1)
+2025-11-06T21:23:42.086210+00:00 [crit] kernel - [31938.250789] 7915@C00L0,CmdExtStaRecDeleteRsp() 1651: EID(0x25), CmdResult.u4Status = 0x0, StaRecValid:0 (Bss:0, Wcid:1, EleNum:1)
+2025-11-06T21:23:52.351588+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:23:53.896725+00:00 [crit] kernel - [31950.065014] 7915@C00L0,CmdExtStaRecDeleteRsp() 1651: EID(0x25), CmdResult.u4Status = 0x0, StaRecValid:0 (Bss:0, Wcid:1, EleNum:1)
+2025-11-06T21:24:11.628724+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:24:23.136173+00:00 [crit] kernel - [31979.298222] 7915@C00L0,CmdExtStaRecDeleteRsp() 1651: EID(0x25), CmdResult.u4Status = 0x0, StaRecValid:0 (Bss:0, Wcid:1, EleNum:1)
+2025-11-06T21:24:39.901696+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:24:43.917097+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:24:51.393259+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:25:33.651868+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:29:44.961535+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:29:44.963187+00:00 [err]  - ha_notifyLanDeviceInfov4v6: failed to get dhcpmon id  ubus object
+2025-11-06T21:32:44.564005+00:00 [err] ntpd 11543 frequency file /var/lib/ntp/ntp.drift.TEMP: Permission denied
+2025-11-06T21:37:33.046128+00:00 [crit] kernel - [32769.208069] 7915@C00L0,CmdExtStaRecDeleteRsp() 1651: EID(0x25), CmdResult.u4Status = 0x0, StaRecValid:0 (Bss:0, Wcid:1, EleNum:1)
+2025-11-06T21:37:52.096176+00:00 [crit] kernel - [32788.264178] 7915@C00L0,CmdExtStaRecDeleteRsp() 1651: EID(0x25), CmdResult.u4Status = 0x0, StaRecValid:0 (Bss:0, Wcid:1, EleNum:1)
+2025-11-06T22:32:44.564195+00:00 [err] ntpd 11543 frequency file /var/lib/ntp/ntp.drift.TEMP: Permission denied

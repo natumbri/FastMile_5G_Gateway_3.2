@@ -1,0 +1,174 @@
+251106-12:32:32.506601 [Modemagt,debug,5923] magt_main.c:main:102|g_deviceWanInfo.Mode (ActiveStandbyWithCellularHigh)
+251106-12:32:32.506746 [Modemagt,debug,5923] magt_wan_switch.c:magt_setActiveWan:46|set DB DeviceInfo.ActiveWAN to ()
+251106-12:32:32.545221 [Modemagt,debug,5923] magt_wan.c:magt_oldLanPrefixHandle:1819|Enter function magt_oldLanPrefixHandle 
+251106-12:32:32.643149 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2850|Get OID_WANCONNDEVICE...instanceid[0]=2
+251106-12:32:32.769501 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2855|Get OID_WANCONNDEVICE...instanceid[0]=2,[1]=1,depth=2
+251106-12:32:33.165331 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2863|Get OID_WANIPCONN...instanceid[0]=2,[1]=1,[2]=1,depth=3
+251106-12:32:33.276978 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2896|cleanWanFlag 0, exit func.
+251106-12:32:33.277029 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2850|Get OID_WANCONNDEVICE...instanceid[0]=1
+251106-12:32:33.365190 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2855|Get OID_WANCONNDEVICE...instanceid[0]=1,[1]=1,depth=2
+251106-12:32:33.434720 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2863|Get OID_WANIPCONN...instanceid[0]=1,[1]=1,[2]=1,depth=3
+251106-12:32:33.434770 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2869|Found Connected WAN, Name is:eth_TR069_INTERNET
+251106-12:32:33.436227 [Modemagt,debug,5923] magt_wan.c:checkIfTMO:46|Product is 5GGW3-OMNI-1
+251106-12:32:33.436438 [Modemagt,debug,5923] magt_wan.c:wanInfo2IpWanObj:639|connState:0, workmode:, ConnectionType:IP_Routed
+251106-12:32:33.436472 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2875|magt_updateWan2Cfgmgr currIpMode = 1 newIpMode = 1
+251106-12:32:33.436494 [Modemagt,debug,5923] magt_wan.c:ipWanInfo2WanIpv6PrefixObj:1328|Enter function ipWanInfo2WanIpv6PrefixObj 
+251106-12:32:33.436515 [Modemagt,debug,5923] magt_wan.c:ipWanInfo2WanIpv6PrefixObj:1380|remove wan ipv6 object 
+251106-12:32:33.436536 [Modemagt,debug,5923] magt_wan.c:removeIPv6PrefixObj:1206|Enter function removeIPv6PrefixObj 
+251106-12:32:33.506070 [Modemagt,debug,5923] magt_wan.c:removeIPv6PrefixObj:1240|remove IPv6 address prefix Object fail
+251106-12:32:33.506117 [Modemagt,debug,5923] magt_wan.c:ipWanInfo2WanIpv6Obj:903|Enter function ipWanInfo2WanIpv6Obj 
+251106-12:32:33.506139 [Modemagt,debug,5923] magt_wan.c:ipWanInfo2WanIpv6Obj:985|remove wan ipv6 object 
+251106-12:32:33.506159 [Modemagt,debug,5923] magt_wan.c:removeIPv6AddressObj:645|Enter function removeIPv6AddressObj 
+251106-12:32:33.578423 [Modemagt,debug,5923] magt_wan.c:removeIPv6AddressObj:680|remove IPv6 address Object fail
+251106-12:32:33.816058 [Modemagt,debug,5923] magt_wan.c:magt_cleanAllExistingWanInfo:2896|cleanWanFlag 1, exit func.
+251106-12:32:33.818172 [Modemagt,debug,5923] magt_mqtt.c:getMqttServer:886|get mqtt host = 127.0.0.1
+251106-12:32:33.818223 [Modemagt,debug,5923] magt_mqtt.c:getMqttServer:893|get mqtt port = 1883
+251106-12:32:33.818875 [Modemagt,debug,5923] magt_mqtt.c:magt_mqttInit:934|mqtt server host = 127.0.0.1, port = 1883
+251106-12:32:33.821294 [Modemagt,debug,5923] magt_mqtt.c:getMqttServer:886|get mqtt host = 127.0.0.1
+251106-12:32:33.821341 [Modemagt,debug,5923] magt_mqtt.c:getMqttServer:893|get mqtt port = 1883
+251106-12:32:33.821982 [Modemagt,debug,5923] magt_mqtt.c:magt_pub_mqttInit:981|mqtt server host = 127.0.0.1, port = 1883
+251106-12:32:33.823696 [Modemagt,debug,7722] magt_mqtt.c:myConnectCallback:405|connect success
+251106-12:32:33.827058 [Modemagt,debug,7722] magt_mqtt.c:subscribeCallback:863|subscribe_callback thread pid 7722
+251106-12:32:33.827124 [Modemagt,debug,7722] magt_mqtt.c:subscribeCallback:863|subscribe_callback thread pid 7722
+251106-12:32:33.827418 [Modemagt,debug,7722] magt_mqtt.c:subscribeCallback:863|subscribe_callback thread pid 7722
+251106-12:32:33.827464 [Modemagt,debug,7722] magt_mqtt.c:subscribeCallback:863|subscribe_callback thread pid 7722
+251106-12:32:33.829015 [Modemagt,debug,7722] magt_mqtt.c:myMessageCallback:818|call back topic is /SWM/State, thread id is 7722
+251106-12:32:33.829076 [Modemagt,debug,7722] magt_mqtt.c:myMessageCallback:822|receive topic /SWM/State message payload is { "MessageID": "SWMState", "MessageSender": "SWMgr", "MessageSequence": 2, "Content": { "ActivePartitionGroup": "A", "PartitionGroupAImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "PartitionGroupBImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "SWMState": "Committed", "DownloadImage": "5GGW3-OMNI-1_R220200BhgT0301E0287", "DownloadImagePartition": "A", "DownloadImageModemPartition": "A", "DownloadImageState": "NULL", "ForceUpgradeModemImage": "False", "TR069Ack": "Disable", "SWMFailureCause": "NULL", "DelayActivation": "False", "ActivationInAssignedTimeSlot": "False", "CheckingFirmwareVersionInServer": "NULL", "LatestFirmwareVersionInServer": "NULL", "OTATrigger": "NULL", "CleanFlag": "True" } }
+251106-12:32:33.829167 [Modemagt,debug,7722] magt_mqtt.c:magt_parseSWMStateMsg:382|g_swmCommit = 1 
+251106-12:32:33.829201 [Modemagt,debug,7722] magt_mqtt.c:handSWMStateMessage:764|g_ethWAN_Late_Trigger = 0,g_cellWAN_Late_Trigger = 0
+251106-12:32:35.254121 [Modemagt,debug,7722] magt_mqtt.c:myMessageCallback:818|call back topic is /Device/Controller/State/EthWAN/1, thread id is 7722
+251106-12:32:35.254170 [Modemagt,debug,7722] magt_mqtt.c:myMessageCallback:822|receive topic /Device/Controller/State/EthWAN/1 message payload is { "MessageID": "ControllerEthWANState", "MessageSender": "EthWanMgr", "MessageSequence": 0, "Content": { "Category": "EthernetWan", "Index": 1, "Enable": true, "ServiceType": "TR069,INTERNET", "NetworkInterface": "eth0", "IPAddressV4": "192.168.0.175", "IPAddressV6": "", "NetMaskV4": "255.255.255.0", "NetMaskV6": "", "IPV6Perfix": "", "IPV6PerfixLength": "", "APNMTU": 0, "DNS_AddressV4": "192.168.0.205", "DNS_AddressV6": "", "DefaultGWV4": "192.168.0.205", "DefaultGWV6": "", "WorkMode": "RouteMode", "LastConnectionError": "", "WANIPConnectionName": "eth_TR069_INTERNET", "ConnectionState": true } }
+251106-12:32:35.254195 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanTopicMessage:683|Enter
+251106-12:32:35.254281 [Modemagt,info,7722] magt_mqtt.c:magt_parseMsg:128|msg:{ "MessageID": "ControllerEthWANState", "MessageSender": "EthWanMgr", "MessageSequence": 0, "Content": { "Category": "EthernetWan", "Index": 1, "Enable": true, "ServiceType": "TR069,INTERNET", "NetworkInterface": "eth0", "IPAddressV4": "192.168.0.175", "IPAddressV6": "", "NetMaskV4": "255.255.255.0", "NetMaskV6": "", "IPV6Perfix": "", "IPV6PerfixLength": "", "APNMTU": 0, "DNS_AddressV4": "192.168.0.205", "DNS_AddressV6": "", "DefaultGWV4": "192.168.0.205", "DefaultGWV6": "", "WorkMode": "RouteMode", "LastConnectionError": "", "WANIPConnectionName": "eth_TR069_INTERNET", "ConnectionState": true } }
+251106-12:32:35.254308 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:136|Category                      :EthernetWan
+251106-12:32:35.254331 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:143|Index                         :1
+251106-12:32:35.254353 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:150|Enable                        :1
+251106-12:32:35.254376 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:164|ServiceType                   :TR069,INTERNET
+251106-12:32:35.254398 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:171|NetworkInterface              :eth0
+251106-12:32:35.254421 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:178|WANIPConnectionName           :eth_TR069_INTERNET
+251106-12:32:35.254443 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:185|IPAddressV4                   :192.168.0.175
+251106-12:32:35.254465 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:192|IPAddressV6                   :
+251106-12:32:35.254487 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:199|NetMaskV4                     :255.255.255.0
+251106-12:32:35.254509 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:206|NetMaskV6                     :
+251106-12:32:35.254530 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:213|APNMTU                        :0
+251106-12:32:35.254554 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:223|DNS_AddressV4                 :192.168.0.205
+251106-12:32:35.254588 [Modemagt,debug,7722] magt_util.c:magt_delStrBeginAndEndSpace:57|strlen is 0
+251106-12:32:35.254611 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:233|DNS_AddressV6                 :
+251106-12:32:35.254633 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:240|DefaultGWV4                   :192.168.0.205
+251106-12:32:35.254711 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:247|DefaultGWV6                   :
+251106-12:32:35.254736 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:255|WorkMode                      :RouteMode
+251106-12:32:35.254759 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:262|LastConnectionError           :
+251106-12:32:35.254781 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:269|ConnectionState               :1
+251106-12:32:35.254804 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:285|IPV6Perfix                    :
+251106-12:32:35.254827 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:292|IPV6PerfixLength              :
+251106-12:32:35.254864 [Modemagt,info,7722] magt_mqtt.c:handleEthWanTopicMessage:691|Current g_deviceWanInfo.Mode = ActiveStandbyWithCellularHigh, g_deviceWanInfo.ActiveWAN = .
+251106-12:32:35.254886 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanTopicMessage:697|before saveEthernetWanInfo
+251106-12:32:35.254923 [Modemagt,debug,7722] magt_wan_switch.c:magt_saveEthernetWanInfo:171|g_ethernetWanDownFlag:0.
+251106-12:32:35.254945 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanTopicMessage:702|after saveEthernetWanInfo
+251106-12:32:35.254968 [Modemagt,info,7722] magt_wan_switch.c:print_gmagtEthWanInfo:520|g_magtEthWanInfo[0].index 1,g_magtEthWanInfo[0].servType TR069,INTERNET.
+251106-12:32:35.254989 [Modemagt,debug,7722] magt_wan_switch.c:magt_ethWanInofProcess:626|enter function.
+251106-12:32:35.255011 [Modemagt,debug,7722] magt_wan_switch.c:magt_EthMsgUnderCellHighMode:565|enter function. g_deviceWanInfo.ActiveWAN().
+251106-12:32:35.255035 [Modemagt,debug,7722] magt_wan_switch.c:magt_firstEthernetWanOrNot:402|first ethernet Internet Wan Up.
+251106-12:32:35.255099 [Modemagt,debug,7722] magt_wan.c:magt_wanInfo_process:2769|Enter.
+251106-12:32:35.262214 [Modemagt,debug,7722] magt_wan.c:setAPN_N_Status:2407|before:[APN_1_Status] buff is [4]
+251106-12:32:35.262484 [Modemagt,debug,7722] magt_wan.c:setAPN_N_Status:2425|after:[APN_1_Status] buff is [1]
+251106-12:32:35.262567 [Modemagt,debug,7722] magt_wan.c:magt_updateWan2CfgmgrByName:2123|service Type=TR069,INTERNET,name:eth_TR069_INTERNET, enter
+251106-12:32:35.262597 [Modemagt,debug,7722] magt_wan.c:findWanObjByName:1880|Get OID_WANCONNDEVICE...instanceid[0]=0
+251106-12:32:35.393062 [Modemagt,debug,7722] magt_wan.c:findWanObjByName:1887|Get OID_WANCONNDEVICE...instanceid[0]=1,[1]=1,depth=2
+251106-12:32:35.421387 [Modemagt,debug,7722] magt_wan.c:findWanObjByName:1896|Get OID_WANIPCONN...instanceid[0]=1,[1]=1,[2]=1,depth=3
+251106-12:32:35.421433 [Modemagt,debug,7722] magt_wan.c:findWanObjByName:1900|Found the OAM name:eth_TR069_INTERNET
+251106-12:32:35.421455 [Modemagt,debug,7722] magt_wan.c:magt_updateWan2CfgmgrByName:2135|Found OAN WANIPCONN.
+251106-12:32:35.421538 [Modemagt,debug,7722] magt_wan.c:wanInfo2IpWanObj:632|wan->servType:TR069,INTERNET
+251106-12:32:35.421613 [Modemagt,debug,7722] magt_wan.c:wanInfo2IpWanObj:639|connState:1, workmode:RouteMode, ConnectionType:IP_Routed
+251106-12:32:35.421639 [Modemagt,debug,7722] magt_wan.c:magt_updateWan2CfgmgrByName:2137|magt_updateWan2CfgmgrByName currIpMode = 1 newIpMode = 1
+251106-12:32:35.421661 [Modemagt,debug,7722] magt_wan.c:ipWanInfo2WanIpv6PrefixObj:1328|Enter function ipWanInfo2WanIpv6PrefixObj 
+251106-12:32:35.421682 [Modemagt,debug,7722] magt_wan.c:ipWanInfo2WanIpv6PrefixObj:1369|remove wan ipv6 object currIpMode=1 ,newIpMode=1
+251106-12:32:35.421703 [Modemagt,debug,7722] magt_wan.c:removeIPv6PrefixObj:1206|Enter function removeIPv6PrefixObj 
+251106-12:32:35.468121 [Modemagt,debug,7722] magt_wan.c:removeIPv6PrefixObj:1240|remove IPv6 address prefix Object fail
+251106-12:32:35.468177 [Modemagt,debug,7722] magt_wan.c:ipWanInfo2WanIpv6Obj:903|Enter function ipWanInfo2WanIpv6Obj 
+251106-12:32:35.468200 [Modemagt,debug,7722] magt_wan.c:ipWanInfo2WanIpv6Obj:973|remove wan ipv6 object currIpMode=1 ,newIpMode=1
+251106-12:32:35.468222 [Modemagt,debug,7722] magt_wan.c:removeIPv6AddressObj:645|Enter function removeIPv6AddressObj 
+251106-12:32:35.499947 [Modemagt,debug,7722] magt_wan.c:removeIPv6AddressObj:680|remove IPv6 address Object fail
+251106-12:32:35.554751 [Modemagt,debug,7722] magt_wan.c:checkConnectACS:267|currWan.ExternalIPAddress:  currWan.X_CT_COM_IPv6IPAddress:
+251106-12:32:35.554800 [Modemagt,debug,7722] magt_wan.c:setIpWanObj:315|checkConnectACS return true
+251106-12:32:35.554826 [Modemagt,debug,7722] magt_wan.c:setIpWanObj:327|eth_TR069_INTERNET,TR069,INTERNET,eth0,192.168.0.175,1,IP_Routed,Connected,Disconnected,
+251106-12:32:37.163296 [Modemagt,debug,7722] magt_wan.c:magt_updateWan2CfgmgrByName:2161|service Type=TR069,INTERNET, update success
+251106-12:32:37.163343 [Modemagt,debug,7722] magt_wan_switch.c:magt_activeWanProcess:720|current ActiveWAN is (),new ActiveWAN is (Ethernet)
+251106-12:32:37.163366 [Modemagt,debug,7722] magt_wan_switch.c:magt_ledProcess:673|g_ledTimer_fd -1. g_deviceWanInfo.Mode ActiveStandbyWithCellularHigh
+251106-12:32:37.163387 [Modemagt,debug,7722] magt_wan_switch.c:magt_ledProcess:693|active wan change from empty to not empty.
+251106-12:32:37.163489 [Modemagt,debug,7722] magt_mqtt.c:pubActiveWANStatusEmpty:504|pub_LogicalLED_ActiveWAN empty
+251106-12:32:37.163618 [Modemagt,info,7722] magt_mqtt.c:pubActiveWANStatusToLED:544|publish LED status { "MessageID": "ServiceLogicalLEDActiveWAN", "MessageSender": "ModemAgent", "MessageSequence": 0, "Content": { "LogicalLED": "ActiveWAN", "Event": 2 } }
+251106-12:32:37.163662 [Modemagt,debug,7722] magt_wan_switch.c:magt_setActiveWan:46|set DB DeviceInfo.ActiveWAN to (Ethernet)
+251106-12:32:37.651824 [Modemagt,debug,7722] magt_wan_switch.c:magt_ethWanInofProcess:645|exit function.
+251106-12:32:37.651860 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanTopicMessage:707|process end.
+251106-12:32:41.989954 [Modemagt,debug,7722] magt_mqtt.c:myMessageCallback:818|call back topic is /Device/Controller/State/Link/EthWAN/1, thread id is 7722
+251106-12:32:41.990005 [Modemagt,debug,7722] magt_mqtt.c:myMessageCallback:822|receive topic /Device/Controller/State/Link/EthWAN/1 message payload is { "MessageID": "ControllerEthWANLinkState", "MessageSender": "EthWanMgr", "MessageSequence": 1, "Content": { "EthernetCarrier": true } }
+251106-12:32:41.990029 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanLinkTopicMessage:716|Enter
+251106-12:32:41.990084 [Modemagt,info,7722] magt_mqtt.c:magt_parseEthWanLinkMsg:311|msg:{ "MessageID": "ControllerEthWANLinkState", "MessageSender": "EthWanMgr", "MessageSequence": 1, "Content": { "EthernetCarrier": true } }
+251106-12:32:41.990109 [Modemagt,debug,7722] magt_mqtt.c:magt_parseEthWanLinkMsg:318|etherNetCarrier :1
+251106-12:32:41.990137 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanLinkTopicMessage:724|Current deviceWanInfo.Mode = ActiveStandbyWithCellularHigh, ActiveWAN = Ethernet.
+251106-12:32:41.990159 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanLinkTopicMessage:748|deviceWanInfo Mode ActiveStandbyWithCellularHigh mismatch, do nothing.
+251106-12:32:41.990180 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanLinkTopicMessage:750|process end.
+251106-12:32:41.990622 [Modemagt,debug,7722] magt_mqtt.c:myMessageCallback:818|call back topic is /Device/Controller/State/EthWAN/1, thread id is 7722
+251106-12:32:41.990656 [Modemagt,debug,7722] magt_mqtt.c:myMessageCallback:822|receive topic /Device/Controller/State/EthWAN/1 message payload is { "MessageID": "ControllerEthWANState", "MessageSender": "EthWanMgr", "MessageSequence": 2, "Content": { "Category": "EthernetWan", "Index": 1, "Enable": true, "ServiceType": "TR069,INTERNET", "NetworkInterface": "eth0", "IPAddressV4": "192.168.0.175", "IPAddressV6": "", "NetMaskV4": "255.255.255.0", "NetMaskV6": "", "IPV6Perfix": "", "IPV6PerfixLength": "", "APNMTU": 0, "DNS_AddressV4": "192.168.0.205", "DNS_AddressV6": "", "DefaultGWV4": "192.168.0.205", "DefaultGWV6": "", "WorkMode": "RouteMode", "LastConnectionError": "", "WANIPConnectionName": "eth_TR069_INTERNET", "ConnectionState": true } }
+251106-12:32:41.990697 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanTopicMessage:683|Enter
+251106-12:32:41.990777 [Modemagt,info,7722] magt_mqtt.c:magt_parseMsg:128|msg:{ "MessageID": "ControllerEthWANState", "MessageSender": "EthWanMgr", "MessageSequence": 2, "Content": { "Category": "EthernetWan", "Index": 1, "Enable": true, "ServiceType": "TR069,INTERNET", "NetworkInterface": "eth0", "IPAddressV4": "192.168.0.175", "IPAddressV6": "", "NetMaskV4": "255.255.255.0", "NetMaskV6": "", "IPV6Perfix": "", "IPV6PerfixLength": "", "APNMTU": 0, "DNS_AddressV4": "192.168.0.205", "DNS_AddressV6": "", "DefaultGWV4": "192.168.0.205", "DefaultGWV6": "", "WorkMode": "RouteMode", "LastConnectionError": "", "WANIPConnectionName": "eth_TR069_INTERNET", "ConnectionState": true } }
+251106-12:32:41.990805 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:136|Category                      :EthernetWan
+251106-12:32:41.990828 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:143|Index                         :1
+251106-12:32:41.990851 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:150|Enable                        :1
+251106-12:32:41.990874 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:164|ServiceType                   :TR069,INTERNET
+251106-12:32:41.990897 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:171|NetworkInterface              :eth0
+251106-12:32:41.990920 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:178|WANIPConnectionName           :eth_TR069_INTERNET
+251106-12:32:41.990943 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:185|IPAddressV4                   :192.168.0.175
+251106-12:32:41.990966 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:192|IPAddressV6                   :
+251106-12:32:41.990989 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:199|NetMaskV4                     :255.255.255.0
+251106-12:32:41.991011 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:206|NetMaskV6                     :
+251106-12:32:41.991034 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:213|APNMTU                        :0
+251106-12:32:41.991058 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:223|DNS_AddressV4                 :192.168.0.205
+251106-12:32:41.991080 [Modemagt,debug,7722] magt_util.c:magt_delStrBeginAndEndSpace:57|strlen is 0
+251106-12:32:41.991102 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:233|DNS_AddressV6                 :
+251106-12:32:41.991124 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:240|DefaultGWV4                   :192.168.0.205
+251106-12:32:41.991147 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:247|DefaultGWV6                   :
+251106-12:32:41.991171 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:255|WorkMode                      :RouteMode
+251106-12:32:41.991194 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:262|LastConnectionError           :
+251106-12:32:41.991216 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:269|ConnectionState               :1
+251106-12:32:41.991240 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:285|IPV6Perfix                    :
+251106-12:32:41.991262 [Modemagt,debug,7722] magt_mqtt.c:magt_parseMsg:292|IPV6PerfixLength              :
+251106-12:32:41.991297 [Modemagt,info,7722] magt_mqtt.c:handleEthWanTopicMessage:691|Current g_deviceWanInfo.Mode = ActiveStandbyWithCellularHigh, g_deviceWanInfo.ActiveWAN = Ethernet.
+251106-12:32:41.991319 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanTopicMessage:697|before saveEthernetWanInfo
+251106-12:32:41.991343 [Modemagt,info,7722] magt_wan_switch.c:print_gmagtEthWanInfo:520|g_magtEthWanInfo[0].index 1,g_magtEthWanInfo[0].servType TR069,INTERNET.
+251106-12:32:41.991366 [Modemagt,info,7722] magt_wan_switch.c:magt_saveEthernetWanInfo:153|old servType = TR069,INTERNET, new servType = TR069,INTERNET.
+251106-12:32:41.991392 [Modemagt,debug,7722] magt_wan_switch.c:magt_saveEthernetWanInfo:171|g_ethernetWanDownFlag:0.
+251106-12:32:41.991485 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanTopicMessage:702|after saveEthernetWanInfo
+251106-12:32:41.991509 [Modemagt,info,7722] magt_wan_switch.c:print_gmagtEthWanInfo:520|g_magtEthWanInfo[0].index 1,g_magtEthWanInfo[0].servType TR069,INTERNET.
+251106-12:32:41.991532 [Modemagt,debug,7722] magt_wan_switch.c:magt_ethWanInofProcess:626|enter function.
+251106-12:32:41.991554 [Modemagt,debug,7722] magt_wan_switch.c:magt_EthMsgUnderCellHighMode:565|enter function. g_deviceWanInfo.ActiveWAN(Ethernet).
+251106-12:32:41.991576 [Modemagt,debug,7722] magt_wan.c:magt_wanInfo_process:2769|Enter.
+251106-12:32:41.991949 [Modemagt,debug,7722] magt_wan.c:setAPN_N_Status:2407|before:[APN_1_Status] buff is [1]
+251106-12:32:41.992182 [Modemagt,debug,7722] magt_wan.c:setAPN_N_Status:2425|after:[APN_1_Status] buff is [1]
+251106-12:32:41.992246 [Modemagt,debug,7722] magt_wan.c:magt_updateWan2CfgmgrByName:2123|service Type=TR069,INTERNET,name:eth_TR069_INTERNET, enter
+251106-12:32:41.992273 [Modemagt,debug,7722] magt_wan.c:findWanObjByName:1880|Get OID_WANCONNDEVICE...instanceid[0]=0
+251106-12:32:42.004477 [Modemagt,debug,7722] magt_wan.c:findWanObjByName:1887|Get OID_WANCONNDEVICE...instanceid[0]=1,[1]=1,depth=2
+251106-12:32:42.022008 [Modemagt,debug,7722] magt_wan.c:findWanObjByName:1896|Get OID_WANIPCONN...instanceid[0]=1,[1]=1,[2]=1,depth=3
+251106-12:32:42.022063 [Modemagt,debug,7722] magt_wan.c:findWanObjByName:1900|Found the OAM name:eth_TR069_INTERNET
+251106-12:32:42.022086 [Modemagt,debug,7722] magt_wan.c:magt_updateWan2CfgmgrByName:2135|Found OAN WANIPCONN.
+251106-12:32:42.022176 [Modemagt,debug,7722] magt_wan.c:wanInfo2IpWanObj:632|wan->servType:TR069,INTERNET
+251106-12:32:42.022204 [Modemagt,debug,7722] magt_wan.c:wanInfo2IpWanObj:639|connState:1, workmode:RouteMode, ConnectionType:IP_Routed
+251106-12:32:42.022226 [Modemagt,debug,7722] magt_wan.c:magt_updateWan2CfgmgrByName:2137|magt_updateWan2CfgmgrByName currIpMode = 1 newIpMode = 1
+251106-12:32:42.022249 [Modemagt,debug,7722] magt_wan.c:ipWanInfo2WanIpv6PrefixObj:1328|Enter function ipWanInfo2WanIpv6PrefixObj 
+251106-12:32:42.022271 [Modemagt,debug,7722] magt_wan.c:ipWanInfo2WanIpv6PrefixObj:1369|remove wan ipv6 object currIpMode=1 ,newIpMode=1
+251106-12:32:42.022293 [Modemagt,debug,7722] magt_wan.c:removeIPv6PrefixObj:1206|Enter function removeIPv6PrefixObj 
+251106-12:32:42.038874 [Modemagt,debug,7722] magt_wan.c:removeIPv6PrefixObj:1240|remove IPv6 address prefix Object fail
+251106-12:32:42.038928 [Modemagt,debug,7722] magt_wan.c:ipWanInfo2WanIpv6Obj:903|Enter function ipWanInfo2WanIpv6Obj 
+251106-12:32:42.038952 [Modemagt,debug,7722] magt_wan.c:ipWanInfo2WanIpv6Obj:973|remove wan ipv6 object currIpMode=1 ,newIpMode=1
+251106-12:32:42.038974 [Modemagt,debug,7722] magt_wan.c:removeIPv6AddressObj:645|Enter function removeIPv6AddressObj 
+251106-12:32:42.056712 [Modemagt,debug,7722] magt_wan.c:removeIPv6AddressObj:680|remove IPv6 address Object fail
+251106-12:32:42.057724 [Modemagt,debug,7722] magt_wan.c:checkConnectACS:267|currWan.ExternalIPAddress:192.168.0.175  currWan.X_CT_COM_IPv6IPAddress:
+251106-12:32:42.057775 [Modemagt,debug,7722] magt_wan.c:checkConnectACS:271|ipv4 netstat cmd:netstat -pan|grep tr_agent|grep ESTABLISHED|grep 192.168.0.175
+251106-12:32:42.176927 [Modemagt,debug,7722] magt_wan.c:checkConnectACS:273|ipv4 netstat ret 256,WIFEXITED(ret) 1,WEXITSTATUS(ret) 1
+251106-12:32:42.176976 [Modemagt,debug,7722] magt_wan.c:setIpWanObj:315|checkConnectACS return true
+251106-12:32:42.177003 [Modemagt,debug,7722] magt_wan.c:setIpWanObj:327|eth_TR069_INTERNET,TR069,INTERNET,eth0,192.168.0.175,1,IP_Routed,Connected,Disconnected,
+251106-12:32:43.388976 [Modemagt,debug,7722] magt_wan.c:magt_updateWan2CfgmgrByName:2161|service Type=TR069,INTERNET, update success
+251106-12:32:43.389025 [Modemagt,debug,7722] magt_wan_switch.c:magt_EthMsgUnderCellHighMode:572|wan.connState 1. wan.servType TR069,INTERNET
+251106-12:32:43.389048 [Modemagt,debug,7722] magt_wan_switch.c:magt_ethWanInofProcess:645|exit function.
+251106-12:32:43.389070 [Modemagt,debug,7722] magt_mqtt.c:handleEthWanTopicMessage:707|process end.

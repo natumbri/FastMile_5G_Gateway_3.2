@@ -1,0 +1,21 @@
+#!/bin/bash
+
+rst=$(cfgcli -s InternetGatewayDevice.DeviceInfo.X_ALU-COM_AllowedForwarding true);
+success_pattern="success"
+
+success=$(echo ${rst} | grep "${success_pattern}")
+
+if [ "${success}" != "" ]
+then
+ ret="{\"result\": 0,\"reason\":\"\"}";
+else
+ ret="{\"result\": -1,\"reason\":\"config fail\"}";
+fi
+
+echo $ret;
+if [ "${success}" != ""  ]
+then
+  logger -t TrafficControl -p user.info UnblockTraffic successed, the result is $rst
+else
+  logger -t TrafficControl -p user.error UnblockTraffic failed, the result is $rst
+fi

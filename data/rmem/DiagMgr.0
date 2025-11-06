@@ -1,0 +1,52 @@
+251106-12:32:35.169300 [DiagMgr,info,8397] DiagMgr start
+251106-12:32:38.367316 [DiagMgr,info,8397] tr_read_tracelog_tr069 trace 1|7, log 1|7, Modem 0|Warning, OS log 1|7
+251106-12:32:40.890783 [DiagMgr,info,8397] traceLogSWDebug trace:1|1|6|1|6 1|2|7|1|6 1|3|14|1|3 1|4|21|1|3 1|5|22|1|6 1|6|23|1|6 1|7|27|1|3 1|8|30|1|3 1|9|31|1|3 1|10|35|1|4 1|11|47|1|3 1|12|48|1|6 1|13|36|1|6 log:2|1|6|1|6 2|2|7|1|6 2|3|14|1|3 2|4|21|1|3 2|5|22|1|6 2|6|23|1|6 2|7|27|1|3 2|8|30|1|3 2|9|31|1|3 2|10|35|1|4 2|11|47|1|3 2|12|48|1|6 2|13|36|1|6
+251106-12:32:40.908347 [DiagMgr,info,8397] DiagMgr start threads
+251106-12:32:40.908547 [DiagMgr,info,8397] DiagMgr start threads have finished
+251106-12:32:40.909159 [DiagMgr,info,10784] DiagMgr connect success
+251106-12:32:40.913673 [DiagMgr,info,10787] remoteDebugConf enable 0 srvIp 
+251106-12:32:40.913823 [DiagMgr,info,10786] traceLog startup trace 1|7, log 1|7, Modem 0|Warning, OS log 1|7
+251106-12:32:40.913923 [DiagMgr,info,10786] traceLogSWDebug trace:1|1|6|1|6 1|2|7|1|6 1|3|14|1|3 1|4|21|1|3 1|5|22|1|6 1|6|23|1|6 1|7|27|1|3 1|8|30|1|3 1|9|31|1|3 1|10|35|1|4 1|11|47|1|3 1|12|48|1|6 1|13|36|1|6 log:2|1|6|1|6 2|2|7|1|6 2|3|14|1|3 2|4|21|1|3 2|5|22|1|6 2|6|23|1|6 2|7|27|1|3 2|8|30|1|3 2|9|31|1|3 2|10|35|1|4 2|11|47|1|3 2|12|48|1|6 2|13|36|1|6
+251106-12:32:40.913956 [DiagMgr,info,10786] traceLogConfMqttMessage start
+251106-12:32:40.914138 [DiagMgr,info,10786] traceLogConfMqttMessage length=2188 end
+251106-12:32:40.914211 [DiagMgr,info,10786] traceLogConfPub mqttStatus 1
+251106-12:32:40.914505 [DiagMgr,info,10786] ApplyOSLogCtrl old 0|0 new 1|7
+251106-12:32:40.948155 [DiagMgr,debug,10788] diagmgr hwinfo thread_ubusdObject_22: ubusObject, pid inited: 2273
+251106-12:32:40.950473 [DiagMgr,debug,10788] diagmgr hwinfo thread_sysconfig_json_handler_264: High: 95 Clear : 85
+251106-12:32:40.954223 [DiagMgr,debug,10794] diagmgr hwinfo thread_handle_syncMgr_topic_message_251: Modem chip is up, initing dbus
+251106-12:32:40.954723 [DiagMgr,debug,10795] diagmgr hwinfo thread_dbusInit_pthread_207: Initing Dbus in Child Thread
+251106-12:32:40.954778 [DiagMgr,err,10795] diagmgr hwinfo thread_dbusInit_23: begin to connect to dbus-daemon,address is tcp:host=127.0.0.1,port=5001,family=ipv4
+251106-12:32:40.954802 [DiagMgr,debug,10795] diagmgr hwinfo thread_dbusInit_25: com.nokia.hb.DiagMgr /com/nokia/hb/DiagMgr
+251106-12:32:40.958500 [DiagMgr,debug,10795] diagmgr hwinfo thread_dbusInit_43: dbus init ok
+251106-12:32:43.704522 [DiagMgr,debug,10788] diagmgr hwinfo thread_HwinfoMgrMain_503: Succeed to register to cfgmgr
+251106-12:32:43.850569 [DiagMgr,debug,10788] diagmgr hwinfo thread_cpuObject_54: Cpu num: 4
+251106-12:32:51.955306 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process InitMgr
+251106-12:32:51.955368 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process SWMgr
+251106-12:32:51.955394 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process SWMAgent
+251106-12:32:51.955419 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process DiagMgr
+251106-12:32:51.955442 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process DiagAgent
+251106-12:32:51.955466 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process CellularMgr
+251106-12:32:51.955490 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process SyncMgr
+251106-12:32:51.955512 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process SyncAgent
+251106-12:32:51.955536 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process HAMgr
+251106-12:32:51.955559 [DiagMgr,debug,10870] diagmgr hwinfo thread_processObject_278: ipq process DMMgr
+251106-12:32:55.637483 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 42
+251106-12:36:34.741618 [DiagMgr,debug,10788] diagmgr hwinfo thread_updateSensorList_115: ~~~device has been up for 310.899994 seconds, larger than 300 seconds, starting monitoring low temp sensor threshold
+251106-12:47:20.591090 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 45
+251106-12:50:39.173931 [DiagMgr,info,2380] callback_get_DiagMgrTraceLogObject get 10
+251106-12:53:21.588663 [DiagMgr,info,5942] [SPDTST] set_DiagMgrOoklaObject NumberOfEntries = 20 newTrigger = 1 newCounter = 3 newLatestResult = 3 curTrigger = 0 curCounter = 2 curLatestResult = 2 
+251106-12:53:21.588782 [DiagMgr,info,5942] [SPDTST] spdtst_callbackToTestTrigger create Thread SUCCESS!
+251106-12:53:21.660302 [DiagMgr,info,5943] isMTKODU false
+251106-12:53:21.660351 [DiagMgr,notice,5943] [SPDTST] ookla command: ookla -c https://www.speedtest.net/api/embed/n2slvhnakk9126ge/config -f jsonl &
+251106-12:53:21.660744 [DiagMgr,info,5943] [SPDTST] spdtst_upateTestResult isFinished = 0 TestStatus=Ongoing
+251106-12:53:22.642065 [DiagMgr,warning,5943] [SPDTST] spdtst_executeSpeedTest fail! direction=0
+251106-12:53:22.642114 [DiagMgr,info,5943] [SPDTST] spdtst_upateTestResult isFinished = 1 TestStatus=Error
+251106-12:53:22.662315 [DiagMgr,info,6040] [SPDTST] set_DiagMgrOoklaObject NumberOfEntries = 20 newTrigger = 0 newCounter = 3 newLatestResult = 3 curTrigger = 1 curCounter = 3 curLatestResult = 3 
+251106-12:53:22.666205 [DiagMgr,info,5943] isMTKODU false
+251106-14:16:01.283487 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 42
+251106-15:08:21.942868 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 45
+251106-15:08:32.905290 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 42
+251106-15:25:51.981810 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 45
+251106-15:26:02.901766 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 42
+251106-23:14:38.551558 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 46
+251106-23:14:49.587783 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 42

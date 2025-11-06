@@ -1,0 +1,5 @@
+
+config claim 'claim'
+	option pin '06876a3995fbdd867a8c145bedda704b8b66db803a1c0b4991d66cd89fb62b9a'
+	option mac '28:74:F5:72:0A:AF'
+

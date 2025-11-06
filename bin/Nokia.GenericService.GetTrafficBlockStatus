@@ -1,0 +1,12 @@
+#!/bin/bash
+
+rst=$(cfgcli -g InternetGatewayDevice.DeviceInfo.X_ALU-COM_AllowedForwarding);
+value=${rst##*=};
+ret="{\"result\": 0,\"reason\":\"\",\"FunctionResult\":{\"Value\":\"${value}\"}}";
+echo $ret;
+if [ "${value}" = "true" -o "${value}" = "false" ]
+then
+  logger -t TrafficControl -p user.info GetTrafficBlockStatus successed, the result is $ret
+else
+  logger -t TrafficControl -p user.error GetTrafficBlockStatus failed, the result is $ret
+fi

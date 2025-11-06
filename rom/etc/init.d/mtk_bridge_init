@@ -1,0 +1,127 @@
+#!/bin/sh /etc/rc.common
+# MTK ODU BRIDGE MODE INIT SCRIPT
+# Copyright (C) 2020 NOKIA SHANGHAI BELL
+ 
+START=19
+STOP=90
+ 
+increaseMac()
+{
+    mac=$(echo $1 |  tr '[:lower:]' '[:upper:]' | tr -d ':')
+    macdec=$( printf '%d\n' 0x$mac )
+    macadd=$( expr $macdec + 1 )
+    machex=$( printf '%X\n' $macadd )
+    macnew=$(printf "%012x" $macadd | sed 's/../&:/g;s/:$//')
+    echo $macnew 
+}
+
+increaseMacIDU()
+{
+    mac=$(echo $1 |  tr '[:lower:]' '[:upper:]' | tr -d ':')
+    macdec=$( printf '%d\n' 0x$mac )
+    macadd=$( expr $macdec + $2 )
+    machex=$( printf '%X\n' $macadd )
+    macnew=$(printf "%012x" $macadd | sed 's/../&:/g;s/:$//')
+    echo $macnew 
+}
+
+SetMacOfIDU()
+{
+
+    echo "Enable bridge control for ccmni"
+    echo 1 > /proc/ccmni/bridge_mode_control
+    sysctl -w net.ipv6.conf.default.accept_ra=2
+
+    for i in $(seq 0 7)
+    do
+        mac_result=$(increaseMacIDU $1 $(expr $i + 1 ))
+        ifconfig ccmni$i hw ether $mac_result
+    done
+
+    ifconfig eth1 hw ether $1
+    mac_result=$(increaseMacIDU $1 9)
+    ifconfig eth0 hw ether $mac_result
+
+    ifconfig br-lan hw ether $1
+    uci set network.lan.macaddr=$1
+    uci commit network
+}
+
+SetMacOfIDU2()
+{
+
+    echo "Enable bridge control for ccmni"
+    echo 1 > /proc/ccmni/bridge_mode_control
+    sysctl -w net.ipv6.conf.default.accept_ra=2
+
+    for i in $(seq 0 7)
+    do
+        mac_result=$(increaseMacIDU $1 $(expr $i + 1 ))
+        ifconfig ccmni$i hw ether $mac_result
+    done
+
+    ifconfig eth0 hw ether $1
+
+    ifconfig br-lan hw ether $1
+    uci set network.lan.macaddr=$1
+    uci commit network
+}
+
+start() {  
+    oldMAC=$(ri_host dump | grep MACAddress | awk -F 'MACAddress:' '{print $2}')
+ 
+    Product="$(ri_host get Product)"
+    if [ "$Product" == "Product: 5GGW3-OMNI-1" ]
+    then 
+        SetMacOfIDU $oldMAC
+    elif [ "$Product" == "Product: 5GGW2-OMNI-2" ]
+    then
+        SetMacOfIDU2 $oldMAC
+    else
+        ifconfig eth0 hw ether $oldMAC
+        for i in $(seq 0 8)
+  	    do
+            ifconfig ccmni$i hw ether $oldMAC
+            mac_result=$(increaseMac $oldMAC)
+            oldMAC=$mac_result
+        done
+   
+        echo "Enable bridge control for ccmni"
+        echo 1 > /proc/ccmni/bridge_mode_control
+        sysctl -w net.ipv6.conf.default.accept_ra=2	
+
+    fi 
+}                 
+ 
+
+stop() {          
+    echo "STOP IS CALLED"
+}
+
+boot(){
+    oldMAC=$(ri_host dump | grep MACAddress | awk -F 'MACAddress:' '{print $2}')
+    
+    Product="$(ri_host get Product)"
+    if [ "$Product" == "Product: 5GGW3-OMNI-1" ]
+    then 
+        SetMacOfIDU $oldMAC
+    elif [ "$Product" == "Product: 5GGW2-OMNI-2" ]
+    then
+        SetMacOfIDU2 $oldMAC
+    else
+        ifconfig eth0 hw ether $oldMAC
+        mac_result=$(increaseMac $oldMAC)
+        oldMAC=$mac_result
+        for i in $(seq 0 8)
+        do
+            ifconfig ccmni$i hw ether $oldMAC
+            mac_result=$(increaseMac $oldMAC)
+            oldMAC=$mac_result
+        done
+   
+        echo "Enable bridge control for ccmni"
+        echo 1 > /proc/ccmni/bridge_mode_control
+        sysctl -w net.ipv6.conf.default.accept_ra=2	
+   
+    fi 
+}

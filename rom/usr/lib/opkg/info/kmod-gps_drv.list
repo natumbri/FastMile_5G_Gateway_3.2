@@ -1,0 +1,3 @@
+/lib/modules/5.4.179/gps_drv.ko
+/etc/modules-boot.d/50-gps_drv
+/etc/modules.d/50-gps_drv

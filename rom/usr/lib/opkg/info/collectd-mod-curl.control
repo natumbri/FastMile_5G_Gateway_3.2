@@ -1,0 +1,12 @@
+Package: collectd-mod-curl
+Version: 5.12.0-10
+Depends: libc, collectd, libcurl4
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/utils/collectd
+SourceName: collectd-mod-curl
+Section: utils
+SourceDateEpoch: 1649813324
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Jo-Philipp Wich <jo@mein.io>, Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 23554
+Description:  cURL input plugin

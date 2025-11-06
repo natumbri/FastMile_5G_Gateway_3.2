@@ -1,0 +1,10 @@
+Package: bbdcellularhandler
+Version: 1
+Depends: libc, mnld, hwinfo, libubox20210516, mipc, cellularcomm, lbs_em, libctimer, rdkloggers, wanip
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_Tools_MT68XX/feeds/MW/HAL/bbdcellularhandler
+SourceName: bbdcellularhandler
+Section: nokia
+SourceDateEpoch: 1654565788
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 370374
+Description:  bbdcellularHandler driver support library and utility

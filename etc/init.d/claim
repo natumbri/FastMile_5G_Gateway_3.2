@@ -1,0 +1,41 @@
+#!/bin/sh /etc/rc.common
+
+START=90
+USE_PROCD=1
+
+start_service() {
+
+    serialNumber=`ri_host dump | grep SN | cut -d' ' -f2`
+    if [ -z "$serialNumber" ]
+    then
+	serialNumber=`ri_host dump | grep G984Serial | cut -d' ' -f2`
+    fi
+    pin=`echo -n $serialNumber | sha256sum | cut -d' ' -f1`
+    mac=`ifconfig br-lan | awk '/HWaddr/ {print $5}'`
+    
+    [ -e /etc/config/claim ] || {
+
+	# As config file does not exist, create it
+	touch /etc/config/claim
+    }
+	
+    #if env.var does not exist, create it
+    uci set claim.claim=claim
+    
+    #uci set claim.claim.claimed=0
+    uci set claim.claim.pin=$pin
+    uci set claim.claim.mac=$mac
+    
+    uci commit claim
+}
+
+reload_service()
+{
+    restart
+}
+
+service_triggers()
+{
+    procd_add_reload_trigger "claim"
+}
+

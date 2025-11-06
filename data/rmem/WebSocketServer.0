@@ -1,0 +1,30 @@
+251106-12:32:30.031763 [WebSocketServer,info,3230] WebSocketServer start
+251106-12:32:30.039484 [WebSocketServer,info,4663] connected as 9e9444f3
+251106-12:32:32.053014 [WebSocketServer,info,4663] start subscriber to EventMgr for NewLanhostAdded, ret is 0
+251106-12:32:32.056619 [WebSocketServer,info,4663] start subscriber to EventMgr for LanhostStateChanged, ret is 0
+251106-12:32:32.058963 [WebSocketServer,info,4663] start subscriber to EventMgr for OPIDChange, ret is 0
+251106-12:32:32.060933 [WebSocketServer,info,4663] start subscriber to EventMgr for MaintenanceAction, ret is 0
+251106-12:46:41.107452 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-12:46:41.107577 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 1
+251106-12:58:14.764277 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-12:58:14.764413 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 2
+251106-13:01:11.737406 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-13:01:11.737539 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 1
+251106-13:10:59.047372 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-13:10:59.047527 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 2
+251106-13:11:31.843474 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-13:11:31.843609 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 2
+251106-13:52:36.027270 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-13:52:36.027409 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 1
+251106-14:58:25.963315 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-14:58:25.963445 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 2
+251106-21:23:52.423159 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-21:23:52.423316 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 1
+251106-21:24:11.745319 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-21:24:11.745449 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 2
+251106-21:24:44.033625 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-21:24:44.033751 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 2
+251106-21:24:51.496367 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-21:24:51.496493 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 2
+251106-21:29:45.128024 [WebSocketServer,info,4663] websocket receive subscribed event!
+251106-21:29:45.128155 [WebSocketServer,info,4663] websocket receive subscribed event, event id is 2

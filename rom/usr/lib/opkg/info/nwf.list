@@ -1,0 +1,5 @@
+/etc/init.d/nokianet
+/usr/etc/nwf-product-cfg-ethwan.json
+/usr/etc/nwf-mobileapp-cfg.json
+/usr/etc/nwf-ota-cfg.json
+/usr/etc/nwf-product-cfg.json

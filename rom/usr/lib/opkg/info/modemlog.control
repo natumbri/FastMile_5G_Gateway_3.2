@@ -1,0 +1,10 @@
+Package: modemlog
+Version: 1
+Depends: libc, rdkloggers
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_Tools_MT68XX/feeds/MW/HAL/modemlog
+SourceName: modemlog
+Section: nokia
+SourceDateEpoch: 1647479496
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 13022
+Description:  modemlog driver support

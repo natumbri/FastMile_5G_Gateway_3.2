@@ -1,0 +1,15 @@
+Package: dtc
+Version: 1.6.0-1
+Depends: libc
+Source: package/utils/dtc
+SourceName: dtc
+License: GPL-2.0
+LicenseFiles: GPL
+Section: utils
+SourceDateEpoch: 1649813324
+Maintainer: Yousong Zhou <yszhou4tech@gmail.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 48793
+Description:  Device Tree Compiler for Flat Device Trees Device Tree Compiler, dtc, takes
+ as input a device-tree in a given format and outputs a device-tree in another
+ format for booting kernels on embedded systems.

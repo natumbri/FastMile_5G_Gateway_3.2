@@ -1,0 +1,69 @@
+251106-12:32:42.342196 [lanhostd,info,10854] lh_show_running_configuration 4429: to run lanhostd...arp interval 5, expire 0, ipv6 1, br detection interval 120
+
+251106-12:32:42.342324 [lanhostd,info,10854] lh_show_running_configuration 4431: MAX_ENTRY 256 ARP_TOLERANCE 60 NS_TOLERANCE 60 MAX_NETBIOS_NAME_QUERY_NUMBER 60
+
+251106-12:32:42.342346 [lanhostd,info,10854] lh_show_running_configuration 4433: MAX_BR_NUM 24 MAX_BRIDGE_ITF_NUM 5 MAX_DATA_ROUTE_ITF_NUM 5
+
+251106-12:32:42.342366 [lanhostd,info,10854] lh_show_running_configuration 4435: MAX_PORTS 32 MAX_FDB_ENTRIES 256
+
+251106-12:32:42.343542 [lanhostd,debug,10854] lh_getProductType 566: Product is 5GGW3-OMNI-1.
+
+251106-12:32:42.344386 [lanhostd,info,10854] main 5854: register_lanhostd_service (success)
+
+251106-12:32:42.344925 [lanhostd,info,10854] lh_init_local_socket 4664: Open local socket fd=15 (Success)
+251106-12:32:42.344982 [lanhostd,info,10854] main 5879: sig_handler installed.
+
+251106-12:32:42.345003 [lanhostd,info,10854] lanhostd_clearAllHostEntrySignal 197
+251106-12:32:42.345199 [lanhostd,info,10854] main 5882: clear_lanhosts_entries done.
+
+251106-12:32:42.345231 [lanhostd,info,10854] lanhostd_clearAllWlanEntrySignal 210
+251106-12:32:42.345368 [lanhostd,info,10854] main 5884: clear_wifiAssociatedDevice_entries done.
+
+251106-12:32:42.345556 [lanhostd,info,10854] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan) fd 16 (Success).
+251106-12:32:42.345605 [lanhostd,info,10854] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[0].g_netlink_socket. fd 16 flags 1)
+251106-12:32:42.397575 [lanhostd,info,10854] lh_init_arp_socket_for_br 4685: Open ARP socket(br-lan) fd 17 (Success).
+
+251106-12:32:42.397652 [lanhostd,info,10854] lh_init_arp_socket_for_br 4708: uloop_fd_add(br_info[0].g_arp_socket.fd 17 flags 1)
+
+251106-12:32:42.397698 [lanhostd,info,10854] lh_init_netbios_socket_for_br 4790: bridge ip: 192.168.1.1/netmask=ffffff, hw_addr: 28:74:f5:72:0a:af
+
+251106-12:32:42.397767 [lanhostd,info,10854] lh_init_netbios_socket_for_br 4800: Open netbios socket(br-lan) fd 18. (Success).
+
+251106-12:32:42.397806 [lanhostd,info,10854] lh_init_netbios_socket_for_br 4808: uloop_fd_add(br_info[0].g_netbios_socket.fd 18 flags 1)
+
+251106-12:32:42.397832 [lanhostd,info,10854] main 5906: init sockets (br-lan) success.
+
+251106-12:32:42.397925 [lanhostd,info,10854] read_arp_table 2539: to parse 192.168.0.205    0x1         0x2         e2:46:9a:55:9d:c6     *        eth0
+
+251106-12:32:42.397995 [lanhostd,info,10854] read_arp_table 2588: ignore entry device (eth0), not br-lan
+251106-12:32:42.398018 [lanhostd,info,10854] read_arp_table 2539: to parse 192.168.0.236    0x1         0x2         8c:70:5a:f4:fc:a8     *        eth0
+
+251106-12:32:42.398047 [lanhostd,info,10854] read_arp_table 2588: ignore entry device (eth0), not br-lan
+251106-12:32:42.444285 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanbr1 does not exist
+251106-12:32:42.465384 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanbr2 does not exist
+251106-12:32:42.485911 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanbr3 does not exist
+251106-12:32:42.507004 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanbr4 does not exist
+251106-12:32:42.535726 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanbr5 does not exist
+251106-12:32:42.559823 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanrt1 does not exist
+251106-12:32:42.588622 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanrt2 does not exist
+251106-12:32:42.608356 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanrt3 does not exist
+251106-12:32:42.629602 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanrt4 does not exist
+251106-12:32:42.650835 [lanhostd,info,10854] lh_ippassthrough_test_lan 5435: br-lanrt5 does not exist
+251106-12:32:42.650935 [lanhostd,debug,10854] main 5914: lh_init_sockets_for_ippassthrough done.
+
+251106-12:32:43.251957 [lanhostd,err,10854] sig_handler 4285: signal 15 capatured.
+
+251106-12:32:43.252002 [lanhostd,err,10854] sig_handler 4292: handle signal 15, cleanup and exit lanhostd...
+
+251106-12:32:43.252240 [lanhostd,info,10854] lh_close_local_socket 4578: g_local_socket.fd=15
+251106-12:32:43.252272 [lanhostd,info,10854] lh_close_local_socket 4582: uloop_fd_delete: g_local_socket.fd=15
+251106-12:32:43.252320 [lanhostd,info,10854] lh_close_netlink_socket 4638: br_info[0].g_netlink_socket.fd=16 for br br-lan
+251106-12:32:43.252344 [lanhostd,info,10854] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[0].g_netlink_socket.fd=16 for br br-lan
+251106-12:32:43.307686 [lanhostd,info,10854] lh_close_arp_socket 4596: br_info[0].g_arp_socket.fd=17 for br br-lan
+251106-12:32:43.307736 [lanhostd,info,10854] lh_close_arp_socket 4600: br_info[0].g_arp_socket.fd=17 for br br-lan
+251106-12:32:43.307782 [lanhostd,info,10854] lh_close_netbios_socket 4616: br_info[0].g_netbios_socket.fd=18  for br br-lan
+251106-12:32:43.307806 [lanhostd,info,10854] lh_close_netbios_socket 4620: uloop_fd_delete: br_info[0].g_netbios_socket.fd=18 for br br-lan
+251106-12:32:43.307858 [lanhostd,info,10854] lanhostd_clearAllHostEntrySignal 197
+251106-12:32:43.308099 [lanhostd,info,10854] sig_handler 4297: clear_lanhosts_entries done.
+251106-12:32:43.308134 [lanhostd,info,10854] lanhostd_clearAllWlanEntrySignal 210
+251106-12:32:43.308282 [lanhostd,info,10854] sig_handler 4300: clear_wifiAssociatedDevice_entries done.

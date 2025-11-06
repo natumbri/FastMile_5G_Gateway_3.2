@@ -1,0 +1,59 @@
+#!/bin/sh
+# ucixlatcfg.sh - 464xlat CLAT
+#
+# Copyright (c) 2019 NSB
+#
+# This script works with uciXlatCfg together to config 
+# XLAT on cpe by static.
+#
+#
+
+. /lib/functions/network.sh
+. /lib/netifd/netifd-proto.sh
+
+EXE=/usr/bin/uciXlatCfg
+
+link="xlat$INTERFACE"
+intundev=$(uci -q get network.$INTERFACE.ifname)
+proto=$(uci -q get network.$INTERFACE.proto)
+
+static_464xlat_setup() {
+    local tunlink 
+	json_get_vars tunlink
+	
+	if [ "xlat_static" != "xlat_$proto" ]; then
+	        return
+    	fi
+	
+	if [ -z "$tunlink" ] && ! network_find_wan6 tunlink; then
+		echo "No IPv6 WAN found or not support proto:$proto"
+		return
+	fi
+	
+	#./464xlatUciCfg add 464_let_4 eth1
+	network_get_device tundev "$tunlink"
+
+	if [ "wan_$tundev" = "wan_$intundev"  ]; then
+		echo 1 > /tmp/xlat_create
+		("$EXE" add "$link" "$tundev")
+	fi
+}
+
+static_464xlat_teardown() {
+	#./464xlatUciCfg del 464_let_4 
+	if [ "xlat_464xlat" != "xlat_$proto" ]; then
+        return
+    fi
+	
+	("$EXE" del "$INTERFACE")
+}
+
+case "${ACTION:-ifup}" in
+	ifup)
+		static_464xlat_setup
+	;;
+	ifdown)
+#		static_464xlat_teardown
+	;;
+esac
+

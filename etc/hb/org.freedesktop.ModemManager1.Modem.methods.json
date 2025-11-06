@@ -1,0 +1,12 @@
+{
+	"HB5GGW": {
+		"GetOneProperty":{
+			"originator": "string",
+			"paralist": []
+		},
+		"GetAllProperties":{
+			"originator": "string",
+			"paralist": []
+		}
+  }
+}

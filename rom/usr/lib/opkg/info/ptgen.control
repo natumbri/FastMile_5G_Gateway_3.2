@@ -1,0 +1,10 @@
+Package: ptgen
+Version: 1.0
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/utils/ptgen
+SourceName: ptgen
+Section: utils
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 721
+Description:  Ptgen is the storage layout module for MTK chipset

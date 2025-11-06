@@ -1,0 +1,8 @@
+root:$5$qpECOBkRPacexXDN$WVpPkgVLO3XjrPSQAa0ZNp06ZrNFM5XbnKpU9rJRDH8:20398:0:99999:7:::
+hguser:$1$UPGm0DLo$E/jiJnzKnHjkPOJsAJlm4.:18532:0:99999:7:::
+ntp:x:0:0:99999:7:::
+dnsmasq:x:0:0:99999:7:::
+mosquitto:x:0:0:99999:7:::
+logd:x:0:0:99999:7:::
+sshd:x:0:0:99999:7:::
+ubus:x:0:0:99999:7:::

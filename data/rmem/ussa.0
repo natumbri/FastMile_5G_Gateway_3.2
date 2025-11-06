@@ -1,0 +1,261 @@
+251106-23:20:41.368380 [ussa,debug,3233]  - - - nwal_getScanNeighborApOneChannel:1556:band=rai, basevap=rai0, scanFile=/tmp/scan_result_rai0.txt, sizeof=65536
+
+251106-23:20:41.370938 [ussa,debug,3233]  - - - nwal_getScanNeighborApOneChannel:1561:Cmd: iwpriv rai0 get_site_survey 1> /tmp/scan_result_rai0.txt 2> /dev/null
+
+251106-23:20:41.371181 [ussa,debug,3233]  - - - nwal_getScanChannelResult:1649:nwal_getScanChannelResult, 1649
+
+251106-23:20:41.371218 [ussa,debug,3233]  - - - getBaseVapStrByBand:309:baseVap=rai0
+
+251106-23:20:41.373630 [ussa,debug,3233]  - - - nwal_getScanChannelResult:1813:acsFile=/tmp/acs_report_rai0.txt, radio=rai, g_dwell_time=150
+
+251106-23:20:41.373678 [ussa,info,3233]  - - - mtk11ac_get_off_scan_channel_info:931:Get radio [rai][rai0]
+
+251106-23:20:41.373746 [ussa,info,3233]  - - - mtk11ac_get_off_scan_channel_info:974:ch=[40], idx=[1], NF=[-92], rx=[0], tx=[0], obss=[0], busy=[10], dfs=[0], time=[154]
+
+251106-23:20:41.376219 [ussa,debug,3233]  - - - nwal_getScanChannelResult:1829: Cmd: echo "Channel : 40 NF value : -92db  BusyTime : 10usec" 1>> /tmp/acs_report_rai0.txt 2> /dev/null
+
+251106-23:20:41.376336 [ussa,debug,3233]  - - - nwal_getScanChannelResult:1849:channel=40, busy=10,noise=-92
+
+251106-23:20:41.376373 [ussa,debug,3233]  - - - nwal_getScanChannelResult:1871:busyTime>chScanInfo.actual_measured_time = 154
+
+251106-23:20:41.376448 [ussa,debug,3233]  - - - nwal_setEnableNoiseFloor:1903:nwal_setEnableNoiseFloor, 1903
+
+251106-23:20:41.376490 [ussa,info,3233]  - - - mtk11ac_radio_enable_NF:2081:cmd [iwpriv rai0 set set_enable_nf=1-50-2-10 2> /dev/null]
+
+251106-23:20:41.759826 [ussa,debug,3233]  - - - nwal_getRadioCurChannel:851:nwal_getRadioCurChannel, 851
+
+251106-23:20:41.759926 [ussa,debug,3233]  - - - mtk11bgn_get_cur_channel:1536:
+ outchannel = 11
+
+251106-23:20:41.759993 [ussa,debug,3233]  - - - nwal_getRadioCurChannel:851:nwal_getRadioCurChannel, 851
+
+251106-23:20:41.760034 [ussa,debug,3233]  - - - mtk11ac_get_cur_channel:1281:
+ outchannel = 161
+
+251106-23:20:42.574352 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:42.577017 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:42.578254 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:42.578913 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:42.579582 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:42.579945 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:42.580581 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:42.580935 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:42.581559 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:42.581923 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:42.582729 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:42.583117 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:43.283547 [ussa,debug,3233]  - - - nwal_getRadioApInterfaceInfo:819:nwal_getRadioApInterfaceInfo, 819
+
+251106-23:20:43.283586 [ussa,debug,3233]  - - - nwal_getVapIntfs:1137:nwal_getVapIntfs, 1137
+
+251106-23:20:43.283611 [ussa,debug,3233]  - - - mtk11bgn_get_radio_vap_intfs:938:radio ra 
+
+251106-23:20:43.283639 [ussa,debug,3233]  - - - nwal_getVapIntfs:1142:nwal_getVapIntfs, 1142
+
+251106-23:20:43.283663 [ussa,debug,3233]  - - - nwal_getRadioIfStat:1093:nwal_getRadioIfStat, 1093 radio=[ra]
+
+251106-23:20:43.284003 [ussa,debug,3233]  - - - mtk11bgn_get_radio_stats:1919:mtk11bgn_get_radio_stats stats->tx_pkts=145449,stats->rx_pkts=1789590, stats->tx_bytes =183636482,stats->rx_bytes =30972224
+
+251106-23:20:43.284053 [ussa,debug,3233]  - - - nwal_getVapIfStat:1328:nwal_getVapIfStat, 1328
+
+251106-23:20:43.284126 [ussa,debug,3233]  - - - mtk11bgn_get_vap_stats:1817:mtk11bgn_get_vap_stats stats->tx_pkts=167847,stats->rx_pkts=38664, stats->tx_bytes =183636482,stats->rx_bytes =7649175
+
+251106-23:20:43.284178 [ussa,debug,3233]  - - - nwal_getVapIfStat:1328:nwal_getVapIfStat, 1328
+
+251106-23:20:43.284237 [ussa,debug,3233]  - - - mtk11bgn_get_vap_stats:1817:mtk11bgn_get_vap_stats stats->tx_pkts=0,stats->rx_pkts=0, stats->tx_bytes =0,stats->rx_bytes =0
+
+251106-23:20:43.284266 [ussa,debug,3233]  - - - nwal_getRadioApInterfaceInfo:819:nwal_getRadioApInterfaceInfo, 819
+
+251106-23:20:43.284290 [ussa,debug,3233]  - - - nwal_getVapIntfs:1137:nwal_getVapIntfs, 1137
+
+251106-23:20:43.284314 [ussa,debug,3233]  - - - mtk11ac_get_radio_vap_intfs:596:
+ radio rai 
+
+251106-23:20:43.284341 [ussa,debug,3233]  - - - nwal_getVapIntfs:1142:nwal_getVapIntfs, 1142
+
+251106-23:20:43.284365 [ussa,debug,3233]  - - - nwal_getRadioIfStat:1093:nwal_getRadioIfStat, 1093 radio=[rai]
+
+251106-23:20:43.284638 [ussa,debug,3233]  - - - mtk11ac_get_radio_stats:1420:mtk11ac_get_radio_stats stats->tx_pkts=190880,stats->rx_pkts=191743, stats->tx_bytes =250189777,stats->rx_bytes =77207452
+
+251106-23:20:43.284679 [ussa,debug,3233]  - - - nwal_getVapIfStat:1328:nwal_getVapIfStat, 1328
+
+251106-23:20:43.284737 [ussa,debug,3233]  - - - mtk11ac_get_vap_stats:1670:mtk11ac_get_vap_stats stats->tx_pkts=305808,stats->rx_pkts=212617, stats->tx_bytes =250189777,stats->rx_bytes =55622268
+
+251106-23:20:43.284766 [ussa,debug,3233]  - - - nwal_getVapIfStat:1328:nwal_getVapIfStat, 1328
+
+251106-23:20:43.284814 [ussa,debug,3233]  - - - mtk11ac_get_vap_stats:1670:mtk11ac_get_vap_stats stats->tx_pkts=0,stats->rx_pkts=0, stats->tx_bytes =0,stats->rx_bytes =0
+
+251106-23:20:44.574058 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:44.574784 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:44.575454 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:44.576147 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:44.576859 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:44.577222 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:44.577918 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:44.579230 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:44.581362 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:44.582830 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:44.584984 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:44.586349 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:46.574392 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:46.575110 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:46.575814 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:46.576657 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:46.577379 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:46.577759 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:46.578378 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:46.578744 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:46.579374 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:46.579792 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:46.580400 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:46.580753 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:46.760143 [ussa,debug,3233]  - - - nwal_getRadioCurChannel:851:nwal_getRadioCurChannel, 851
+
+251106-23:20:46.760244 [ussa,debug,3233]  - - - mtk11bgn_get_cur_channel:1536:
+ outchannel = 11
+
+251106-23:20:46.760308 [ussa,debug,3233]  - - - nwal_getRadioCurChannel:851:nwal_getRadioCurChannel, 851
+
+251106-23:20:46.760371 [ussa,debug,3233]  - - - mtk11ac_get_cur_channel:1281:
+ outchannel = 161
+
+251106-23:20:48.574270 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:48.575048 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:48.575791 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:48.576546 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:48.577209 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:48.577615 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:48.578219 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:48.578667 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:48.579292 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:48.580554 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:48.582534 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:48.583814 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:49.568687 [ussa,debug,3233]  - - - nwal_getCurChannelInfo:1363:Get radio = [ra] current channel info 
+
+251106-23:20:49.568757 [ussa,debug,3233]  - - - mtk11bgn_get_cur_channel:1536:
+ outchannel = 11
+
+251106-23:20:49.568802 [ussa,debug,3233]  - - - getBaseVapStrByBand:309:baseVap=ra0
+
+251106-23:20:49.568829 [ussa,info,3233]  - - - mtk11bgn_get_current_channel_info:1342:Get radio [ra], baseVap [ra0]
+
+251106-23:20:49.568870 [ussa,info,3233]  - - - mtk11bgn_get_current_channel_info:1428:busyTime=[189117], oBSSAirtime=[112944], myTxAirtime=[76173], myRxAirtime=[0]
+
+251106-23:20:49.568905 [ussa,info,3233]  - - - mtk11bgn_get_radio_channel_noise:1237:Get radio [ra]
+
+251106-23:20:49.568942 [ussa,debug,3233]  - - - mtk11bgn_get_radio_channel_noise:1263:get currentNoise: 0 
+
+251106-23:20:49.568978 [ussa,debug,3233]  - - - nwal_getCurChannelInfo:1429:chInfo->ccaTxop=82, chInfo->ccaInbss=0, chInfo->ccaTxUtil=7, chInfo->ccaObss=11, chInfo->timestampe=1762471249, chInfo->backgroudNoise=-85
+
+251106-23:20:49.569017 [ussa,debug,3233]  - - - nwal_getCurChannelInfo:1363:Get radio = [rai] current channel info 
+
+251106-23:20:49.569055 [ussa,debug,3233]  - - - mtk11ac_get_cur_channel:1281:
+ outchannel = 161
+
+251106-23:20:49.569089 [ussa,debug,3233]  - - - getBaseVapStrByBand:309:baseVap=rai0
+
+251106-23:20:49.569115 [ussa,info,3233]  - - - mtk11ac_get_current_channel_info:1068:Get radio [rai], baseVap [rai0]
+
+251106-23:20:49.569150 [ussa,info,3233]  - - - mtk11ac_get_current_channel_info:1104:busyTime=[11638], oBSSAirtime=[0], myTxAirtime=[11638], myRxAirtime=[0]
+
+251106-23:20:49.569184 [ussa,info,3233]  - - - mtk11ac_get_radio_channel_noise:878:Get radio [rai]
+
+251106-23:20:49.569219 [ussa,debug,3233]  - - - mtk11ac_get_radio_channel_noise:903:get currentNoise: -91 
+
+251106-23:20:49.569254 [ussa,debug,3233]  - - - nwal_getCurChannelInfo:1429:chInfo->ccaTxop=99, chInfo->ccaInbss=0, chInfo->ccaTxUtil=1, chInfo->ccaObss=0, chInfo->timestampe=1762471249, chInfo->backgroudNoise=-91
+
+251106-23:20:49.569299 [ussa,debug,3233]  - - - nwal_getVapAssocStationNumber:1150:nwal_getVapAssocStationNumber, 1150, vap [ra0]
+
+251106-23:20:49.569438 [ussa,info,3233]  - - - mtkget_vap_assoc_dev_num:3112:Get sta num = [0], dataLen=12009, mtk size = 11128
+
+251106-23:20:49.569508 [ussa,debug,3233]  - - - nwal_getVapAssocStationNumber:1150:nwal_getVapAssocStationNumber, 1150, vap [ra4]
+
+251106-23:20:49.569588 [ussa,info,3233]  - - - mtkget_vap_assoc_dev_num:3112:Get sta num = [0], dataLen=12009, mtk size = 11128
+
+251106-23:20:49.569644 [ussa,debug,3233]  - - - nwal_getVapAssocStationNumber:1150:nwal_getVapAssocStationNumber, 1150, vap [rai0]
+
+251106-23:20:49.569673 [ussa,debug,3233]  - - - mtk11ac_get_vap_assoc_dev_num:1948:Get sta vapN = [rai0], vap=[1]
+
+251106-23:20:49.569779 [ussa,info,3233]  - - - mtk11ac_get_vap_assoc_dev_num:2003:Get sta num = [0], dataLen=12009, mtk size = 11128
+
+251106-23:20:49.569852 [ussa,debug,3233]  - - - nwal_getVapAssocStationNumber:1150:nwal_getVapAssocStationNumber, 1150, vap [rai4]
+
+251106-23:20:49.569880 [ussa,debug,3233]  - - - mtk11ac_get_vap_assoc_dev_num:1948:Get sta vapN = [rai4], vap=[5]
+
+251106-23:20:49.569949 [ussa,info,3233]  - - - mtk11ac_get_vap_assoc_dev_num:2003:Get sta num = [0], dataLen=12009, mtk size = 11128
+
+251106-23:20:50.577389 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:50.579778 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:50.582080 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:50.584168 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:50.585121 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:50.585562 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:50.586291 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:50.586662 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:50.587312 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:50.587696 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:50.588370 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:50.588753 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:51.793939 [ussa,debug,3233]  - - - nwal_getRadioCurChannel:851:nwal_getRadioCurChannel, 851
+
+251106-23:20:51.794032 [ussa,debug,3233]  - - - mtk11bgn_get_cur_channel:1536:
+ outchannel = 11
+
+251106-23:20:51.794088 [ussa,debug,3233]  - - - nwal_getRadioCurChannel:851:nwal_getRadioCurChannel, 851
+
+251106-23:20:51.794132 [ussa,debug,3233]  - - - mtk11ac_get_cur_channel:1281:
+ outchannel = 161
+
+251106-23:20:52.576730 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:52.577560 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:52.578319 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:52.579099 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:52.579794 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:52.580172 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:52.580928 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:52.581295 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:52.582011 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:52.582383 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:52.583191 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:52.583726 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:54.428345 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:54.429010 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra1, Outer=ra1
+251106-23:20:54.429712 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra2, Outer=ra2
+251106-23:20:54.430282 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra3, Outer=ra3
+251106-23:20:54.432128 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:54.434211 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=apcli0, Outer=apcli0
+251106-23:20:54.439602 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:54.440819 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai1, Outer=rai1
+251106-23:20:54.441366 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai2, Outer=rai2
+251106-23:20:54.441923 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai3, Outer=rai3
+251106-23:20:54.442563 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:54.443134 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=apclii0, Outer=apclii0
+251106-23:20:54.444311 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:54.445098 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:54.578238 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:54.579166 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:54.579979 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:54.580927 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:54.581703 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:54.582105 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:54.582728 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:54.583096 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:54.583747 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:54.584110 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:54.584757 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:54.585124 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:54.649406 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:54.649995 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra1, Outer=ra1
+251106-23:20:54.650588 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra2, Outer=ra2
+251106-23:20:54.651289 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra3, Outer=ra3
+251106-23:20:54.651867 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4
+251106-23:20:54.652411 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=apcli0, Outer=apcli0
+251106-23:20:54.653708 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai0, Outer=rai0
+251106-23:20:54.654307 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai1, Outer=rai1
+251106-23:20:54.654857 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai2, Outer=rai2
+251106-23:20:54.655400 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai3, Outer=rai3
+251106-23:20:54.655997 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=rai4, Outer=rai4
+251106-23:20:54.656966 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=apclii0, Outer=apclii0
+251106-23:20:54.658527 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra0, Outer=ra0
+251106-23:20:54.659485 [ussa,debug,3233]  - - - nwal_getVapInnerName:752:Inner=ra4, Outer=ra4

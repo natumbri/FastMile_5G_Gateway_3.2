@@ -1,0 +1,341 @@
+#!/bin/bash
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+  exit 
+}
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": {
+      $3
+	}
+}
+"
+	echo $output
+  exit 
+}
+
+fct_output_json()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": 
+      $3
+}
+"
+	echo $output
+  exit 
+}
+fct_check_process()
+{ 
+  #P1: process name
+  pidof $1 &>/dev/null
+  if [ $? -ne 0 ];then
+  	if [ "$1" = "cfgmgr" ];then
+      fct_exit 1 "Database is not ready"
+    elif [ "$1" = "tr_agent" ];then
+      fct_exit 1 "tr_agent is not started, try again after successful WAN connection"
+    else
+      fct_exit 1 "Database is not ready"
+    fi
+  fi
+
+}
+fct_check_input_vlaue()
+{
+	#P1: Input value to be checked
+	#P2: parameter name
+  	[ "R$1" = "R" ] && fct_exit 1 "No $2 value assigned in input parameters"
+	echo "$1" |grep  -F '$(' &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+
+#	echo "$1" |grep -F " " &>/dev/null
+#	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+	echo "$1" |grep  "[*?&|/\`\]" &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+}	
+
+fct_check_input_parameter()
+{
+	#P1: json
+	#P2: Key
+	local value
+	value=$(echo "$1" |jq ".paralist[0].$2"|sed 's/"//g')
+	if [ "R$value" = "R" ] || [ "$value" = "null" ];then
+		fct_exit 1 "Invalid input parameter- $2"
+	fi
+	value=$(echo $value)
+	fct_check_input_vlaue "${value}" $2
+#	export ${2}=${value}
+#	eval ${2}=\'${value}\'
+	INPUT="${value}"
+}	
+
+fct_check_release_and_sdkversion()
+{
+	tool_release=$(modem_tool --version  |grep "ToolVersion"|awk -F: '{print $2}'|sed 's/"//g'|awk -F_ '{print $1}')
+	tool_release=$(echo ${tool_release})
+	tool_sdk=$(modem_tool --version  |grep "ToolVersion"|awk -F: '{print $2}'|sed 's/"//g'|awk -F_ '{print $2}')
+	tool_sdk=$(echo ${tool_sdk})
+	if [ "R${tool_release}" = "R" ]||[ "R${tool_sdk}" = "R" ];then
+		return 1
+	fi
+	if [ ! -f /etc/SWVersion ]||[ ! -f /etc/sdkHeaderVersion ];then
+		return 1
+	fi
+	release=$(cat /etc/SWVersion |awk -F_ '{print $2}'|cut -c 2-7)
+	if [ "${tool_release}" != "${release}" ];then
+		return 1
+	fi
+	sdk=$(cat /etc/sdkHeaderVersion)
+	sdk=$(echo ${sdk})
+	if [ "R${sdk}" = "R" ];then
+		return 1
+	fi	
+	if [ "${tool_sdk}" != "${sdk}" ];then
+		return 1
+	fi
+	return 0
+}	
+fct_get_tool_by_nokia_version()
+{
+	[ ! -f /etc/sdkHeaderVersion ] && fct_exit 1 "Fail to get Nokia header version"
+	local version=$(cat /etc/sdkHeaderVersion)
+	version=$(echo ${version})
+	[ "R${version}" = "R" ] && fct_exit 1 "Nokia header version is not defined"
+	set +o noglob
+	TOOL=$(ls -1 /user_data/mct/${TOOLNAME}_*_${version}|tail -n 1)
+	set -o noglob
+	[ "R${TOOL}" = "R" ] && fct_exit 1 "Fail to find utility"
+}
+
+fct_get_modem_sdk_version()
+{
+	local cpid i
+     pidof cfgmgr &>/dev/null
+     if [ $? -eq 0 ];then
+       echo >/tmp/d_modemsw$$
+       cfgcli -g InternetGatewayDevice.X_ALU-COM_ModemDeviceInfo.ModemSoftwareVersion  2>/dev/null >/tmp/d_modemsw$$ &
+       cpid=$!
+       for (( i = 0; i < 50 ; i ++ ))
+       do
+         ps -p ${cpid} &>/dev/null
+         if [ $? -eq 0 ];then
+         	usleep 100000
+         else
+         	break
+         fi
+       done
+       ps -p ${cpid} &>/dev/null
+       if [ $? -eq 0 ];then
+       	 kill -9 ${cpid}  &>/dev/null
+       	 wait ${cpid} 2>/dev/null
+       fi
+       MODEMSDK=$(cat /tmp/d_modemsw$$ |awk -F= '{print $2}'|awk '{print $1}'|sed 's/SDX55.LE.//g')
+       [ "R${MODEMSDK}" = "R" ] && fct_exit 1 "Fail to find modem sdk version"
+       rm -rf /tmp/d_modemsw$$
+     else
+     	fct_exit 1 "Database is not running"
+     fi
+}     	
+fct_get_tool_by_sdk_version()
+{
+	fct_get_modem_sdk_version
+	set +o noglob
+	TOOL=$(ls -1 /user_data/mct/${TOOLNAME}_*_${MODEMSDK}|tail -n 1)
+	set -o noglob
+	[ "R${TOOL}" = "R" ] && fct_exit 1 "Fail to find utility"
+}
+fct_resolve_ldf()
+{
+	#P1: ldf file
+#                <File>
+#                        <FileName>monitor.sh</FileName>
+#                        <FileAttribute>700</FileAttribute>
+#                        <FilePath>/configs</FilePath>
+#                </File>
+	
+	local filelist line n filestart srcfile actiontype action fileattr first
+	first=1
+	
+	filestart=0
+	srcfile=
+	dstpath=
+	actiontype=
+	action=
+	fileattr=
+	
+	while read line
+	do
+		echo "$line" |grep "<File>" &>/dev/null
+		if [ $? -eq 0 ];then
+			filestart=1
+			srcfile=
+			dstpath=
+			continue
+		fi
+		
+		echo "$line" |grep "</File>" &>/dev/null
+		if [ $? -eq 0 ];then
+			filestart=0
+			srcfile=
+			dstpath=
+			continue
+		fi
+		
+		echo "$line" |grep "<FileName>" &>/dev/null
+		if [ $? -eq 0 ];then
+			if [ $filestart -eq 1 ];then
+				srcfile=$(echo "$line" | awk -F[\<\>] '{print $3}')
+			fi
+			continue
+		fi
+		
+		echo "$line" |grep "<FileAttribute>" &>/dev/null
+		if [ $? -eq 0 ];then
+			if [ $filestart -eq 1 ];then
+				fileattr=$(echo "$line" | awk -F[\<\>] '{print $3}')
+			fi
+			continue
+		fi
+		
+		echo "$line" |grep "<FilePath>" &>/dev/null
+		if [ $? -eq 0 ];then
+			if [ $filestart -eq 1 ];then
+				dstpath=$(echo "$line" | awk -F[\<\>] '{print $3}')
+				if [ "R${dstpath}" != "R" ] && [ "R${srcfile}" != "R" ];then
+					if [ "$first" = "1" ];then
+						first=0
+						OUTPUT="${OUTPUT} \"${dstpath}/${srcfile},${fileattr}\""
+					else
+						OUTPUT="${OUTPUT}, \"${dstpath}/${srcfile},${fileattr}\""
+					fi
+				fi
+			fi
+			continue
+		fi
+
+	done < $1
+	
+}	
+main()
+{
+	#P1: originator
+	#P2: input json
+	local nbr ParameterNamesNbr i ParameterNames instance first IDS
+
+	if [ "$1" = "MobileApp" ] || [ "$1" = "MAPP_CGI" ] || [ "$1" = "MAPP_WS" ] || [ "$1" = "OpenMobileApp" ];then
+		fct_exit 1 "No access to this method"
+	fi
+	INPUT= && fct_check_input_parameter "$2" Arguments
+	Arguments="${INPUT}"
+	
+#	export PATH=/configs/lib32:${PATH}
+#	type modem_tool &>/dev/null
+#	if [ $? -ne 0 ];then
+#		 fct_exit 1 "Fail to find modem tool utility"
+#	fi
+	echo "${Arguments}" |grep  -E "\--version" &>/dev/null
+	if [ $? -eq 0 ];then
+		[ ! -f /user_data/mct/decrypted-LDF.xml ] && fct_exit 1 "Fail to find modem tool version"
+		local toolversion=$(cat /user_data/mct/decrypted-LDF.xml| grep TargetFileName| awk -F[\<\>] '{print $3}')
+		OUTPUT="\"ToolVersion\": \"${toolversion}\",\"InstalledFileList\": ["
+		fct_resolve_ldf /user_data/mct/decrypted-LDF.xml
+		OUTPUT="${OUTPUT} ]"
+		fct_output 0 "" "${OUTPUT}"
+	fi
+	echo "${Arguments}" |grep  -E "\--releasenote" &>/dev/null
+	if [ $? -eq 0 ];then
+		[ ! -f /user_data/mct/releasenote.json ] && fct_exit 1 "Fail to find release note of modem tool"
+		local OUTPUT=$(cat /user_data/mct/releasenote.json)
+		fct_output_json 0 "" "${OUTPUT}"
+	fi
+	
+	echo "${Arguments}" |grep  -E "\--clean" &>/dev/null
+	if [ $? -eq 0 ];then
+		TOOLNAME=efscleantool
+		fct_get_tool_by_sdk_version
+		scp ${TOOL} 169.254.251.1:/tmp &>/dev/null
+		[ $? -ne 0 ] && fct_exit 1 "Modem chip is unreachable"
+		targettool=$(basename ${TOOL})
+		ssh 169.254.251.1 "chmod 700 /tmp/${targettool} && /tmp/${targettool} &>/dev/null" &>/dev/null
+		if [ $? -ne 0 ];then
+			ssh 169.254.251.1 "rm -f /tmp/${targettool} &>/dev/null " &>/dev/null
+			fct_exit 1 "Fail to run modem tool"
+		fi
+		ssh 169.254.251.1 "rm -f /tmp/${targettool} &>/dev/null " &>/dev/null
+		logger -p local6.info "u-bus method RunTool - $1 $2"
+		fct_exit 0
+	fi
+	
+	echo "${Arguments}" |grep  -E "\--mimo=|\--mimostatus" &>/dev/null
+	if [ $? -eq 0 ];then
+		TOOLNAME=efstool
+		fct_get_tool_by_sdk_version
+	else
+		TOOLNAME=qmitool
+		fct_get_tool_by_nokia_version
+	fi
+	
+	
+#	tool_release=
+#	release=
+#	fct_check_release_and_sdkversion
+#	if [ $? -ne 0 ];then
+#		 fct_exit 1 "Mismatch version (modem tool:${tool_release}_${tool_sdk}, SW:${release}_${sdk})"
+#	fi
+	
+#	modem_tool ${Arguments} &>/tmp/modem_tool$$
+	if [ "${TOOLNAME}" = "qmitool" ];then
+		${TOOL}  ${Arguments} &>/tmp/modem_tool$$
+		if [ $? -ne 0 ];then
+			rm -rf /tmp/modem_tool$$
+			fct_exit 1 "Fail to run modem tool"
+		fi
+    	
+		OUTPUT=
+		OUTPUT=$(cat /tmp/modem_tool$$ |grep -v "qmi_cci_xprt_qrtr_supported")
+		rm -rf /tmp/modem_tool$$
+		logger -p local6.info "u-bus method RunTool - $1 $2"
+		fct_output 0 "" "${OUTPUT}"
+	else
+		scp ${TOOL} 169.254.251.1:/tmp &>/dev/null
+		[ $? -ne 0 ] && fct_exit 1 "Modem chip is unreachable"
+		targettool=$(basename ${TOOL})
+		ssh 169.254.251.1 "chmod 700 /tmp/${targettool} && /tmp/${targettool} ${Arguments} &>/tmp/modem_tool$$" &>/dev/null
+		if [ $? -ne 0 ];then
+			ssh 169.254.251.1 "rm -f /tmp/modem_tool$$ /tmp/${targettool} &>/dev/null " &>/dev/null
+			fct_exit 1 "Fail to run modem tool"
+		fi
+		OUTPUT=
+		OUTPUT=$(ssh 169.254.251.1 "cat /tmp/modem_tool$$" |grep -v "qmi_cci_xprt_qrtr_supported")
+		ssh 169.254.251.1 "rm -f /tmp/modem_tool$$ /tmp/${targettool} &>/dev/null " &>/dev/null
+		logger -p local6.info "u-bus method RunTool - $1 $2"
+		fct_output 0 "" "${OUTPUT}"
+	fi		
+}
+###################
+set -o noglob
+main "$1" "$2"

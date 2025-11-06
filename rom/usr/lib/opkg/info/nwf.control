@@ -1,0 +1,10 @@
+Package: nwf
+Version: 1.0
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/Extern/nwf
+SourceName: nwf
+Section: nokia
+SourceDateEpoch: 1645667512
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 3162
+Description:  The package contains nwf configuration

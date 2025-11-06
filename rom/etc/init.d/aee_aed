@@ -1,0 +1,45 @@
+#!/bin/sh /etc/rc.common
+
+START=95
+
+USE_PROCD=1
+
+start_service() {
+
+	aee_enable=$(cat /proc/device-tree/chosen/aee,enable)
+	if [ "$aee_enable" = "full" -o "$aee_enable" = "mini" ]
+	then
+		echo "start aee_aed"
+		procd_open_instance
+		procd_set_param command /sbin/aee_aed
+		procd_set_param respawn
+		# forward stdout and stderr of the command to logd
+		procd_set_param stdout 1
+		procd_set_param stderr 1
+		procd_close_instance
+		echo 1 > /proc/sys/fs/suid_dumpable
+		echo 39 > /proc/self/coredump_filter
+		echo \|/sbin/aee_core_forwarder /tmp %p %s %u %g > /proc/sys/kernel/core_pattern
+		echo 3 > /proc/sys/kernel/core_pipe_limit
+
+		if [ -d /sys/kernel/debug/tracing ]
+		then
+			echo "ftrace config."
+			echo "sched_switch sched_wakeup sched_wakeup_new sched_migrate_task "\
+				"sched_blocked_reason softirq_entry softirq_raise softirq_exit "\
+				"ipi cpu_frequency workqueue_execute_start workqueue_execute_end "\
+				"block_bio_frontmerge block_bio_backmerge block_rq_insert "\
+				"block_rq_issue block_rq_complete "\
+				>> /sys/kernel/debug/tracing/set_event
+
+			echo 'norecord-cmd' >> /sys/kernel/debug/tracing/trace_options
+		fi
+	fi
+}
+
+reload_service()
+{
+	echo "aee_aed reload_service"
+	stop
+	start
+}

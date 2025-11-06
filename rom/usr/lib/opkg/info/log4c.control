@@ -1,0 +1,10 @@
+Package: log4c
+Version: 1.2.3
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/log4c-1.2.3/log4c
+SourceName: log4c
+Section: libs
+SourceDateEpoch: 1634088269
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 404792
+Description:  portable, efficient C(API) to determine call-chain

@@ -1,0 +1,131 @@
+251106-12:32:37.653072 [TrAgent,notice,10415] tr_get_preconfig()@../source/tr.c:610 => AuthenticateACS=1,soap_lable=1,chunkedSwitch=0,uploadMethod=0,uploadChunked=1
+251106-12:32:37.657099 [TrAgent,debug,10415] registerCfgMgrMqttCallback()@../interface/tr_mqtt_api/tr_mqtt_api.c:1650 => register CfgMgrMqtt success!
+
+251106-12:32:37.684704 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: UDPAddress
+251106-12:32:37.684747 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: UDPPort
+251106-12:32:37.684772 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: UDPNotifyInterval
+251106-12:32:37.684830 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: LogFileName
+251106-12:32:37.684856 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: LogAutoRotate
+251106-12:32:37.684879 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: LogBackup
+251106-12:32:37.684904 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: LogLevel
+251106-12:32:37.684927 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: LogMode
+251106-12:32:37.684951 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: LogLimit
+251106-12:32:37.684986 [TrAgent,warning,10415] add_task_config()@../source/task.c:247 => downloads task added!
+
+251106-12:32:37.685011 [TrAgent,warning,10415] add_task_config()@../source/task.c:247 => downloads task added!
+
+251106-12:32:37.685036 [TrAgent,warning,10415] add_task_config()@../source/task.c:247 => downloads task added!
+
+251106-12:32:37.685064 [TrAgent,warning,10415] add_task_config()@../source/task.c:251 => trust_target_file_name = 0!
+
+251106-12:32:37.685137 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: KAISpan
+251106-12:32:37.685162 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: StunRepeat
+251106-12:32:37.685186 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: WIBRepeat
+251106-12:32:37.685210 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: WIBSpan
+251106-12:32:37.685234 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: WIBReInterval
+251106-12:32:37.685258 [TrAgent,warning,10415] read_config_file()@../source/trconfig.c:563 => Unknown config argument: PMFile
+251106-12:32:37.685285 [TrAgent,debug,10415] set_connectACSSynTimerLength_config()@../source/trconfig.c:396 => Get g_connectACSSynTimerLength: 5 success!
+251106-12:32:37.685310 [TrAgent,debug,10415] set_5GIdlePingWaitedSeconds_config()@../source/trconfig.c:405 => Get g_5GIdlePingWaitedSeconds: 6 success!
+251106-12:32:37.685344 [TrAgent,notice,10415] main()@../source/tr.c:1426 => tr069 starting in - TR181 mode, Analytics: 0, pid:10415
+
+251106-12:32:44.855889 [TrAgent,err,10415] load_request()@../source/request.c:159 => Restore request file fail!
+
+251106-12:32:44.861942 [TrAgent,debug,10415] main()@../source/tr.c:1693 => tr_agent lunched
+251106-12:32:44.885541 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-12:32:44.887824 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 0
+
+251106-12:32:44.887868 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:626 => conn->host: 192.168.0.236, conn->port: 7547
+251106-12:32:45.077007 [TrAgent,debug,10415] session_writable()@../source/session.c:1768 => Send to ACS OK! acs->name: Inform
+251106-12:32:45.210060 [TrAgent,debug,10415] session_process_soap()@../source/session.c:955 => acs_method : InformResponse
+251106-12:58:14.757921 [TrAgent,err,10415] handle_value_change_message()@../source/cfg181_rpc.c:750 => handle_value_change_message map_checkValueChange failed
+
+251106-14:24:46.162674 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:24:51.167834 [TrAgent,err,10415] tr_connect()@../source/network.c:196 => TR069: In select returning 0 due to timeout in tr_connect
+251106-14:24:51.181854 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-14:24:51.181923 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:24:59.195893 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:25:02.306928 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-14:25:02.318858 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-14:25:02.318957 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:25:16.344856 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:25:19.426576 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-14:25:19.439680 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-14:25:19.439746 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:25:50.482136 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:25:53.596421 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-14:25:53.609859 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: No child process
+251106-14:25:53.609930 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:27:11.692956 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:27:14.786459 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-14:27:14.800524 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: No child process
+251106-14:27:14.800582 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:28:52.948363 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:28:56.077114 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-14:28:56.092028 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-14:28:56.092094 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:32:54.200505 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:32:57.356752 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-14:32:57.369306 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-14:32:57.369376 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:41:28.474657 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:41:31.586869 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-14:41:31.598818 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-14:41:31.598902 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:54:01.709966 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-14:54:04.876573 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-14:54:04.888006 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: No child process
+251106-14:54:04.888064 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-14:58:25.957486 [TrAgent,err,10415] handle_value_change_message()@../source/cfg181_rpc.c:750 => handle_value_change_message map_checkValueChange failed
+
+251106-15:16:32.983816 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-15:16:36.067013 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-15:16:36.084855 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-15:16:36.085017 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-16:04:48.197044 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-16:04:51.346472 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-16:04:51.364838 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-16:04:51.364897 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-16:52:36.479607 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-16:52:39.586629 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-16:52:39.600628 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: No child process
+251106-16:52:39.600686 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-17:59:37.705630 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-17:59:40.787155 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-17:59:40.804910 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-17:59:40.804979 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-18:58:06.913155 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-18:58:10.066439 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-18:58:10.080892 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-18:58:10.080951 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-20:16:29.185406 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-20:16:32.306521 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-20:16:32.318908 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-20:16:32.318981 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-21:17:28.184565 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-21:17:31.266543 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-21:17:31.285578 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-21:17:31.285639 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-21:24:43.915660 [TrAgent,err,10415] handle_value_change_message()@../source/cfg181_rpc.c:750 => handle_value_change_message map_checkValueChange failed
+
+251106-21:29:45.121211 [TrAgent,err,10415] handle_value_change_message()@../source/cfg181_rpc.c:750 => handle_value_change_message map_checkValueChange failed
+
+251106-22:23:01.144412 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-22:23:04.226447 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-22:23:04.241372 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-22:23:04.241433 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try

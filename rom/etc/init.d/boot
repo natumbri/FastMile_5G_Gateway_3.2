@@ -1,0 +1,131 @@
+#!/bin/sh /etc/rc.common
+# Copyright (C) 2006-2011 OpenWrt.org
+
+START=10
+STOP=90
+
+uci_apply_defaults() {
+	. /lib/functions/system.sh
+
+	cd /etc/uci-defaults || return 0
+	files="$(ls)"
+	[ -z "$files" ] && return 0
+	mkdir -p /tmp/.uci
+	for file in $files; do
+		( . "./$(basename $file)" ) && rm -f "$file"
+	done
+	uci commit
+}
+
+generate_multi_eth(){
+        Product="$(ri_host get Product)"
+        if [ "$Product" == "Product: 5GGW3-OMNI-1" ] || [ "$Product" == "Product: 5GGW2-OMNI-2" ]
+        then
+                uci del network.lan.device
+                uci set network.lan.type='bridge'
+                uci commit network
+                ifup lan
+                if [ "$Product" == "Product: 5GGW3-OMNI-1" ]
+                then
+                  switch vlan set 0 1 10000010
+                  switch vlan set 0 2 01000010
+                  switch reg w 2014 10001
+                  switch reg w 2114 10002
+                  switch reg w 2610 81000000
+                  switch reg w 2604 20ff0003
+
+                  ifconfig eth0 down
+                  ip link set eth0 name org_eth
+                  ifconfig org_eth up
+
+                  vconfig add org_eth 1
+                  vconfig add org_eth 2
+
+                  ifconfig org_eth.1 down
+                  ip link set org_eth.1 name eth0
+
+                  ifconfig org_eth.2 down
+                  ip link set org_eth.2 name eth1
+                
+                  ebtables -I FORWARD -i eth0 -o eth+ -j DROP
+                  ebtables -I FORWARD -i eth1 -o eth+ -j DROP
+                  iptables -I FORWARD -i eth0 -o eth+ -j DROP
+                  iptables -I FORWARD -i eth1 -o eth+ -j DROP
+                  ip6tables -I FORWARD -i eth0 -o eth+ -j DROP
+                  ip6tables -I FORWARD -i eth1 -o eth+ -j DROP
+                  ip6tables -I INPUT -i br+ -p ipv6-icmp -m icmp6 --icmpv6-type 134 -j REJECT --reject-with icmp6-port-unreachable
+
+                  ifconfig eth0 up
+                  ifconfig eth1 up
+                  brctl addif br-lan eth0
+                  brctl addif br-lan eth1
+
+                  uci set network.lan.ifname='eth0 eth1'
+                  uci show network.lan
+                fi
+
+                for i in $(seq 1 10)
+                do
+                  uci del dhcp.lanrt$i
+                  uci del network.lanrt$i
+                  uci del dhcp.@dnsmasq[$i]
+                  uci del dhcp.lan$i
+                  uci del network.lan$i
+                done
+
+                for i in $(seq 0 9)
+                do
+                  uci del network.ltewanData_$i
+                done
+
+                uci commit network
+                uci commit dhcp
+
+                for i in $(seq 1 10)
+                do
+                  ifconfig br-lanrt$i down
+                  brctl delbr br-lanrt$i
+                done
+        fi
+}
+
+boot() {
+	[ -f /proc/mounts ] || /sbin/mount_root
+	[ -f /proc/jffs2_bbc ] && echo "S" > /proc/jffs2_bbc
+
+	mkdir -p /var/lock
+	chmod 1777 /var/lock
+	mkdir -p /var/log
+	mkdir -p /var/run
+	mkdir -p /var/state
+	mkdir -p /var/tmp
+	mkdir -p /tmp/.uci
+	chmod 0700 /tmp/.uci
+	touch /var/log/wtmp
+	touch /var/log/lastlog
+	mkdir -p /tmp/resolv.conf.d
+	touch /tmp/resolv.conf.d/resolv.conf.auto
+	ln -sf /tmp/resolv.conf.d/resolv.conf.auto /tmp/resolv.conf
+	grep -q debugfs /proc/filesystems && /bin/mount -o noatime -t debugfs debugfs /sys/kernel/debug
+	grep -q bpf /proc/filesystems && /bin/mount -o nosuid,nodev,noexec,noatime,mode=0700 -t bpf bpffs /sys/fs/bpf
+	grep -q pstore /proc/filesystems && /bin/mount -o noatime -t pstore pstore /sys/fs/pstore
+	[ "$FAILSAFE" = "true" ] && touch /tmp/.failsafe
+
+	/sbin/kmodloader
+
+	[ ! -f /etc/config/wireless ] && {
+		# compat for bcm47xx and mvebu
+		sleep 1
+	}
+
+	/bin/config_generate
+	uci_apply_defaults
+	
+	# temporary hack until configd exists
+	/sbin/reload_config
+	generate_multi_eth
+
+        #for mesh requirement
+        uci set network.lan.ifname='eth0 eth1 ecd0'
+        uci commit network
+}

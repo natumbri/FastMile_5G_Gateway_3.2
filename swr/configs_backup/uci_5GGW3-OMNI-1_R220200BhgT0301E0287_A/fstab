@@ -1,0 +1,78 @@
+config 'global'
+	option	anon_swap	'0'
+	option	anon_mount	'0'
+	option	auto_swap	'1'
+	option	auto_mount	'1'
+	option	delay_root	'5'
+	option	check_fs	'0'
+
+config 'mount'
+	option	target	'/mnt/mmcblk0p10'
+	option	uuid	'886655e7-ca38-44a5-98ab-80b880fda88e'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/mnt/mmcblk0p11'
+	option	uuid	'9c7b3bfe-699c-41e8-bd35-0722fbfb1016'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/configs'
+	option	uuid	'1f2c19d6-de64-4f9a-80b3-59759c350b61'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/swr'
+	option	uuid	'5e755ff7-d248-41fa-9aee-6720c67151ee'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/rom'
+	option	uuid	'1e5c84ac-a1529c84-57489839-4f5511ad'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/mnt/vendor/nvcfg'
+	option	uuid	'602bf715-ad89-45df-be4d-ccbd589aad0a'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/mnt/mmcblk0p45'
+	option	uuid	'1e5c84ac-a1529c84-57489839-4f5511ad'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/container'
+	option	uuid	'ee20f159-0d8e-47b9-8c22-a32c6634c4e2'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/data'
+	option	uuid	'9d592bc4-2ba4-4606-bf11-514013f756f8'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/mnt/vendor/nvdata'
+	option	uuid	'97f0d30a-e0ca-4e47-bb38-e4acf85dd8f3'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/mnt/vendor/protect_f'
+	option	uuid	'ce2ae108-4595-4670-863d-00c4b106e56f'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/mnt/vendor/protect_s'
+	option	uuid	'98be16e4-548b-4e3f-ba91-033c6e9158c9'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/mnt/vendor/mdota'
+	option	uuid	'886655e7-ca38-44a5-98ab-80b880fda88e'
+	option	enabled	'0'
+
+config 'mount'
+	option	target	'/mnt/vendor/mdota2'
+	option	uuid	'9c7b3bfe-699c-41e8-bd35-0722fbfb1016'
+	option	enabled	'0'
+
