@@ -1,0 +1,80 @@
+#!/bin/bash
+WebConf=/etc/hb/WebConfig.json
+
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+  exit 
+}
+
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": {
+      $3
+	}
+}
+"
+	echo $output
+  exit 
+}
+
+fct_get_web_conf()
+{
+  local webconf OperatorID
+  if [ -f ${WebConf} ];then
+    OperatorID=
+    ri_host get OperatorID &>/dev/null
+    if [ $? -eq 0 ];then
+      OperatorID=$(ri_host get OperatorID|awk '{print $2}')
+    fi  	
+    if [ "R${OperatorID}" = "R" ];then
+    	webconf=$( cat ${WebConf} | jq '.Default')
+    	if [ "R$webconf" = "R" ]||[ "$webconf" = "{}" ]|| [ "$webconf" = "null" ];then
+        	fct_exit 1 "Fail to get web configuration definition"
+        else
+        	OUTPUT="${OUTPUT} ${webconf}"
+        fi 
+    else
+  	    webconf=$( cat ${WebConf} | jq '."'${OperatorID}'"')
+    	if [ "R$webconf" = "R" ]||[ "$webconf" = "{}" ]|| [ "$webconf" = "null" ];then
+    		webconf=$( cat ${WebConf} | jq '.Default')
+    		if [ "R$webconf" = "R" ]||[ "$webconf" = "{}" ]|| [ "$webconf" = "null" ];then
+        	  fct_exit 1 "Fail to get web configuration definition"
+        	else
+        	  OUTPUT="${OUTPUT} ${webconf}"
+        	fi 
+        else
+        	OUTPUT="${OUTPUT} ${webconf}"
+        fi 
+  	fi
+  else
+    fct_exit 1 "No web config file found"
+  fi
+}	
+
+main()
+{
+	#P1: originator
+	#P2: input json
+	OUTPUT='"WebConfig": '
+	fct_get_web_conf
+	fct_output 0 "" "${OUTPUT}"
+}
+
+main "$1" "$2"

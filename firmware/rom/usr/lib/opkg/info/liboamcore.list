@@ -1,0 +1,9 @@
+/usr/lib/libdm.so
+/etc/datamodel.xml
+/usr/lib/libcfg.so
+/etc/dbversion
+/etc/preconfiguration_global.xml
+/usr/lib/libcfgbase.so
+/usr/lib/libcfgmgr_mqtt.so
+/etc/dmlib.version
+/etc/hb/DataMigration.json

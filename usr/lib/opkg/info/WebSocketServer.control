@@ -1,0 +1,10 @@
+Package: WebSocketServer
+Version: 1
+Depends: libc, liboamcore, libjson-c5, libmosquitto, simplelib, log4c, pcd, libubus20210630, libubox20210516, libblobmsg-json20210516, ubuswrapper
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/feeds/Mgnt/WebSocketServer
+SourceName: WebSocketServer
+Section: nokia
+SourceDateEpoch: 1630047570
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 3417175
+Description:  service WebSocketServer

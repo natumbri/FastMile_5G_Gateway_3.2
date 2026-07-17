@@ -1,0 +1,12 @@
+Package: kmod-ebtables-ipv6
+Version: 5.4.179-1
+Depends: kernel (=5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ebtables
+Source: package/kernel/linux
+SourceName: kmod-ebtables-ipv6
+License: GPL-2.0
+Section: kernel
+SourceDateEpoch: 1651899105
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 2179
+Description:  This option adds the IPv6 support to ebtables, which allows basic
+ IPv6 header field filtering and target support.

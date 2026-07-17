@@ -1,0 +1,14 @@
+Package: libjpeg-turbo
+Version: 2.0.6-1
+Depends: libc
+Provides: libjpeg
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/libs/libjpeg-turbo
+SourceName: libjpeg-turbo
+License: BSD-3-Clause IJG zlib
+LicenseFiles: LICENSE.md
+Section: libs
+SourceDateEpoch: 1649813324
+Maintainer: Rosen Penev <rosenp@gmail.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 116233
+Description:  libjpeg-turbo is a speed focused fork of libjpeg.

@@ -1,0 +1,7 @@
+/etc/thermal/disable_thermal_temp.conf
+/etc/thermal/thermal.conf
+/usr/bin/thermal_core
+/etc/thermal/disable_throttling.conf
+/etc/thermal/disable_thermal.conf
+/usr/bin/thermal_intf
+/etc/init.d/thermal_core

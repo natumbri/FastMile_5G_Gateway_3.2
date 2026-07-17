@@ -1,0 +1,321 @@
+#!/bin/bash
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+  exit 
+}
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": {
+      $3
+	}
+}
+"
+	echo $output
+  exit 
+}
+
+fct_check_process()
+{ 
+  #P1: process name
+  pidof $1 &>/dev/null
+  if [ $? -ne 0 ];then
+  	if [ "$1" = "cfgmgr" ];then
+      fct_exit 1 "Database is not ready"
+    elif [ "$1" = "tr_agent" ];then
+      fct_exit 1 "tr_agent is not started, try again after successful WAN connection"
+    else
+      fct_exit 1 "Database is not ready"
+    fi
+  fi
+
+}
+fct_check_input_vlaue()
+{
+	#P1: Input value to be checked
+	#P2: parameter name
+  	[ "R$1" = "R" ] && fct_exit 1 "No $2 value assigned in input parameters"
+	echo "$1" |grep  -F '$(' &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+
+	echo "$1" |grep -F " " &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+	echo "$1" |grep  "[*?&|\`\]" &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+}	
+fct_check_input_parameter()
+{
+	#P1: json
+	#P2: Key
+	local value
+	value=$(echo "$1" |jq ".paralist[0].$2"|sed 's/"//g')
+	if [ "R$value" = "R" ] || [ "$value" = "null" ];then
+		fct_exit 1 "Invalid input parameter- $2"
+	fi
+	value=$(echo $value)
+	fct_check_input_vlaue "${value}" $2
+#	export ${2}=${value}
+#	eval ${2}=\'${value}\'
+	INPUT="${value}"
+}	
+fct_resolve_ldf()
+{
+	#P1: ldf file
+	#P2: src directory
+#                <File>
+#                        <FileName>monitor.sh</FileName>
+#                        <FileAttribute>700</FileAttribute>
+#                        <FilePath>/configs</FilePath>
+#                </File>
+	
+	local filelist line n filestart srcfile actiontype action fileattr first
+	first=1
+	
+	filestart=0
+	srcfile=
+	dstpath=
+	actiontype=
+	action=
+	fileattr=
+	
+	while read line
+	do
+		echo "$line" |grep "<File>" &>/dev/null
+		if [ $? -eq 0 ];then
+			filestart=1
+			srcfile=
+			dstpath=
+			continue
+		fi
+		
+		echo "$line" |grep "</File>" &>/dev/null
+		if [ $? -eq 0 ];then
+			filestart=0
+			srcfile=
+			dstpath=
+			continue
+		fi
+		
+		echo "$line" |grep "<FileName>" &>/dev/null
+		if [ $? -eq 0 ];then
+			if [ $filestart -eq 1 ];then
+				srcfile=$(echo "$line" | awk -F[\<\>] '{print $3}')
+			fi
+			continue
+		fi
+		
+		echo "$line" |grep "<FileAttribute>" &>/dev/null
+		if [ $? -eq 0 ];then
+			if [ $filestart -eq 1 ];then
+				fileattr=$(echo "$line" | awk -F[\<\>] '{print $3}')
+			fi
+			continue
+		fi
+		
+		echo "$line" |grep "<FilePath>" &>/dev/null
+		if [ $? -eq 0 ];then
+			if [ $filestart -eq 1 ];then
+				dstpath=$(echo "$line" | awk -F[\<\>] '{print $3}')
+				if [ "R${dstpath}" != "R" ] && [ "R${srcfile}" != "R" ];then
+					[ ! -f $2/$srcfile ] && continue
+					[ ! -d $dstpath ] && mkdir -p $dstpath
+					mv -f $2/$srcfile $dstpath
+					if [ "R$fileattr" != "R" ];then
+						chmod ${fileattr} ${dstpath}/${srcfile}
+					fi
+					fsync ${dstpath}/${srcfile}
+					if [ "$first" = "1" ];then
+						first=0
+						OUTPUT="${OUTPUT} \"${dstpath}/${srcfile},${fileattr}\""
+					else
+						OUTPUT="${OUTPUT}, \"${dstpath}/${srcfile},${fileattr}\""
+					fi
+				fi
+			fi
+			continue
+		fi
+
+		echo "$line" |grep "<ApplyAction>" &>/dev/null
+		if [ $? -eq 0 ];then
+			actiontype=$(echo "$line" | awk -F[\<\>] '{print $3}')
+			if [ "$actiontype" = "Reboot" ];then
+				ubus call Nokia.GenericService Reboot  '{"originator":"docker", "paralist" : []}' &>/dev/null
+				break
+			elif [ "$actiontype" = "Script" ];then
+				continue
+			else
+			 	break
+			fi
+		fi
+		
+		echo "$line" |grep "<Script>" &>/dev/null
+		if [ $? -eq 0 ];then
+			if [ "$actiontype" = "Script" ];then
+				action=$(echo "$line" | awk -F[\<\>] '{print $3}')
+				$action &>/dev/null
+			fi
+			break
+		fi
+		
+	done < $1
+	
+}
+fct_check_release()
+{
+	#P1: ldf file
+#	local ldf_release release
+	ldf_release=$(cat $1 |grep "<Release>" | awk -F[\<\>] '{print $3}')
+	ldf_release=$(echo ${ldf_release})
+	if [ "R${ldf_release}" = "R" ];then
+		return 1
+	fi
+	if [ ! -f /etc/SWVersion ];then
+		return 1
+	fi
+	release=$(cat /etc/SWVersion |awk -F_ '{print $2}'|cut -c 2-7)
+	if [ "${ldf_release}" != "${release}" ];then
+		return 1
+	fi
+	return 0
+}	
+fct_check_sdkversion()
+{
+	#P1: path
+	[ ! -f $2/modem_tool ] && return 1
+	chmod 700 $2/modem_tool
+	tool_sdk=$($2/modem_tool --version  |grep "ToolVersion"|awk -F: '{print $2}'|sed 's/"//g'|awk -F_ '{print $2}')
+	tool_sdk=$(echo ${tool_sdk})
+	if [ "R${tool_sdk}" = "R" ];then
+		return 1
+	fi
+	if [ ! -f /etc/sdkHeaderVersion ];then
+		return 1
+	fi
+	sdk=$(cat /etc/sdkHeaderVersion)
+	sdk=$(echo ${sdk})
+	if [ "R${sdk}" = "R" ];then
+		return 1
+	fi	
+	if [ "${tool_sdk}" != "${sdk}" ];then
+		return 1
+	fi
+	return 0
+}	
+fct_decrypt_package()
+{
+	#P1: encrypted package	
+	#P2: package type
+	type SWMDecrypt&>/dev/null
+	if [ $? -ne 0 ];then
+		 fct_exit 1 "Fail to find package decryption utility"
+	fi
+	rm -rf /tmp/installpackage$$ &>/dev/null
+	mkdir -p /tmp/installpackage$$
+#	SWMDecrypt -f $1 -t config | tar -zxvf - -C $2 &>/dev/null
+	SWMDecrypt -f $1 -o /tmp/installpackage$$/decrypted -t config &>/dev/null
+	if [ $? -ne 0 ];then
+		rm -rf /tmp/installpackage$$
+		fct_exit 1 "Fail to decrypt package"
+	fi
+	[ ! -f /tmp/installpackage$$/decrypted.tar.gz ] && {
+		rm -rf /tmp/installpackage$$
+		fct_exit 1 "Fail to decrypt package"
+	}
+	tar -xzvf /tmp/installpackage$$/decrypted.tar.gz -C /tmp/installpackage$$ &>/dev/null
+	[ ! -f /tmp/installpackage$$/decrypted-LDF.xml ] && {
+		rm -rf /tmp/installpackage$$
+		fct_exit 1 "Fail to decrypt ldf file"
+	}
+	if [ "${PackageType}" != "Tool" ];then
+		fct_check_release /tmp/installpackage$$/decrypted-LDF.xml
+		if [ $? -ne 0 ];then
+			rm -rf /tmp/installpackage$$
+			fct_exit 1 "Release mismatch(modem tool:${ldf_release}, SW:${release})"
+		fi
+	fi
+#	if [ "${PackageType}" = "Tool" ];then
+#		fct_check_sdkversion /tmp/installpackage$$
+#		if [ $? -ne 0 ];then
+#			rm -rf /tmp/installpackage$$
+#			fct_exit 1 "SDK version mismatch(modem tool:${tool_sdk}, SW:${sdk})"
+#		fi
+#
+#	fi
+	if [ "${PackageType}" = "Tool" ];then
+		if [ ! -d /user_data/mct ];then
+			mkdir -m 700 -p /user_data/mct
+		else
+			set +o noglob
+			rm -rf /user_data/mct/* &>/dev/null
+			set -o noglob
+		fi
+		cp -f /tmp/installpackage$$/decrypted-LDF.xml /user_data/mct
+		fsync /user_data/mct/decrypted-LDF.xml
+	fi
+	fct_resolve_ldf /tmp/installpackage$$/decrypted-LDF.xml /tmp/installpackage$$
+#	fsync /user_data/mct/*
+	rm -rf /tmp/installpackage$$
+}	
+fct_apply_modem_config()
+{
+	:
+}	
+main()
+{
+	#P1: originator
+	#P2: input json
+	local nbr ParameterNamesNbr i ParameterNames instance first IDS 
+	set -o noglob
+	if [ "$1" = "MobileApp" ] || [ "$1" = "MAPP_CGI" ] || [ "$1" = "MAPP_WS" ] || [ "$1" = "OpenMobileApp" ];then
+		fct_exit 1 "No access to this method"
+	fi
+	
+	INPUT= && fct_check_input_parameter "$2" PackageType
+	PackageType="${INPUT}"
+	INPUT= && fct_check_input_parameter "$2" PackageFile
+	PackageFile="${INPUT}"
+	
+	if [ "${PackageType}" != "ModemConfig" ] && [ "${PackageType}" != "Tool" ] && [ "${PackageType}" != "General" ];then
+		fct_exit 1 "Wrong PackageType - ModemConfig, Tool or General"
+	fi
+	if [ ! -f ${PackageFile} ];then
+		#2:file is missing
+		fct_exit 1 "PackageFile error code - 2"
+	fi
+	
+	OUTPUT='"InstalledFileList": ['
+	fct_decrypt_package ${PackageFile} ${PackageType}
+	logger -p local6.info "u-bus method InstallPackage - $1 $2"
+	
+	if [ "${PackageType}" = "ModemConfig" ];then
+		fct_apply_modem_config
+#	elif [ "${PackageType}" = "Tool" ];then
+#		export PATH=/configs/lib32:${PATH}
+#		type modem_tool &>/dev/null
+#		if [ $? -ne 0 ];then
+#			 fct_exit 1 "Fail to install modem tool utility"
+#		fi
+	fi
+  	
+#	fct_exit 0 ""
+	OUTPUT="${OUTPUT} ]"
+	fct_output 0 "" "${OUTPUT}"
+}
+###################
+main "$1" "$2"

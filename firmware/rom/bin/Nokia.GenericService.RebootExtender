@@ -1,0 +1,63 @@
+#!/bin/bash
+UTILITY=ddm
+OUTFILE=/tmp/ExtReboot.txt
+
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+  exit 
+}
+fct_check_input_vlaue()
+{
+	#P1: Input value to be checked
+	#P2: parameter name
+  	[ "R$1" = "R" ] && fct_exit 1 "No $2 value assigned in input parameters"
+	echo "$1" |grep  -F '$(' &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+
+	echo "$1" |grep -F " " &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+	echo "$1" |grep  "[*?&|/\`\]" &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+}	
+main()
+{
+	#P1: originator
+	#P2: input json
+	local nbr value output
+	set -o noglob
+  type ${UTILITY} &>/dev/null
+  [ $? -ne 0 ] && fct_exit 1 "${UTILITY} does not exist"
+	nbr=$(echo "$2" |jq '.paralist|length')
+	if [ "R$nbr" = "R" ] || [ "$nbr" = "null" ]||[ "$nbr" = "0" ];then
+		fct_exit 1 "No MAC is assigned in paralist parameter"
+	fi
+	value=$(echo "$2" |jq '.paralist[0]'|sed 's/"//g')
+	value=$(echo $value)
+	fct_check_input_vlaue "${value}" MAC
+
+	${UTILITY} '{"method": "RebootExtender","paralist": ["'$value'"]}' &>/dev/null
+	if [ ! -f ${OUTFILE} ];then
+	  fct_exit 1 "No output after ${UTILITY} execution"
+	else
+	  cat ${OUTFILE} | jq . &>/dev/null
+	  if [ $? -ne 0 ];then
+	  	rm -rf ${OUTFILE}
+	  	fct_exit 1 "No valid json output by ${UTILITY} execution"
+	  else
+	    output=$(cat ${OUTFILE})
+	    rm -rf ${OUTFILE}
+	    echo $output
+	  fi
+  fi
+}
+
+main "$1" "$2"

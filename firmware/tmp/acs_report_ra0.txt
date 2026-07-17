@@ -1,0 +1,2 @@
+
+Channel : 13 NF value : -91db  BusyTime : 625usec

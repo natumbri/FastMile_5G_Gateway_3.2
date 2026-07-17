@@ -1,0 +1,13 @@
+Package: libpopt0
+Version: 1.16-2
+Depends: libc
+Provides: libpopt
+Source: package/libs/popt
+SourceName: libpopt
+License: MIT
+Section: libs
+SourceDateEpoch: 1649813324
+ABIVersion: 0
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 24563
+Description:  A command line option parsing library

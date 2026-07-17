@@ -1,0 +1,104 @@
+#!/bin/sh
+PPP_IPPARAM="$6"
+
+. /lib/netifd/netifd-proto.sh
+
+LOGFILE=/log/rmem/pppoe.log
+LOGFILESIZE=100000
+
+ethwan_echo()
+{
+	local date="$(date '+%Y-%m-%d %H:%M:%S')"
+	local uptime="$(cat /proc/uptime | awk '{print $1}')"
+	echo "$(basename $0)[${date} ${uptime}] : ${*}" 
+}
+
+
+ethwan_rotate_log_file()
+{
+	[ ! -f $1 ] && touch $1
+	local size=$(ls -l $1|awk '{print $5}')
+	if [ ${size} -gt ${LOGFILESIZE} ];then
+		[ -f ${1}.1 ]&& rm -rf ${1}.1
+		mv ${1} ${1}.1
+	fi
+}
+
+
+ethwan_dump()
+{
+   ethwan_echo "$(json_dump)"
+}
+
+
+ethwan_proto_push_string() {
+	ethwan_echo "$1" "$2"
+	json_add_string "$1" "$2"
+}
+
+ethwan_proto_push_int() {
+	ethwan_echo "$1" "$2"
+	json_add_int "$1" "$2"
+}
+
+ethwan_proto_update() {
+	ubus call nokia.EthWanMgr.wan SetPPPOEv6ItfState "$(json_dump)"
+	ethwan_echo "$(json_dump)"
+}
+
+
+ethwan_setup_interface() {
+	ethwan_dump
+
+	json_init
+	ethwan_proto_push_string "proto" "pppoe"
+	ethwan_proto_push_string "interface" "$DEVICE"
+	ethwan_proto_push_string "createdinterface" "$IFNAME"
+	ethwan_proto_push_string "localip" "$LLLOCAL"
+	ethwan_proto_push_string "remoteip" "$LLREMOTE"
+	ethwan_proto_push_string "dns" "$PEERDNS"
+	ethwan_proto_push_string "connstate" "Connected"
+
+	json_close_object
+	ethwan_proto_update
+
+}
+
+
+exec 1>>${LOGFILE} 2>&1
+ethwan_rotate_log_file ${LOGFILE}
+
+sleep 5
+ethwan_setup_interface
+
+
+
+#proto_init_update "$IFNAME" 1 1
+#proto_set_keep 1
+#[ -n "$PPP_IPPARAM" ] && {
+#	[ -n "$LLLOCAL" ] && proto_add_ipv6_address "$LLLOCAL" 128
+#}
+#proto_send_update "$PPP_IPPARAM"
+
+
+[ -d /etc/ppp/ip-up.d ] && {
+	for SCRIPT in /etc/ppp/ip-up.d/*
+	do
+		[ -x "$SCRIPT" ] && "$SCRIPT" "$@"
+	done
+}
+
+#if [ -n "$AUTOIPV6" ]; then
+#	ZONE=$(fw3 -q network $PPP_IPPARAM 2>/dev/null)
+
+#	json_init
+#	json_add_string name "${PPP_IPPARAM}_6"
+#	json_add_string ifname "@$PPP_IPPARAM"
+#	json_add_string proto "dhcpv6"
+#	[ -n "$ZONE" ] && json_add_string zone "$ZONE"
+#	[ -n "$EXTENDPREFIX" ] && json_add_string extendprefix 1
+#	[ -n "$IP6TABLE" ] && json_add_string ip6table $IP6TABLE
+#	[ -n "$PEERDNS" ] && json_add_boolean peerdns $PEERDNS
+#	json_close_object
+#	ubus call network add_dynamic "$(json_dump)"
+#fi

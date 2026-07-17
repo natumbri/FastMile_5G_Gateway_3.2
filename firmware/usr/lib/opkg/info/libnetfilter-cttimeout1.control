@@ -1,0 +1,15 @@
+Package: libnetfilter-cttimeout1
+Version: 1.0.0-2
+Depends: libc, libmnl0
+Provides: libnetfilter-cttimeout
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/libs/libnetfilter-cttimeout
+SourceName: libnetfilter-cttimeout
+License: GPL-2.0+
+Section: libs
+SourceDateEpoch: 1649813324
+ABIVersion: 1
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 5514
+Description:  libnetfilter_cttimeout is a userspace library providing a programming
+ interface (API) to the in-kernel connection tracking timeout handling.
+ This library is currently used by conntrack-tools.

@@ -1,0 +1,19 @@
+config 'stats' 'stats'
+	option 'enable' true
+	option 'check_interval' '10'
+	list 'rssi_interval' '-60'
+	list 'rssi_interval' '-72'
+	option 'rssi_hysteresis' '6'
+
+config 'devices' 'devices'
+        list 'device' 'ra0.v0'
+        list 'device' 'ra1.v0'
+        list 'device' 'ra2.v0'
+        list 'device' 'ra3.v0'
+        list 'device' 'ra4.v0'
+        list 'device' 'rai0.v0'
+        list 'device' 'rai1.v0'
+        list 'device' 'rai2.v0'
+        list 'device' 'rai3.v0'
+        list 'device' 'rai4.v0'
+

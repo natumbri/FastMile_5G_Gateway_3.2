@@ -1,0 +1,153 @@
+{
+	"AlarmReport":  {
+	 	"Channel":"/Alarm/Report",
+	 	"Persistence":0,
+	 	"Messages": {
+	      	"AlarmOn": {
+			 	"MessageID": "AlarmReport", 
+			 	"MessageSender" : "${MessageSender}",       
+			 	"MessageSequence": 1,               
+			 	"Content" : {
+			 	      "AlarmIdentifier"  :  "${AlarmIdentifier}" ,
+			 	      "CommandKey" : "NA",
+			 	      "ManagedObjectInstance": "${ManagedObjectInstance}",
+			 	      "AffectedComponent": "#{AffectedComponent}#",
+			 	      "EventType": "Alarm",
+			 	      "ProbableCause" : "${ProbableCause}",
+			 	      "SpecificProblem": "${SpecificProblem}",
+			 	      "IsClear": false,
+			 	      "AdditionalText" : "${AdditionalText}",
+			 	      "AdditionalInformation": "${AdditionalInformation}"
+			 	}
+			},
+	      	"AlarmOff": {
+			 	"MessageID": "AlarmReport", 
+			 	"MessageSender" : "${MessageSender}",       
+			 	"MessageSequence": 1,               
+			 	"Content" : {
+			 	      "AlarmIdentifier"  :  "${AlarmIdentifier}" ,
+			 	      "CommandKey" : "NA",
+			 	      "ManagedObjectInstance": "${ManagedObjectInstance}",
+			 	      "AffectedComponent": "#{AffectedComponent}#",
+			 	      "EventType": "Alarm",
+			 	      "ProbableCause" : "${ProbableCause}",
+			 	      "SpecificProblem": "${SpecificProblem}",
+			 	      "IsClear": true,
+			 	      "AdditionalText" : "${AdditionalText}",
+			 	      "AdditionalInformation": "${AdditionalInformation}"
+			 	}
+			}
+		}
+	},
+	"Display1Screen1Status":  {
+	 	"Channel":"/Device/LCD/Display/1/Screen/1/Status",
+	 	"Persistence":1,
+	 	"Messages": {
+	      	"DEVICE_PAIRING_END_STATUS": {
+    			"MessageID": "Display1Screen1Status", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,               
+    			"Content" : {
+    			      "StatusId"  :  2  
+    			}
+			}
+		}
+	},
+	"Display1Screen1Notification":  {
+	 	"Channel":"/Device/LCD/Display/1/Screen/1/Notification",
+	 	"Persistence":0,
+	 	"Messages": {
+	      	"SuccessfulDeviceParing": {
+    			"MessageID": "Display1Screen1Notification", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,               
+    			"Content" : {
+    			      "NotificationID"  :  1  
+    			}
+    		},
+	      	"ResetPSWPIN": {
+    			"MessageID": "Display1Screen1Notification", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,               
+    			"Content" : {
+    			}
+    		},
+	      	"GeneralNotification": {
+    			"MessageID": "Display1Screen1Notification", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,               
+    			"Content" : {
+    			}
+			}
+		}
+	},
+	"Display1Screen8ThirdParty":  {
+	 	"Channel":"/Device/LCD/Display/1/Screen/8/ThirdParty",
+	 	"Persistence":1,
+	 	"Messages": {
+	      	"MobileAppStatus": {
+    			"MessageID": "Display1Screen8ThirdParty", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,            
+    			"Content" : {
+    			}
+			}
+		}
+	},
+	"Display1Screen1BT":  {
+	 	"Channel":"/Device/LCD/Display/1/Screen/1/BT",
+	 	"Persistence":1,
+	 	"Messages": {
+	      	"Connected": {
+    			"MessageID": "Display1Screen1BT", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,               
+    			"Content" : {
+    			      "StatusId"  :  2  
+    			}
+			},
+	      	"Disconnected": {
+    			"MessageID": "Display1Screen1BT", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,               
+    			"Content" : {
+    			      "StatusId"  :  3  
+    			}
+			}
+		}
+	},
+	"AlarmSyncRequest":  {
+	 	"Channel":"/Alarm/SyncRequest",
+	 	"Persistence":0,
+	 	"Messages": {
+	      	"AlarmSyncRequest": {
+    			"MessageID": "AlarmSyncRequest", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,               
+    			"Content" : {
+    			}
+			}
+		}
+	},
+	"ModemVoiceXMLConfig":  {
+	 	"Channel":"/Device/Modem/Config/VoiceXML",
+	 	"Persistence":1,
+	 	"Messages": {
+	      	"ModemVoiceXMLConfig": {
+			}
+		}
+	},
+	"ModemVoiceXMLFile":  {
+	 	"Channel":"/Device/Modem/Config/VoiceXMLFile",
+	 	"Persistence":1,
+	 	"Messages": {
+	      	"ModemVoiceXMLFile": {
+    			"MessageID": "ModemVoiceXMLFile", 
+    			"MessageSender" : "${MessageSender}",       
+    			"MessageSequence": 1,               
+    			"Content" : {
+    			}
+			}
+		}
+	}
+}

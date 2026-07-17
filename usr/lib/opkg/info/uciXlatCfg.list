@@ -1,0 +1,3 @@
+/usr/lib/libplat.so
+/usr/bin/uciXlatCfg
+/etc/hotplug.d/iface/40-ucixlatcfg

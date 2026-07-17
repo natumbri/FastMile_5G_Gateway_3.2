@@ -1,0 +1,10 @@
+Package: mtk_miniupnpd
+Version: 1.0
+Depends: libc, libip4tc2, libpthread, librt
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/wlan_daemon/miniupnpd-1.6
+SourceName: mtk_miniupnpd
+Section: MTK Properties
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 60911
+Description:  Miniupnpd Daemon.

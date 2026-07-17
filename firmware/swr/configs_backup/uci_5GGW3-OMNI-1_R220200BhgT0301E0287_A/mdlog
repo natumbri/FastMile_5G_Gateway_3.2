@@ -1,0 +1,13 @@
+
+config mdlog 'default_setting'
+	option flush_log_ratio '72340194296137244'
+	option filter_path '/etc/firmware/catcher_filter.bin'
+
+config mdlog 'property'
+	option dump_or_pls_flush '0'
+	option mdl_run_folder ':empty'
+	option mdl_EE_folder ':empty'
+	option pullmdlog ':empty'
+	option mdl_EE_done ':empty'
+	option mdlogger_Running '1'
+

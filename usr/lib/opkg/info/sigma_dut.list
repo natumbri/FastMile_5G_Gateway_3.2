@@ -1,0 +1,15 @@
+/etc/WfaEndpoint/wfa_cli.txt
+/sbin/arp_neigh_loop
+/sbin/gpstats.sh
+/etc/wireless/sigma_test/wifi_cert_b0.dat
+/sbin/stoping.sh
+/etc/wireless/sigma_test/wifi_cert_b1.dat
+/sbin/getipconfig.sh
+/sbin/wfa_ca
+/sbin/wfa_test_cli.sh
+/sbin/wfaping6.sh
+/sbin/wfaping.sh
+/sbin/getpid.sh
+/sbin/updatepid.sh
+/sbin/wfa_dut
+/sbin/getpstats.sh

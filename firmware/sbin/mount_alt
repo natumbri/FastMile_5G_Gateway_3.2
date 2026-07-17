@@ -1,0 +1,70 @@
+#!/bin/bash
+. /lib/upgrade/bootctrl.sh
+. /lib/upgrade/platform.sh
+
+#nand
+#p1 - Partition name
+#p2 - Directory name
+mount_rootfs_for_5GReceiverHG1(){
+	local curr_slot=$(get_current_slot)
+	if [ "$curr_slot" = "a" ]; then
+		curr_slot="rootfs_b"
+	elif [ "$curr_slot" = "b" ]; then
+		curr_slot="rootfs_a"
+	else
+		echo "mount_rootfs_for_5GReceiverHG1:get slot info failed! Error current slot[$curr_slot]"
+		exit 1
+	fi
+	echo "mount_rootfs_for_5GReceiverHG1: alt_rootfs is [$curr_slot],path[$1]"
+	mkdir -p $1
+	ubiattach /dev/ubi_ctrl -p /dev/mtd/$curr_slot -d 31
+	ubiblock -c /dev/ubi31_0
+	mount -o ro -t squashfs /dev/ubiblock31_0 $1
+	exit $?
+}
+#emmc,find block by partition name
+find_mmc_part(){
+	for DEVNAME in /sys/block/mmcblk*/mmcblk*p*; do
+		PARTNAME=$(grep PARTNAME ${DEVNAME}/uevent | cut -f2 -d'=')
+		if [ "${PARTNAME}" = "$1" ]; then
+			echo "/dev/$(basename $DEVNAME)"
+			return 0
+		fi
+	done
+}
+
+#p1 - Directory name
+mount_rootfs_for_5GGWXOMNI(){
+	local curr_slot=$(get_current_slot)
+	if [ "$curr_slot" = "a" ]; then
+		curr_slot="rootfs_b"
+	elif [ "$curr_slot" = "b" ]; then
+		curr_slot="rootfs_a"
+	else
+		echo "mount_rootfs_for_5GGWXOMNI:get slot info failed! Error current slot[$curr_slot]"
+		exit 1
+	fi
+
+	local mmcblk=$(find_mmc_part $curr_slot)
+	if [ "R${mmcblk}" = "R" ]; then
+		echo "mount_rootfs_for_emmc:<< Not find mmcblk by partition[$1]"
+		exit 2
+	fi
+
+	echo "mount_rootfs_for_5GGWXOMNI: alt_rootfs partition[$curr_slot], mmcblk[$mmcblk], path[$1]"
+	mkdir -p $1
+	mount -t squashfs $mmcblk $1
+	exit $?
+}
+
+
+product=$(cat /etc/SWVersion | awk -F '_' 'NR==1 {print $1}')
+echo "mount_alt:product[$product]"
+if [ "R$product" = "R5GGW3-OMNI-1" ] || [ "R$product" = "R5GGW2-OMNI-2" ]; then
+	mount_rootfs_for_5GGWXOMNI $1
+elif [ "R$product" = "R5GReceiver-HG-1" ]; then
+	mount_rootfs_for_5GReceiverHG1 $1
+else
+	echo "not support product name[$product]"
+	exit 3
+fi

@@ -1,0 +1,5 @@
+/usr/bin/nvram_test
+/etc/init.d/1nvram_daemon
+/usr/bin/nvram_daemon
+/usr/lib/libnvram.so
+/usr/lib/libfile_op.so

@@ -1,0 +1,706 @@
+#!/bin/sh /etc/rc.common
+
+START=09
+STOP=01
+
+#. /lib/ipq806x.sh
+#. /lib/uboot-envtools.sh
+. /lib/functions.sh
+
+LOGFILE=/dev/kmsg
+
+fct_default_uboot_env() {
+        UBOOTENV_PART=$(cat /proc/mtd | grep APPSBLENV)
+        if [ "R${UBOOTENV_PART}" != "R" ];then
+          mtd_dev=$(echo $UBOOTENV_PART | awk '{print $1}' | sed 's/:$//')
+          mtd_size=0x$(echo $UBOOTENV_PART | awk '{print $2}')
+          mtd_erase=0x$(echo $UBOOTENV_PART | awk '{print $3}')
+          if [ "R${mtd_dev}" != "R" ];then
+            nor_flash=`find /sys/bus/spi/devices/*/mtd -name ${mtd_dev}`
+          fi
+        fi
+        if [ -z "$UBOOTENV_PART" ]; then
+                mtd_dev=$(echo $(find_mmc_part "0:APPSBLENV") | sed 's/^.\{5\}//')
+                if [ -n "$mtd_dev" ]; then
+                        EMMC_UBOOTENV_PART=$(cat /proc/partitions | grep $mtd_dev)
+                        #convert block to bytes
+                        emmc_uboot_env_size=`expr $(echo $EMMC_UBOOTENV_PART | awk '{print $3}') \* 1024`
+                        uboot_env_size=0x`printf "%x" $emmc_uboot_env_size`
+                fi
+                mtd_erase=""
+        elif [ -n "$nor_flash" ]; then
+                uboot_env_size=$mtd_size
+                sectors=$(( $uboot_env_size / $mtd_erase ))
+        else
+                # size is hardcoded to 0x40000 in u-boot
+                uboot_env_size=$mtd_size
+                sectors=$(( $uboot_env_size / $mtd_erase ))
+        fi
+
+        echo /dev/$mtd_dev 0x0 $uboot_env_size $mtd_erase $sectors
+}
+
+
+
+fct_change_sh(){
+	ln -sf /bin/bash /bin/sh
+}
+
+fct_mount_os_log_ram(){
+	mkdir -p /log/os
+	mount -t ramfs ram /log/os
+    chmod o-rx /log/os
+}
+
+fct_store_ramoops_log(){
+	ramoops_log_dir="/log/ramoops_log"
+	pstore_dir="/sys/fs/pstore"
+	record_num=20
+	mount -t pstore -o kmsg_bytes=4096 - /sys/fs/pstore
+	if [ $? -ne 0 ]; then
+		echo "mount /sys/fs/pstore failed, return"
+		return 1
+	fi
+	local back_end
+	[  -d "/sys/module/pstore/parameters" ] && back_end=$(cat /sys/module/pstore/parameters/backend)
+	if [ "$back_end" != "ramoops" ]; then
+		echo "ramoops is not set to the backend of pstore. exit!"
+		return 1
+	fi
+
+	[ ! -d $ramoops_log_dir ] && mkdir -p $ramoops_log_dir
+	
+	local count
+	count=$(find $pstore_dir -name "dmesg-ramoops*"  |wc -w)
+	echo "count=$count"
+	
+	if [ $count -eq 0 ]; then
+		echo "currently no ramoops record!"
+		return 1
+	fi
+	
+	if [ $count -gt $record_num ]; then
+		echo "Ramoops record nums beyond the max nums! "
+		return 1
+	fi
+	
+	local i
+	#for (( i=$(($record_num-1)); i>$(($record_num-1-$count)); i--))
+	#do
+		#echo "--$i--"
+    		#[ -f $ramoops_log_dir/dmesg-ramoops-$i ] && rm -rf $ramoops_log_dir/dmesg-ramoops-$i
+    	#done
+
+
+	i=$(($record_num-1))
+	while [ $i -gt $(($record_num-1-$count)) ]
+	do
+		[ -f $ramoops_log_dir/dmesg-ramoops-$i ] && rm -rf $ramoops_log_dir/dmesg-ramoops-$i
+		i=$(( $i - 1 ))
+	done
+
+	while  [ $i -ge 0 ]
+ 	do
+   		[ -f $ramoops_log_dir/dmesg-ramoops-$i ] && mv $ramoops_log_dir/dmesg-ramoops-$i $ramoops_log_dir/dmesg-ramoops-$(($i+$count)) 
+    		i=$(( $i - 1 ))
+  	done
+	
+	cp -rfp $pstore_dir/dmesg-ramoops* $ramoops_log_dir/.
+	
+	rm -rf $pstore_dir/*
+
+}
+
+fct_get_json()
+{
+  #P1: json file
+  #P2: object path
+  #P3: variable name
+  local value
+  value=$(cat $1|jq $2|sed 's/"//g')
+  if [ "R${value}" = "R" ]||[ "${value}" = "null" ];then
+    echo "Failure : Failed to get $2 from $1, exit!"
+    exit 1
+  fi
+  eval ${3}=${value}
+}
+
+fct_generate_rsyslog_config_file(){
+	cp -af /etc/rsyslog.conf.template  /etc/rsyslog.conf
+
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogOwnLowSeverityDirectory"  DIRECTORY
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogOwnLowSeverityFileSize"  SIZE
+	if [ "${DIRECTORY}" != "/log/os" ] || [ "${SIZE}" != "1000000" ];then
+		sed -in "s#^.*outchannel msg_rotation,.*\$#\$outchannel msg_rotation, $DIRECTORY\/lowSeverity, $SIZE,\/bin\/log_rotation_script $DIRECTORY\/lowSeverity#g"  /etc/rsyslog.conf
+	fi
+
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogOwnHighSeverityDirectory"  DIRECTORY
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogOwnHighSeverityFileSize"  SIZE
+	if [ "${DIRECTORY}" != "/log" ] || [ "${SIZE}" != "1000000" ];then
+		sed -in "s#^.*outchannel warn_rotation,.*\$#\$outchannel warn_rotation, $DIRECTORY\/highSeverity, $SIZE,\/bin\/log_rotation_script $DIRECTORY\/highSeverity#g"  /etc/rsyslog.conf
+	fi
+
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogExternalHighSeverityDirectory"  DIRECTORY
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogExternalHighSeverityFileSize"  SIZE
+	if [ "${DIRECTORY}" != "/log" ] || [ "${SIZE}" != "1000000" ];then
+		sed -in "s#^.*outchannel remote_warn_rotation,.*\$#\$outchannel remote_warn_rotation, $DIRECTORY\/remote_highSeverity, $SIZE,\/bin\/log_rotation_script $DIRECTORY\/remote_highSeverity#g"  /etc/rsyslog.conf
+	fi
+
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogExternalLowSeverityDirectory"  DIRECTORY
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogExternalLowSeverityFileSize"  SIZE
+	if [ "${DIRECTORY}" != "/log/os" ] || [ "${SIZE}" != "1000000" ];then
+		sed -in "s#^.*outchannel remote_msg_rotation,.*\$#\$outchannel remote_msg_rotation, $DIRECTORY\/remote_lowSeverity, $SIZE,\/bin\/log_rotation_script $DIRECTORY\/remote_lowSeverity#g"  /etc/rsyslog.conf
+	fi
+
+	fct_get_json /etc/hb/HB_Config.json ".DiagMgntParams.SysLogExternalTLSFileDirectory"  VALUE
+	if [ "${VALUE}" != "/etc" ];then
+		sed -in "s#DefaultNetstreamDriverCAFile.*\$#DefaultNetstreamDriverCAFile=\"$(DIRECTORY)\/ca.pem\"#g" /etc/rsyslog.conf
+		sed -in "s#DefaultNetstreamDriverCertFile.*\$#DefaultNetstreamDriverCertFile=\"$(DIRECTORY)\/cert.pem\"#g" /etc/rsyslog.conf
+		sed -in "s#DefaultNetstreamDriverKeyFile.*\$#DefaultNetstreamDriverKeyFile=\"$(DIRECTORY)\/key.pem\"#g" /etc/rsyslog.conf
+	fi
+}
+
+#This is for start up application
+fct_start_tasks(){
+        /etc/rc.d/S09rsyslogd start
+}
+
+#according partition's name, get number
+fct_get_mtd_num()
+{
+  #P1: partition name
+  #P2: mtd number
+  if [ "R${1}" = "R" ];then
+        echo "Parameter is empty,  so return"
+        exit 1
+  fi
+
+  local mtd_info
+  mtd_info=$(cat /proc/mtd  | grep -w "$1" | awk '{print $1}')
+  mtd_info=${mtd_info:3}
+  mtd_info=${mtd_info%*:}
+  #echo $mtd_info
+  if [ "R${mtd_info}" = "R" ]||[ "${mtd_info}" = "null" ];then
+    echo "Failure : Failed to get $1 from /proc/mtd!"
+  fi
+  eval ${2}=${mtd_info}
+}
+
+fct_mount_emmc(){
+	#p1 - Partition number
+	#p2 - Partition name
+	echo "Mount directory $2 begin"
+	mkdir -p /$2
+	fsck.ext4 -p /dev/mmcblk0p$1
+	if [ $? -ge 4 ];then
+		echo "Trying to recover"
+		fsck.ext4 -cy /dev/mmcblk0p$1
+		fsck.ext4 -p /dev/mmcblk0p$1
+		if [ $? -ge 4 ];then
+			echo "Formating crapped filesystem"
+			echo y | mkfs.ext4 -t ext4 -i 8193 -O 64bit,^has_journal /dev/mmcblk0p$1
+		fi
+	fi
+	tune2fs -O ^has_journal /dev/mmcblk0p$1
+	mount -t ext4 -o nodelalloc /dev/mmcblk0p$1 /$2
+	if [ $? -ne 0 ];then
+		echo "Should not be here! Try to recover again"
+		echo y | mkfs.ext4 -t ext4 -i 8193 -O 64bit,^has_journal /dev/mmcblk0p$1
+		tune2fs -O ^has_journal /dev/mmcblk0p$1
+		mount -t ext4 -o nodelalloc /dev/mmcblk0p$1 /$2
+	fi
+	[ -d /$2/lost+found ] &&  [ -e /$2/lost+found/* ] && rm -rf /$2/lost+found/*
+	echo "Mount directory $2 end"
+}
+
+fct_mount_ubi(){
+	#p1 - Partition number
+	#p2 - Partition name
+	echo "Mount directory $2 begin"
+	mkdir -p /$2
+	ubiattach /dev/ubi_ctrl -m $1 -d $1
+	if [ $? -ne 0 ];then
+		echo "Not fomarted yet?"
+		ubiformat /dev/mtd$1 -y
+		ubiattach /dev/ubi_ctrl -m $1 -d $1
+		ubimkvol /dev/ubi$1 -N $2 -m -t dynamic
+		ubinfo -a /dev/ubi$1
+	fi
+	mount -t ubifs ubi$1:$2 /$2
+	if [ $? -ne 0 ];then
+		echo "Should not be here! Try to recover again"
+		ubidetach -m $1 /dev/ubi_ctrl
+		ubiformat /dev/mtd$1 -y
+		ubiattach /dev/ubi_ctrl -m $1 -d $1
+		ubimkvol /dev/ubi$1 -N $2 -m -t dynamic
+		ubinfo -a /dev/ubi$1
+		mount -t ubifs ubi$1:$2 /$2
+	fi
+	echo "Mount directory $2 end"
+}
+
+# $1 - the checking directory
+# Exclude txt, id_rsa, wps_config and empty files
+fct_check_uci(){
+	if [ -d $1 ]; then
+		for CONF in $1/*
+		do
+			if [ ${CONF: -4} != ".txt" ] && [ ${CONF##*/} != "id_rsa" ] && [ ${CONF##*/} != "wps_config" ]; then
+				ret=$(md5sum $CONF | awk '{print $1}')
+				if [ "$ret" == "d41d8cd98f00b204e9800998ecf8427e" ]; then
+					echo "Empty $CONF found !"
+					return 1
+				fi
+
+				uci show $CONF > /dev/null 2>&1
+				if [ $? -ne 0 ]; then
+					echo "Corrupted UCI found $CONF !"
+					return 1
+				fi
+			fi
+		done
+	else
+		echo "Checking wrong directory"
+		return 1
+	fi
+}
+
+fct_uci_recover(){
+	if [ -L /etc/config ]; then
+		# Softlink OK, Source OK
+		if fct_check_uci /etc/config; then
+			rm -rf /user_data/remount
+			cp -rf /configs/remount /user_data/
+			echo "Backup UCI configuration files done"
+		else
+			# Softlink OK, Source NOK, Backup OK
+			if fct_check_uci /user_data/remount; then
+				rm -rf /configs/remount
+				cp -rf /user_data/remount /configs/
+				echo "Restoring UCI configuration files"
+			fi
+		fi
+	fi
+}
+
+fct_uci_recover_mtd(){
+	if [ -L /etc/config ]; then
+		# Softlink OK, Source OK
+		if fct_check_uci /etc/config; then
+			rm -rf /swr/remount
+			cp -rf /configs/remount /swr/
+			echo "Backup UCI configuration files done"
+		else
+			# Softlink OK, Source NOK, Backup OK
+			if fct_check_uci /swr/remount; then
+				rm -rf /configs/remount
+				cp -rf /swr/remount /configs/
+				echo "Restoring UCI configuration files"
+			fi
+		fi
+	fi
+}
+
+fct_check_json()
+{
+  #P1: Target file
+  #P2: Original file in image
+  if [ ! -f $1 ];then
+    echo "Info: $1 is missing, copy $2 to $1 !"
+    cp $2 $1
+    return 0
+  fi
+  cat $1 |jq . &>/dev/null
+  if [ $? -ne 0 ];then
+    echo "Info: $1 is corrupted, copy $2 to $1 !"
+    cp $2 $1
+  fi
+  ret=$(md5sum $1 | awk '{print $1}')
+  if [ "$ret" == "d41d8cd98f00b204e9800998ecf8427e" ]; then
+    echo "Info: $1 is empty, copy $2 to $1 !"
+    cp $2 $1
+  fi
+}
+
+fct_directories_mount(){
+	fct_uci_recover_mtd
+	fct_check_json /etc/hb/HB_Config.json /rom/etc/hb/HB_Config.json
+}
+
+fct_mount_ssd(){
+    mkdir -p /mnt/filesharing
+    mkdir -p /mnt/filesharing/ssd
+    echo "start mount ssd"
+    string=$(dmesg | grep "Attached SCSI disk")
+    echo $string 
+    substr=`expr "$string" : '.*\[\(.*\)\]'`
+    echo $substr
+    devstr="/dev/"$substr""
+    echo $devstr
+    devsizestr="/sys/block/"$substr"/size"
+    echo $devsizestr
+    if [ -b $devstr ]; then
+        echo "test 1"
+        var_zero=0
+        var_size=$(cat $devsizestr)
+        echo $var_size
+        if [ $var_zero == $var_size ];then
+	    mount -t tmpfs -o size=1M tmpfs /mnt/filesharing/ssd
+        else
+	    mount -t ext4 $devstr /mnt/filesharing/ssd
+	    if [ ! -d "/mnt/filesharing/ssd/lost+found/" ]; then
+	        echo "mke2fs ssd"
+	        mke2fs -F $devstr
+	        mount -t ext4 $devstr /mnt/filesharing/ssd
+	    fi
+        fi
+    else
+	mount -t tmpfs -o size=1M tmpfs /mnt/filesharing/ssd
+    fi
+    echo "mount ssd end"
+}
+
+fct_get_json_list()
+{
+  #P1: config file
+  #P2: path of array
+  #P3 (option): key in array element
+       local nbr i
+       nbr=$(cat $1 |jq ''$2'|length')
+       if [ "R$nbr" != "R" ] && [ "$nbr" != "null" ];then
+         i=0
+         while [ $i -lt $nbr ]
+         do
+           if [ $# -eq 3 ];then
+             cat $1 |jq ''$2'['$i'].'$3''|sed 's/"//g'
+           else
+             cat $1 |jq ''$2'['$i']'|sed 's/"//g'
+           fi
+           i=$(( $i + 1))
+         done
+       fi
+}
+
+fct_rm_check_file()
+{
+	FILE=$1
+
+	rm -rf $FILE
+	if [ -e ${FILE} ]; then
+		echo -e "\033[31m[FCT warning:] ${FILE} not deleted.\033[0m"
+	fi
+}
+
+fct_handle_default_factory_reset()
+{
+	file_list=$(/sbin/json.sh < /etc/hb/HB_Config.json)
+	for file in $file_list;
+	do
+		echo "<1>Deleting - "$file
+		fct_rm_check_file $file
+	done
+}
+
+fct_handle_opid_update()
+{
+    #Delete files in DeleteList excluding the ones in PreserveFileListOfOPIDUpdate
+   local CONFIG list preservelist i j  found
+    CONFIG=/etc/hb/HB_Config.json
+    list=$(fct_get_json_list  ${CONFIG} ".FactoryResetParams.DeleteList" )
+    preservelist=$(fct_get_json_list  ${CONFIG} ".FactoryResetParams.PreserveFileListOfOPIDUpdate" )
+    
+    for i in $list
+    do
+      found=0
+      for j in ${preservelist}
+      do
+        if [ "$i" = "$j" ];then
+            found=1
+            break
+        fi
+      done
+      if [ $found -eq 0 ];then
+        echo "<1>Deleting - "$i
+        fct_rm_check_file $i
+      fi
+    done
+}
+
+fct_handle_deep_factory_reset()
+{
+    #Delete files in DeleteList & AddOnDeleteFileListOfDeepFactoryReset
+    local CONFIG list i
+    CONFIG=/etc/hb/HB_Config.json
+    list=$(fct_get_json_list  ${CONFIG} ".FactoryResetParams.DeleteList" )
+    for i in $list
+    do
+        echo "<1>Deleting - "$i
+        fct_rm_check_file $i
+    done
+
+    list=$(fct_get_json_list  ${CONFIG} ".FactoryResetParams.AddOnDeleteFileListOfDeepFactoryReset" )
+    for i in $list
+    do
+        echo "<1>Deleting - "$i
+        fct_rm_check_file $i
+    done
+}
+
+fct_handle_fct_rst()
+{
+	echo "<1>Factory reset handling begin"
+
+#	fw_printenv factory_reset_flag > /dev/null
+#	if [ $? -ne 0 ]; then
+#		fw_setenv factory_reset_flag 0
+#	fi
+
+	RESET_FLAG=$(fw_printenv -n factory_reset_flag 2>/dev/null)
+	if [ "$RESET_FLAG" = "1" ]; then
+		#Default factory reset
+		echo "Default factory reset start..."
+		fct_handle_default_factory_reset
+	elif [ "$RESET_FLAG" = "2" ]; then
+		#Light factory reset(level 2 factory reset)
+		echo "Light factory reset start..."
+		fct_handle_opid_update
+	elif [ "$RESET_FLAG" = "3" ]; then
+		#Deep factory reset
+		echo "Deep factory reset start..."
+		fct_handle_deep_factory_reset
+	fi
+
+	if [ "$RESET_FLAG" != "0" ]; then
+		fw_setenv factory_reset_flag 0
+	fi
+
+	echo "<1>Factory reset handling end"
+}
+
+fct_handle_clean_overlay()
+{
+	RESET_FLAG=$(fw_printenv -n factory_reset_flag 2>/dev/null)
+	if [ "${RESET_FLAG}" = "1" ] || [ "${RESET_FLAG}" = "2" ] || [ "${RESET_FLAG}" = "3" ]; then
+		echo "-----------------overlay clean start-----------------" > /dev/console
+		#Due to overlayfs mount on ram, so mark this
+		#/sbin/jffs2reset -y
+		echo "-----------------overlay clean done------------------" > /dev/console
+		sync
+		sync
+		sync
+	fi
+}
+
+fct_time_restore()
+{
+	current_date=`date -u -Iseconds`
+	YY=${current_date:0:4}
+	MM=${current_date:5:2}
+	DD=${current_date:8:2}
+	hh=${current_date:11:2}
+	mm=${current_date:14:2}
+	ss=${current_date:17:2}
+	current_date=${YY}${MM}${DD}${hh}${mm}${ss}
+
+	echo ${current_date}
+	echo ${current_date} > /configs/date.rec
+
+	# 2018-08-29T17:20:35+0000
+	if [ -f "/configs/date.conf" ]; then
+		last_date=$(cat /configs/date.conf)
+		YY=${last_date:0:4}
+		MM=${last_date:5:2}
+		DD=${last_date:8:2}
+		hh=${last_date:11:2}
+		mm=${last_date:14:2}
+		ss=${last_date:17:2}
+		last_date=${YY}${MM}${DD}${hh}${mm}${ss}
+		last_date_verify=${YY}"-"${MM}"-"${DD}" "${hh}":"${mm}":"${ss}
+		date -d "$last_date_verify" >/dev/null 2>&1
+		if [ $? -ne 0 ]; then
+			echo "Invalid date.conf"
+			last_date=0
+		fi
+	else
+		echo "No date.conf found"
+		last_date=0
+	fi
+
+	echo ${last_date}
+	echo ${last_date} >> /configs/date.rec
+
+	if test -e /etc/buildinfo
+	then
+		TIMESTAMP=$(cat /etc/buildinfo | grep BUILDSTAMP | awk -F= '{print $2}')
+		YY=${TIMESTAMP:0:4}
+		MM=${TIMESTAMP:4:2}
+		DD=${TIMESTAMP:6:2}
+		hh=${TIMESTAMP:8:2}
+		mm=${TIMESTAMP:10:2}
+		ss=${TIMESTAMP:12:2}
+		TIMESTAMP=${YY}${MM}${DD}${hh}${mm}${ss}
+	else
+		TIMESTAMP=0
+	fi
+
+	echo ${TIMESTAMP}
+	echo ${TIMESTAMP} >> /configs/date.rec
+
+	# compare with last_date current_date and TIMESTAMP
+	if [ ${TIMESTAMP} -ge ${last_date} ] && [ ${TIMESTAMP} -ge ${current_date} ]
+	then
+		final_date=${TIMESTAMP}
+	elif [ ${last_date} -ge ${TIMESTAMP} ] &&  [ ${last_date} -ge ${current_date} ]
+	then
+		final_date=${last_date}
+	elif [ ${current_date} -ge ${TIMESTAMP} ] && [ ${current_date} -ge ${last_date} ]
+	then
+		final_date=${current_date}
+	else
+		final_date=0
+		echo "wrong date"
+		echo "wrong date" >> /configs/date.rec
+	fi
+
+	echo ${final_date}
+	echo ${final_date} >> /configs/date.rec
+
+	if [ ${final_date} -gt 0 ]; then
+		# format the timestamp as date expects it (2m2d2H2M4Y.2S)
+		TS_YR=${final_date%??????????}
+		TS_SEC=${final_date#????????????}
+		TS_FIRST12=${final_date%??}
+		TS_MIDDLE8=${TS_FIRST12#????}
+		date -u ${TS_MIDDLE8}${TS_YR}.${TS_SEC}
+	fi
+}
+
+fct_record_partition_and_uptime()
+{
+  #Record the running partition & uptime when linux shutdown occurs
+  partitionaddr=$(cat /proc/cmdline | grep -E "bootslot=([^ ]+)" -o | awk -F '=' '{print $2}')
+  if [ "${partitionaddr}" = "a" ];then
+        if [ ! -f /tmp/request_reboot ];then
+            partition=1
+        else
+            partition=2
+        fi
+  elif  [ "${partitionaddr}" = "b" ];then
+        if [ ! -f /tmp/request_reboot ];then
+            partition=2
+        else
+            partition=1
+        fi
+  else
+    echo  "Failure: Wrong Partition Address - ${partitionaddr}"
+    return 1
+  fi
+
+  (echo -n "${partition}:" && cat /proc/uptime|awk  '{print $1}') >>/configs/uptime
+  tail -n 20 /configs/uptime >/tmp/uptime$$
+  mv /tmp/uptime$$ /configs/uptime
+}
+
+fct_clean_uci_ltewan_config()
+{
+	uci delete network.ltewan
+	uci delete network.ltewanOAM
+	uci delete network.ltewanIPTV
+
+	for i in $(seq 1 2)
+	do
+		uci delete network.EthWanItf_$i
+	done
+
+	uci commit network
+}
+
+fct_directory_link()
+{
+	ln -sf /data  /log
+        Product="$(ri_host get Product)"
+        if [ "$Product" == "Product: 5GGW3-OMNI-1" ] || [ "$Product" == "Product: 5GGW2-OMNI-2" ]
+        then
+               ln -sf /data /user_data
+        fi
+}
+
+fct_produce_mesh_config()
+{
+	[ -f /tmp/sysinfo/board_name ] && {
+		board_name=$(cat /sys/firmware/devicetree/base/model | awk '{print $2}')
+	}
+	case "$board_name" in
+		evb6890v1_64_cpe)
+			echo -e "{\n\"imagedownload\":false\n}" > /configs/nwf-ota-cfg.json
+			;;
+		*) ;;
+	esac
+}
+fct_disable_printk_devkmsg()
+{
+	if [ "R${1}" = "Rratelimit" ];then
+		echo on > /proc/sys/kernel/printk_devkmsg
+		echo "fct_save_disable_printk_devkmsg:original printk_devkmsg[$1], set it into [$(cat /proc/sys/kernel/printk_devkmsg)]"
+	fi
+}
+fct_restore_printk_devkmsg()
+{
+	if [ "R${1}" = "Rratelimit" ];then
+		echo $1 > /proc/sys/kernel/printk_devkmsg
+		echo "fct_restore_printk_devkmsg:original printk_devkmsg[$1], restore it [$(cat /proc/sys/kernel/printk_devkmsg)]"
+	fi
+}
+start() {
+	exec 1>>${LOGFILE} 2>&1
+	local devkmsg_log=$(cat /proc/sys/kernel/printk_devkmsg)
+	fct_disable_printk_devkmsg $devkmsg_log
+	check_clear_swm_env 1
+	fct_restore_printk_devkmsg $devkmsg_log
+
+	fct_directories_mount
+	fct_directory_link
+	ri_host checkintegrity
+#	fct_mount_ssd
+
+	if [ -e /configs/platform_test.sh ];then 
+		sh /configs/platform_test.sh
+	fi
+	is_kernel_crash=$(cat /proc/pl_lk |  grep -c "kedump: found content in expdb")
+	if [[ $is_kernel_crash -gt 0 ]];then
+		touch /tmp/crash_dump_log
+	fi
+
+#	if [ -f "/bin/cert.sh" ]; then
+#		/bin/cert.sh CheckCert
+#	fi
+
+#	GENERATED_ENV=0
+#	if [ ! -f /etc/fw_env.config ];then
+#	  fct_default_uboot_env >/etc/fw_env.config
+#	  GENERATED_ENV=1
+#	fi
+	[ -x  /bin/init.sh ] &&  /bin/init.sh
+	fct_handle_fct_rst
+	[ -x  /bin/remount.sh ] &&  /bin/remount.sh
+	fct_clean_uci_ltewan_config
+	fct_time_restore
+#	fct_store_ramoops_log
+	fct_mount_os_log_ram
+	fct_generate_rsyslog_config_file
+	fct_start_tasks
+	fct_produce_mesh_config
+	chmod 600 /dev/sw_key_handle_dev
+# WR for PCIe not being able to up when SDX55 is too late
+#	fw_setenv bootdelay 1
+#	[ $GENERATED_ENV -eq 1 ] && rm -rf /etc/fw_env.config
+	mtk_qa.sh &
+}
+
+stop() {
+	date -u -Iseconds > /configs/date.conf
+	#Disalbe PCIe rescan before reboot system
+	#echo 0 > /sys/bus/pci/enable_enumerate
+	fct_record_partition_and_uptime
+	fct_handle_clean_overlay
+}

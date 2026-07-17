@@ -1,0 +1,11 @@
+Package: kmod-ipt-raw
+Version: 5.4.179-1
+Depends: kernel (=5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core
+Source: package/kernel/linux
+SourceName: kmod-ipt-raw
+License: GPL-2.0
+Section: kernel
+SourceDateEpoch: 1651899105
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 2164
+Description:  Netfilter IPv4 raw table support

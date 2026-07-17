@@ -1,0 +1,13 @@
+Package: libcap
+Version: 2.43-1
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/libs/libcap
+SourceName: libcap
+License: GPL-2.0-only
+LicenseFiles: License
+Section: libs
+SourceDateEpoch: 1649813324
+Maintainer: Paul Wassi <p.wassi@gmx.at>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 14715
+Description:  Linux capabilities library library

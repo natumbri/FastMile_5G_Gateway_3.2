@@ -1,0 +1,12 @@
+Package: terminfo
+Version: 6.2-3
+Depends: libc
+Source: package/libs/ncurses
+SourceName: terminfo
+License: MIT
+LicenseFiles: README
+Section: libs
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 7231
+Description:  Terminal Info Database (ncurses)

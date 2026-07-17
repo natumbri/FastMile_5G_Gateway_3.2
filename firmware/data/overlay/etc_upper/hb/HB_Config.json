@@ -1,0 +1,1265 @@
+{
+  "SysParams": {
+    "AllInOne": true,
+    "WiFiAvailable": true,
+    "SeparatedPlane": true,
+    "ControllerCPInterface": "lo",
+    "ModemCPInterface": "lo",
+    "DefaultAPNInterface": "rmnet_data0",
+    "AutoSetSerialCPInterface": false,
+    "CheckCPInterfaceOnBoot": false,
+    "MaintenanceActionAckTimer": 5,
+    "DeviceCA": "/tmp/rootca.pem",
+    "MQTTListeningIPAddress": "127.0.0.1",
+    "MQTTListeningIPVersion": 4,
+    "MQTTListeningProtocol": "TCP",
+    "MQTTListeningPort": 1883,
+    "MixedApplicationTrace": false,
+    "CentralizedApplicationTrace": false,
+    "ModemDomainName": "LocalModem",
+    "DBUSListeningPort": 5001,
+    "QRCodeFile": "/configs/factory/qr.png",
+    "FirstUseDateFile": "/configs/FirstUseDate",
+    "5GSACapabilityEnabled": true,
+    "5GNSACapabilityEnabled": true,
+    "ThreadStackSize": 500000,
+    "EnablePeriodicPingForKPICollection": false,
+    "KeepLanHostHistory": false,
+    "DefaultBridgeName": "br-lan",
+    "WebAccessFromWANCapability": true,
+    "DisplayQRCodeTimeAfterFactoryReset": 300,
+    "FlashSizeForLXCContainer": 10,
+    "RemountTargetDirectory": "/configs/remountfile",
+    "RemountFileList": [
+      "/lib/wifi/wifi_nss_olcfg",
+      "/lib/wifi/wifi_nss_olnum",
+      "/lib/wifi/wifi_nss_hk_olnum",
+      "/lib/wifi/wifi_nss_override"
+    ],
+    "RemountDirectoryExcludeFileList": [
+      "/etc/config/dhcp",
+      "/etc/config/docker",
+      "/etc/config/wireless",
+      "/etc/config/hyd",
+      "/etc/config/lbd",
+      "/etc/config/repacd",
+      "/etc/config/wsplcd",
+      "/etc/config/rpcd"
+    ],
+    "RemountDirectoryList": [
+      {
+        "SourceDirectory": "/etc/config",
+        "OldSourceDirectory": "/configs/remount",
+        "TargetDirectory": "/configs/uci",
+        "ExcludeFileList": [
+          "/etc/config/docker"
+        ]
+      }
+    ],
+    "DefaultOPID": "FWAG",
+    "InitFirewallRequired": true,
+    "DataMigration": {
+      "RunTranslationTool": false,
+      "SourceConfigurationFile": "/rom/etc/hb/DataMigration.json",
+      "TargetConfigurationFile": "/configs/DataMigration.json",
+      "SourceLibraryVersionFile": "/rom/etc/dmlib.version",
+      "SourceLibrary": "/rom/usr/lib/libdm.so",
+      "RunningLibrary": "/usr/lib/libdm.so",
+      "TargetLibraryPath": "/configs/lib64"
+    },
+    "PCDKillProcessListOnStop": [
+      "pcd",
+      "svlogd",
+      "syseventd_fork_helper",
+      "diag_mdlog",
+      "pcFilterd",
+      "parentCtld",
+      "tr_agent",
+      "dockerd",
+      "websocket",
+      "nwsl",
+      "lsyncd",
+      "swmgnt",
+      "cfgmgr",
+      "voip",
+      "ve_vtsp_main"
+    ],
+    "PCDDeleteFileListOnStop": [
+      "/tmp/tr_pid",
+      "/tmp/tr_socket",
+      "/tmp/pcd_except",
+      "/tmp/pcd-server.ctl",
+      "/var/tmp/pcd-server.ctl",
+      "/tmp/rgwd_pid",
+      "/tmp/parentalCtl_pid",
+      "/tmp/cfgmgr_longsocket",
+      "/tmp/cfgmgr_socket",
+      "/tmp/prepare_done",
+      "/tmp/hung_program",
+      "/tmp/*_Socket",
+      "/tmp/BOOTEvent"
+    ],
+    "WiFiCalibrationFileList": [
+      "e2p-2g",
+      "e2p-5g"
+    ]
+  },
+  "StatParams": {
+    "MaxCellularStateChangeWaitTimer": 15,
+    "PreActions": [
+      {
+        "DataPath": "Device.Cellular.Interface.1.X_ALU-COM_Attached5GCellStat.",
+        "PreAction": "TriggerPingService"
+      }
+    ],
+    "PostActions": [
+      {
+        "DataPath": "Device.Cellular.Interface.1.X_ALU-COM_Attached5GCellStat.",
+        "PreAction": "StopPingService"
+      }
+    ]
+  },
+  "CPParams": {
+    "CPLoopbackInterface": "lo",
+    "ControllerLoopbackIP": "127.0.0.1",
+    "ControllerLoopbackIPNetmask": "255.255.255.0",
+    "ControllerLoopbackIPVersion": 4,
+    "ControllerSSHFSPort": 22,
+    "ModemLoopbackIP": "127.0.0.1",
+    "ModemLoopbackIPNetmask": "255.255.255.0",
+    "ModemLoopbackIPVersion": 4,
+    "ModemSSHFSPort": 22
+  },
+  "FirewallParams": {
+    "ExtenderCRPort": 7547
+  },
+  "FactoryResetParams": {
+    "DisableRIOPIDRecoveryFileList": [
+      "/configs/flag_operatorlock"
+    ],
+    "DeleteList": [
+      "/configs/config_encryption.cfg",
+      "/configs/config_encryption.cfg.bak",
+      "/configs/etc",
+      "/configs/cellularAgentConfig.json",
+      "/configs/easymesh",
+      "/configs/map_role",
+      "/configs/remount",
+      "/configs/uci*",
+      "/configs/remountfile",
+      "/container/docker/bin",
+      "/container/docker/log",
+      "/container/docker/cfg",
+      "/container/image/current",
+      "/container/docker/var/lib",
+      "/configs/onboarded_flag",
+      "/configs/powersaving_flag",
+      "/configs/onboardingflag",
+      "/log/app_nor_acc_fail_login_cnt",
+      "/configs/reset_counter",
+      "/configs/lcd.conf",
+      "/log/os/local7*",
+      "/configs/uptime",
+      "/configs/tmp_uptime",
+      "/log/history/*.log",
+      "/configs/DataMigration.json",
+      "/configs/lib32",
+      "/configs/lib64",
+      "/configs/HB_Config.json",
+      "/configs/download/extsecurity.fo",
+      "/container/kube",
+      "/configs/tr181.db",
+      "/configs/value_changed_para_via_boot.json",
+      "/configs/force_act_back.conf",
+      "/configs/nonpersistant/*"
+    ],
+    "PreserveFileListOfOPIDUpdate": [],
+    "AddOnDeleteFileListOfDeepFactoryReset": [
+      "/configs/precfg_remote_encryption.xml",
+      "/configs/download/plmnmappingtable.fo",
+      "/configs/flag_operatorlock",
+      "/configs/download/*",
+      "/configs/init.conf"
+    ],
+    "DeepFactoryResetEnvList": [
+      "PartitionGroupAImageVersion",
+      "PartitionGroupBImageVersion",
+      "SWMState",
+      "DownloadImage",
+      "DownloadImagePartition",
+      "DownloadImageModemPartition",
+      "DownloadImageState",
+      "ForceUpgradeModemImage",
+      "TR069Ack",
+      "SWMFailureCause",
+      "CheckingFirmwareVersionInServer",
+      "LatestFirmwareVersionInServer",
+      "DelayActivation",
+      "ActivationInAssignedTimeSlot",
+      "OTATrigger",
+      "ActivateNewLicenseFile",
+      "CleanFlag",
+      "LastUpdateFWTime",
+      "Commandkey",
+      "StartTime",
+      "TriggerByRebootRPC",
+      "LastState",
+      "PartitionGroupAModemImageVersion",
+      "PartitionGroupBModemImageVersion",
+      "SWMAgentState",
+      "OngoingOperation",
+      "ModemSDKVersion"
+    ],
+    "DeepFactoryResetModemEnvList": [
+      "PartitionGroupAModemImageVersion",
+      "PartitionGroupBModemImageVersion",
+      "SWMAgentState",
+      "OngoingOperation",
+      "ModemSDKVersion",
+      "CleanFlag"
+    ]
+  },
+  "CertParams": {
+    "DecryptWebKey": true,
+    "DecryptTool": "/usr/bin/LighttpdMgr",
+    "EncryptedWebKey": "/configs/download/key.pem",
+    "DecryptedWebKey": "/tmp/key.pem",
+    "UnencryptedWebKey": "/configs/download/webkey.pem",
+    "WebCert": "/configs/download/cert.pem",
+    "DeviceIntermediateCACertFileList": {
+      "SourceFileNameTemplate": "/rom/etc/cert/deviceintermediateCA.pem",
+      "DestPath": "/configs/download",
+      "DestDeviceFile": "cert.pem",
+      "DestDeviceChainFile": "certchain.pem"
+    },
+    "InitCertFileList": [
+      {
+        "DestFile": "/configs/download/xmppserverCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/xmppserverCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/webdhparam.pem",
+        "DefaultSourceFile": "/rom/etc/cert/webdhparam.pem",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/webdhparam.pem"
+      },
+      {
+        "DestFile": "/configs/download/webca.pem",
+        "DefaultSourceFile": "/rom/etc/cert/webca.pem",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/webca.pem"
+      },
+      {
+        "DestFile": "/configs/download/webcert.pem",
+        "DefaultSourceFile": "/rom/etc/cert/webcert.pem",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/webcert.pem"
+      },
+      {
+        "DestFile": "/configs/download/webkey.pem",
+        "DefaultSourceFile": "/rom/etc/cert/webkey.pem",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/webkey.pem"
+      },
+      {
+        "DestFile": "/configs/download/hie_cacert.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": false,
+        "SourceFile": "/rom/etc/cert/hie_cacert.pem"
+      },
+      {
+        "DestFile": "/configs/download/acsCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/acsCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/swserverCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/swserverCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/logserverCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/logserverCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/suplCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/suplCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/esimserverCA.pem",
+        "DefaultSourceFile": "/rom/etc/cert/esimserverCA.pem",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/esimserverCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/deviceCA.pem",
+        "DefaultSourceFile": "/rom/etc/cert/deviceCA.pem",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/deviceCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/cert.pem",
+        "DefaultSourceFile": "/configs/factory/cert.pem",
+        "OperatorUnique": true,
+        "SourceFile": "/configs/cert/cert.pem"
+      },
+      {
+        "DestFile": "/configs/download/key.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": false,
+        "SourceFile": "/configs/factory/key.pem"
+      },
+      {
+        "DestFile": "/configs/download/containerserverCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/containerserverCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/bulkdataserverCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": true,
+        "SourceFile": "/rom/etc/cert/bulkdataserverCA.pem"
+      },
+      {
+        "DestFile": "/configs/download/otaserverCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": false,
+        "SourceFile": "/rom/etc/cert/hie_cacert.pem"
+      },
+      {
+        "DestFile": "/configs/download/otafileserverCA.pem",
+        "DefaultSourceFile": "",
+        "OperatorUnique": false,
+        "SourceFile": "/rom/etc/cert/hie_cacert.pem"
+      }
+    ]
+  },
+  "CtrlDeviceMgrParams": {
+    "LoadLibraryList": [
+      "/usr/lib/libledmgr.so",
+      "/usr/lib/libbuttonmgr.so"
+    ]
+  },
+  "DeviceMgrParams": {
+    "LoadLibraryList": [],
+    "LCDMgrParams": {
+      "AlwaysShowLTESignal": false,
+      "BacklightAlwaysOn": false,
+      "DefaultBacklightBrightness": 90,
+      "DCIdleTimer": 30,
+      "UPSIdleTimer": 15,
+      "BatteryIdleTimer": 10,
+      "DisplaySignalStrengthValue": false,
+      "DisplayNotificationTime": 5,
+      "FilterEmergencyTextByLanguage": false,
+      "4GBaseSignalStrength": 155,
+      "5GBaseSignalStrength": 155,
+      "MinimumStartAnimationTimer": 5,
+      "4GDLTopRate": 1080,
+      "4GDLBottomRate": 60,
+      "4GULTopRate": 200,
+      "4GULBottomRate": 60,
+      "5GDLTopRate": 2160,
+      "5GDLBottomRate": 60,
+      "5GULTopRate": 500,
+      "5GULBottomRate": 60,
+      "NotificationQueueLength": 100,
+      "LCDLanguageSet": 0,
+      "OperatorQRCodeFile": "/swr/qr/operatorqr.png",
+      "DeviceQRCodeFile": "/configs/factory/qr1.png",
+      "HelpScreenPicture": "/swr/qr/help.png",
+      "CombineLowSingalStrengthBars": false,
+      "RestoreReadingSMS": true,
+      "WaitForAntMgrPreCheckTimer": 5,
+      "WaitForAntennaSweepingCompleteTimer": 180,
+      "UserAcknowledgeNotificationList": [
+        7,
+        8,
+        14,
+        15,
+        19,
+        20,
+        21,
+        22,
+        31,
+        32,
+        34
+      ],
+      "DropNotificationList": [
+        {
+          "NotifiationID": 3,
+          "NotifiationName": "New device joined"
+        },
+        {
+          "NotifiationID": 16,
+          "NotifiationName": "BT On"
+        },
+        {
+          "NotifiationID": 17,
+          "NotifiationName": "BT Off"
+        }
+      ],
+      "LogicScreenConfig": [
+        {
+          "LogicScreenID": 2,
+          "Content": "MixedSignalStrength"
+        },
+        {
+          "LogicScreenID": 3,
+          "Content": "ConnectedDevices"
+        },
+        {
+          "LogicScreenID": 4,
+          "Content": "InternalBattery"
+        },
+        {
+          "LogicScreenID": 5,
+          "Content": "Alarm"
+        },
+        {
+          "LogicScreenID": 6,
+          "Content": "Settings"
+        },
+        {
+          "LogicScreenID": 7,
+          "Content": "ThirdParty"
+        },
+        {
+          "LogicScreenID": 8,
+          "Content": "SMS"
+        }
+      ]
+    },
+    "PowerMgrParams": {
+      "UPSMonitorInterval": 60,
+      "BattMonitorInterval": 60,
+      "ToDMonitorInterval": 60,
+      "MaintActAckWaiting": 3,
+      "PreChargeCurrent": 450,
+      "LowPowerThreshold": 20,
+      "LowPowerClearThreshold": 25,
+      "FastChargeCurrent": 2500,
+      "InputCurrentLimit": 200,
+      "FloatVoltage": 4190,
+      "PowerStateMonitorPeriod": 30,
+      "PowerOffMainChipDelayOnUPSBattery": 180,
+      "DelayPowerSavingActionTimer": 30
+    },
+    "AntMgrParams": {
+      "AntennaSwitchingMethod": "None",
+      "AntennaController": "AntennaAgent",
+      "AntennaSweepingAtReboot": false,
+      "AntennaSweepingAtFactoryReset": true,
+      "TotalAntennaGroups": 3,
+      "AntennaPerGroup": 2,
+      "AntennaGroupsForMIMO": 2,
+      "PeriodicAbsoluteTimerList": [
+        {
+          "Hour": 2,
+          "Minute": 0,
+          "Second": 0
+        },
+        {
+          "Hour": 8,
+          "Minute": 0,
+          "Second": 0
+        }
+      ],
+      "MinAntennaGroupsForConnection": 2,
+      "KpiInitialDelay": 1000,
+      "KpiMaxAttempts": 10,
+      "KpiIntervalWaitFor5G": 1000,
+      "KpiIntervalGetData": 3000,
+      "KpiNumSamples": 1,
+      "WANThroughputThresholdOf5GIdleMode": 1
+    },
+    "LEDMgrParams": {
+      "PysicalLEDNumber": 0
+    },
+    "ButtonMgrParams": {
+      "ButtonConfig": [
+        {
+          "ButtonIndex": 3,
+          "ButtonPressDuration": 0,
+          "ButtonHandler": "ForceCellMeasurement"
+        }
+      ]
+    },
+    "FanMgrParams": {
+      "FanNumber": 1,
+      "FanList": [
+        {
+          "FanType": 2,
+          "FanRotationLevels": 2,
+          "EnterFanLevelTemperatureList": [
+            70,
+            85
+          ],
+          "LeaveFanLevelTemperatureList": [
+            65,
+            80
+          ],
+          "MinFanPWM": 40,
+          "MaxFanPWM": 90,
+          "GetFanSpeedIntervalAfterSetAction": 5,
+          "TolorrenceBetweenGetAndSetFanSpeedAction": 25
+        }
+      ]
+    }
+  },
+  "InitMgrParams": {
+    "DefaultPreConfig": "/etc/preconfiguration_global.xml",
+    "DownloadPreConfig": "/configs/precfg_remote_encryption.xml",
+    "SysConfigDB": "/configs/config_encryption.cfg",
+    "LDFDecompressDirectory": "/tmp/InitMgr",
+    "BoeingServerFileDecompressDirectory": "/tmp/InitMgr/Boeing",
+    "BoeingServerFileDownloadRetryNumber": 3,
+    "BoeingServerFileDownloadRetryInterval": 30,
+    "AutomaticDisableBTTimer": 5,
+    "PublishInitStatusWithoutOnboardingFlag": false,
+    "QueryBOENGServerInOperatorLock": false
+  },
+  "SyncChannelParams": {
+    "ConnectionAuthentication": true,
+    "SyncAgentListeningIPAddress": "224.0.0.1",
+    "SyncAgentListeningIPVersion": 4,
+    "SyncAgentListeningProtocol": "UDP",
+    "SyncAgentListeningPort": 8088,
+    "HeartBeatInterval": 1,
+    "HeartBeatCounter": 3,
+    "ModemWaitForConnectionTimer": 30,
+    "SSHFSModemDirectoryList": [
+      {
+        "Local": "/swr",
+        "Remote": "/swr"
+      }
+    ],
+    "SSHFSControllerDirectoryList": [
+      {
+        "Local": "/tmp/modem/log",
+        "Remote": "/log"
+      }
+    ]
+  },
+  "DMMgrParams": {
+    "FileSharingDirectoryList": [
+      {
+        "StorageType": "USB",
+        "MountOwner": "Application",
+        "Directory": "/mnt/filesharing/usb"
+      },
+      {
+        "StorageType": "EMMC",
+        "MountOwner": "Platform",
+        "Directory": "/mnt/filesharing/emmc"
+      },
+      {
+        "StorageType": "SSD",
+        "MountOwner": "Platform",
+        "Directory": "/mnt/filesharing/ssd"
+      }
+    ]
+  },
+  "ConnectionMgrParams": {
+    "EnablePeriodicPing": false,
+    "StartPingThroughputThreshold": 3600,
+    "StopPingThroughputThreshold": 7200,
+    "PingInterval": 5,
+    "WANTrafficMonitoringPeriod": 3,
+    "PingTarget": "8.8.8.8"
+  },
+  "CellularParams": {
+    "CellularToDSyncPeriod": 3600,
+    "CellularToDSyncTimeGap": 1,
+    "SignalStrengthReportThreshold": 2,
+    "SNRStrengthReportThreshold": 5,
+    "DetachBlockByVoiceCall": true,
+    "DetachBlockByE911Call": true,
+    "UpdateLifeTimeDataCounterPeriod": 30,
+    "PeriodicAuditTimer": 120,
+    "DynamicSLAACOnCellularITF": true,
+    "CellMeasurementWaitingTimer": 600,
+    "MandatoryIPv6AddressOnDefaultPDN": true,
+    "ReconnectCellularNetworkTimer": 30,
+    "WaitForIPv6ReadyTimer": 20,
+    "DeleteOldSMSInDB": true,
+    "FastMeasurementSamplingInterval": 1,
+    "LocationServiceInController": false,
+    "PreferredAccessTechnologyInAutoMode": "LTE",
+    "MaxValidReportRSRPValue": -44,
+    "MinValidReportRSRPValue": -140,
+    "SendStrongerSignalToLED": false,
+    "UpdateInternetAPNIPv6InDB": false,
+    "CellularNetworkScanResultAgingTimer": 30,
+    "BannedLTECellStartECI": 256000000,
+    "BannedLTECellEndECI": 261000191,
+    "BannedLTECellPLMN": "310260",
+    "SkipCellularProcessingFor3rdPartyTest": false,
+    "ConfigureAPNInterfaceIPInRouterMode": true,
+    "ModemLogOutputType": "LocalFile",
+    "SupportMappingVLANId": false,
+    "RFCCalibrationList": [
+      "NL03",
+      "NL04",
+      "NL05",
+      "NL06",
+      "NL07",
+      "NL08",
+      "EA53",
+      "EA54",
+      "EA55",
+      "EA56",
+      "EA57",
+      "EA58"
+    ],
+    "APNBridgeMode": 2,
+    "HandleVOICEAPNByCellularMgr": true,
+    "SyncAPNAction": true
+  },
+  "SWMParams": {
+    "DisableEnvSync": true,
+    "GenerateSyncFlagFile": true,
+    "SWVersionFile": "/etc/SWVersion",
+    "ModemSDKVersionFile": "/etc/ModemSDKVersion",
+    "BlockByVoiceCall": true,
+    "BlockByE911Call": true,
+    "BlockByUPS": true,
+    "RequestAckTimer": 25,
+    "ModemFlashingSleepTimerAfterSendAck": 3,
+    "ActionResponseTimer": 30,
+    "FlashActionResponseTimer": 360,
+    "FWValidationTimer": 600,
+    "DownloadingDirectory": "/tmp/swr",
+    "DecompressedDirectory": "/swr/tmp",
+    "ExtractedControllerImageDirectory": "/swr/controller",
+    "ExtractedModemImageDirectory": "/swr/modem",
+    "ModemImageLoadDirectory": "/swr/modem",
+    "DownloadServerCA": "/configs/factory/rootca.pem",
+    "UploadServerCA": "/configs/factory/rootca.pem",
+    "ImageSignaturePublicKey": "/rom/etc/public.key",
+    "OwnUploadPort": 60098,
+    "OwnDownloadPort": 61000,
+    "ImageDownloadAndDecompressInParallel": false,
+    "ImageDownloadTimer": 3600,
+    "ImageDownloadRetryNbr": 3,
+    "ImageFlashingRetryNbr": 3,
+    "SWMFailureExecutionCommandList": [
+      "/bin/collection.sh all"
+    ],
+    "UploadLogExecutionCommandList": [
+      "/bin/collect_info.sh"
+    ],
+    "UploadLogFileList": [
+      "/tmp/*5GGW3-OMNI-1_*.tar",
+      "/data/debuglog/mdlog1/*"
+    ],
+    "PackingUploadFiles": true,
+    "AllowedLicenseFileUploadDirectory": "/configs",
+    "CheckFirmwareAndHardwareConsistence": true,
+    "AutoActivateFWOnStartup": true,
+    "AutoActivateFWAfterRetryDays": true,
+    "MinAssignedTimeSlotActivationWindow": 180,
+    "UnencryptedImageSupport": false,
+    "QueryOTAServer": false,
+    "OTAUpdateTimer": 20,
+    "RecordKeyList": [
+      {
+        "Key": "UploadFileCommandKey",
+        "RecordFile": "/configs/SWMState",
+        "Handler": "/bin/swm.sh"
+      },
+      {
+        "Key": "UploadFileStartTime",
+        "RecordFile": "/configs/SWMState",
+        "Handler": "/bin/swm.sh"
+      },
+      {
+        "Key": "SWUpgradeResult",
+        "RecordFile": "/configs/SWMState",
+        "Handler": "/bin/swm.sh"
+      },
+      {
+        "Key": "Originator",
+        "RecordFile": "/configs/SWMState",
+        "Handler": "/bin/swm.sh"
+      },
+      {
+        "Key": "OTAUpdateDone",
+        "RecordFile": "/configs/SWMState",
+        "Handler": "/bin/swm.sh"
+      }
+    ],
+    "DeleteKeyListOnSWUpgrade": [
+      {
+        "Key": "OTATrigger",
+        "Release": "2103"
+      },
+      {
+        "Key": "CheckingFirmwareVersionInServer",
+        "Release": "2103"
+      },
+      {
+        "Key": "LatestFirmwareVersionInServer",
+        "Release": "2103"
+      },
+      {
+        "Key": "LastState",
+        "Release": "2103"
+      },
+      {
+        "Key": "UploadFileCommandKey",
+        "Release": "2103"
+      },
+      {
+        "Key": "UploadFileStartTime",
+        "Release": "2103"
+      },
+      {
+        "Key": "SWUpgradeResult",
+        "Release": "2103"
+      },
+      {
+        "Key": "Originator",
+        "Release": "2103"
+      },
+      {
+        "Key": "OTAUpdateDone",
+        "Release": "2103"
+      }
+    ]
+  },
+  "HAParams": {
+    "SendInformAlarmEvent": false,
+    "InformAlarmEventSeverityFilter": [
+      "Critical",
+      "Major"
+    ],
+    "AlarmSyncPeriod": 300,
+    "MaintenanceActionSyncResponseTimer": 3,
+    "MaxRepeatedMaintenanceActionSyncRequest": 5,
+    "MaintenanceActions": [
+      "None",
+      "UnloadMainChipDriver",
+      "LoadMainChipDriver",
+      "ReloadMainChipDriver",
+      "DisableMainChipDevice",
+      "EnableMainChipDevice",
+      "ReinitMainChipDevice",
+      "StartMainChipProcess",
+      "StopMainChipProcess",
+      "RestartMainChipProcess",
+      "RestartMainChipPlatform",
+      "RebootMainChip",
+      "UnloadModemChipDriver",
+      "LoadModemChipDriver",
+      "ReloadModemChipDriver",
+      "DisableModemChipDevice",
+      "EnableModemChipDevice",
+      "ReinitModemChipDevice",
+      "StartModemChipProcess",
+      "StopModemChipProcess",
+      "RestartModemChipProcess",
+      "RestartModemChipPlatform",
+      "RebootModemChip",
+      "RebootSystem",
+      "PowerOffSystem",
+      "PowerOffMainChip",
+      "PowerOffModemChip",
+      "FactoryReset",
+      "Level2FactoryReset",
+      "DeepFactoryReset",
+      "EnterMainChipPowerSaving",
+      "LeaveMainChipPowerSaving"
+    ],
+    "RecoveryPolicies": [
+      {
+        "AlarmIdentifier": "UPSBatteryInUse",
+        "RecoveryActionTrigger": "On",
+        "RecoveryAction": "EnterMainChipPowerSaving"
+      },
+      {
+        "AlarmIdentifier": "UPSBatteryInUse",
+        "RecoveryActionTrigger": "Clear",
+        "RecoveryAction": "LeaveMainChipPowerSaving"
+      },
+      {
+        "AlarmIdentifier": "ModemFlashingFailure",
+        "RecoveryActionTrigger": "On",
+        "RecoveryAction": "RebootSystem"
+      },
+      {
+        "AlarmIdentifier": "NoSpaceToStoreFirmware",
+        "RecoveryActionTrigger": "On",
+        "RecoveryAction": "RebootSystem"
+      },
+      {
+        "AlarmIdentifier": "WrongModemState",
+        "RecoveryActionTrigger": "On",
+        "RecoveryAction": "RebootSystem"
+      },
+      {
+        "AlarmIdentifier": "MemoryOverload",
+        "RecoveryActionTrigger": "On",
+        "RecoveryAction": "RebootSystem"
+      },
+      {
+        "AlarmIdentifier": "ModemCrash",
+        "RecoveryActionTrigger": "On",
+        "RecoveryAction": "RebootSystem"
+      }
+    ],
+    "MaintenanceActionSyncResponseList": [
+      "InitMgr",
+      "SWMgr",
+      "SWMAgent",
+      "DiagMgr",
+      "DiagAgent",
+      "CellularMgr",
+      "CellularAgent",
+      "SyncMgr",
+      "SyncAgent",
+      "HAMgr",
+      "HAAgent",
+      "tragent"
+    ],
+    "AlarmSeverityList": [
+      {
+        "AlarmIdentifier": "SIMBlock",
+        "ExternalAlarmIdentifier": "SIMBlock",
+        "AlarmTypeIndex": 1,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "InternalBatteryInUse",
+        "ExternalAlarmIdentifier": "InternalBatteryInUse",
+        "AlarmTypeIndex": 2,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "InternalBatteryLowPower",
+        "ExternalAlarmIdentifier": "InternalBatteryLowPower",
+        "AlarmTypeIndex": 3,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "UPSBatteryLowPower",
+        "ExternalAlarmIdentifier": "UPSBatteryLowPower",
+        "AlarmTypeIndex": 4,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "UPSBatteryMissing",
+        "ExternalAlarmIdentifier": "UPSBatteryMissing",
+        "AlarmTypeIndex": 5,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "UPSBatteryReplacementRequired",
+        "ExternalAlarmIdentifier": "UPSBatteryReplacementRequired",
+        "AlarmTypeIndex": 6,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ModemChipDown",
+        "ExternalAlarmIdentifier": "ModemChipDown",
+        "AlarmTypeIndex": 7,
+        "Severity": "Critical"
+      },
+      {
+        "AlarmIdentifier": "ApplicationProcessExit",
+        "ExternalAlarmIdentifier": "ApplicationProcessExit",
+        "AlarmTypeIndex": 8,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ApplicationHeartBeatFailure",
+        "ExternalAlarmIdentifier": "ApplicationHeartBeatFailure",
+        "AlarmTypeIndex": 9,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "CPUOverload",
+        "ExternalAlarmIdentifier": "CPUOverload",
+        "AlarmTypeIndex": 10,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "MemoryOverload",
+        "ExternalAlarmIdentifier": "MemoryOverload",
+        "AlarmTypeIndex": 11,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "StorageOverload",
+        "ExternalAlarmIdentifier": "StorageOverload",
+        "AlarmTypeIndex": 12,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "HighCPUTemperature",
+        "ExternalAlarmIdentifier": "HighCPUTemperature",
+        "AlarmTypeIndex": 13,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "LowCPUTemperature",
+        "ExternalAlarmIdentifier": "LowCPUTemperature",
+        "AlarmTypeIndex": 14,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ModemCPUOverload",
+        "ExternalAlarmIdentifier": "ModemCPUOverload",
+        "AlarmTypeIndex": 15,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ModemMemoryOverload",
+        "ExternalAlarmIdentifier": "ModemMemoryOverload",
+        "AlarmTypeIndex": 16,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ModemStorageOverload",
+        "ExternalAlarmIdentifier": "ModemStorageOverload",
+        "AlarmTypeIndex": 17,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ModemHighCPUTemperature",
+        "ExternalAlarmIdentifier": "ModemHighCPUTemperature",
+        "AlarmTypeIndex": 18,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ModemLowCPUTemperature",
+        "ExternalAlarmIdentifier": "ModemLowCPUTemperature",
+        "AlarmTypeIndex": 19,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "SIPServerRegistrationFailure",
+        "ExternalAlarmIdentifier": "SIPServerRegistrationFailure",
+        "AlarmTypeIndex": 20,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ModemRFHWFailure",
+        "ExternalAlarmIdentifier": "ModemRFHWFailure",
+        "AlarmTypeIndex": 21,
+        "Severity": "Major"
+      },
+      {
+        "AlarmIdentifier": "FanHWFailure",
+        "ExternalAlarmIdentifier": "FanHWFailure",
+        "AlarmTypeIndex": 22,
+        "Severity": "Major"
+      },
+      {
+        "AlarmIdentifier": "AllPDNIPConnectionFailure",
+        "ExternalAlarmIdentifier": "AllPDNIPConnectionFailure",
+        "AlarmTypeIndex": 23,
+        "Severity": "Critical"
+      },
+      {
+        "AlarmIdentifier": "PDNIPConnectionFailure",
+        "ExternalAlarmIdentifier": "PDNIPConnectionFailure",
+        "AlarmTypeIndex": 24,
+        "Severity": "Major"
+      },
+      {
+        "AlarmIdentifier": "UPSBatteryInUse",
+        "ExternalAlarmIdentifier": "UPSBatteryInUse",
+        "AlarmTypeIndex": 25,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "ModemFlashingFailure",
+        "ExternalAlarmIdentifier": "ModemFlashingFailure",
+        "AlarmTypeIndex": 26,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "NoSpaceToStoreFirmware",
+        "ExternalAlarmIdentifier": "NoSpaceToStoreFirmware",
+        "AlarmTypeIndex": 27,
+        "Severity": "Warning"
+      },
+      {
+        "AlarmIdentifier": "WrongModemState",
+        "ExternalAlarmIdentifier": "WrongModemState",
+        "AlarmTypeIndex": 28,
+        "Severity": "Critical"
+      },
+      {
+        "AlarmIdentifier": "EndUserPDNIPConnectionFailure",
+        "ExternalAlarmIdentifier": "EndUserPDNIPConnectionFailure",
+        "AlarmTypeIndex": 29,
+        "Severity": "Critical"
+      },
+      {
+        "AlarmIdentifier": "ModemCrash",
+        "ExternalAlarmIdentifier": "ModemCrash",
+        "AlarmTypeIndex": 30,
+        "Severity": "Critical"
+      },
+      {
+        "AlarmIdentifier": "SIMSelfDestroyed",
+        "ExternalAlarmIdentifier": "SIMSelfDestroyed",
+        "AlarmTypeIndex": 31,
+        "Severity": "Critical"
+      },
+      {
+        "AlarmIdentifier": "DeviceUpsideDown",
+        "ExternalAlarmIdentifier": "DeviceUpsideDown",
+        "AlarmTypeIndex": 32,
+        "Severity": "Critical"
+      }
+    ]
+  },
+  "DiagMgntParams": {
+    "LoadPatchOnStart": true,
+    "PeriodBackupLogFile": 360,
+    "ModemPeriodBackupLogFile": 0,
+    "CheckUSBPort": true,
+    "ImmediateRebootOnProcessHung": true,
+    "EnableSSHInDebugLoad": true,
+    "DebugControlByFactoryQA": true,
+    "MaintenanceActionNotificationLastingTime": 10000,
+    "CompressTraceFile": false,
+    "AutoRebootWhenPCIEFailure": false,
+    "DisconnectControllerOnEmergencyCall": false,
+    "WatchdogTest": true,
+    "LargeFileTest": true,
+    "LargeFileDeletedByWatchdog": 50000,
+    "ModemLogFileNbrTest": true,
+    "MaxModemLogFileNbr": 100,
+    "DeleteOldModemLogFilesOnStart": true,
+    "CPConnectionTest": false,
+    "ConsecutiveCPConnectionBrokenTimes": 10,
+    "ControllerProcessMonitoringTest": false,
+    "ControllerProcessMonitoringList": [
+      {
+        "ProcessName": "modem-monitor",
+        "ProcessStartCommand": "start-stop-daemon -S -b -x /usr/bin/modem-monitor -- -s -d -c /etc/modem-monitor-ipq.conf"
+      }
+    ],
+    "ModemProcessMonitoringTest": false,
+    "ModemProcessMonitoringList": [],
+    "WatchdogTestList": [
+      {
+        "TestName": "MemoryLeakTest",
+        "Enable": true,
+        "TestCommand": "/bin/wd_memtest.sh",
+        "RecoveryAction": "reboot"
+      },
+      {
+        "TestName": "CellularNetworkConnectionTest",
+        "Enable": false,
+        "TestCommand": "/bin/wd_wantest.sh 2 3 10 rmnet_data0 www.google.com www.baidu.com",
+        "RecoveryAction": "/usr/bin/mipc_wan_cli --at_cmd AT+CFUN=4"
+      },
+      {
+        "TestName": "PCDProcessTest",
+        "Enable": true,
+        "TestCommand": "/bin/wd_pcdtest.sh",
+        "RecoveryAction": "reboot"
+      },
+      {
+        "TestName": "ModemCrashTest",
+        "Enable": true,
+        "TestCommand": "/bin/wd_modemtest.sh",
+        "RecoveryAction": "reboot"
+      },
+      {
+        "TestName": "SSHDTest",
+        "Enable": true,
+        "TestCommand": "/bin/wd_sshdtest.sh",
+        "RecoveryAction": "reboot"
+      },
+      {
+        "TestName": "ACSConnectionTest",
+        "Enable": false,
+        "TestCommand": "/bin/wd_acsconntest.sh 30",
+        "RecoveryAction": "reboot"
+      }
+    ],
+    "ModemWatchdogTestList": [
+      {
+        "TestName": "PCDProcessTest",
+        "Enable": true,
+        "TestCommand": "/bin/wd_pcdtest.sh",
+        "RecoveryAction": "reboot"
+      }
+    ],
+    "ControllerIntegrityCheckList": [
+      "/root/.ssh/id_rsa",
+      "/root/.ssh/authorized_keys"
+    ],
+    "DisableSSHLogin": false,
+    "CheckConsecutiveRestarts": true,
+    "CheckConsecutiveRestartsByPlatform": true,
+    "ConsecutiveRestartTimes": 7,
+    "ConsecutiveRestartPeriod": 700,
+    "ConsecutiveRestartStopTimer": 1800,
+    "ConsecutiveRestartEnableSSHD": true,
+    "StartApplications": true,
+    "AutoReboot": true,
+    "CrashCollectionNbr": 5,
+    "CrashCollectionDirectory": "/log/history",
+    "AppTraceAlwaysOn": true,
+    "AppTraceInFlash": false,
+    "AppTraceMemoryDiskSize": 32,
+    "AppTraceDirectory": "/log/rmem",
+    "AppTraceFileSize": 1000000,
+    "AppTraceFileNbr": 2,
+    "Log4cTraceFileSize": 400000,
+    "Log4cTraceFileNbr": 2,
+    "CustomizedLog4cTraceList": [
+      {
+        "AppName": "TrAgent",
+        "FileSize": 2000000,
+        "FileNbr": 4
+      },
+      {
+        "AppName": "ecd",
+        "FileSize": 200000,
+        "FileNbr": 2
+      },
+      {
+        "AppName": "nva",
+        "FileSize": 200000,
+        "FileNbr": 2
+      },
+      {
+        "AppName": "DDM",
+        "FileSize": 200000,
+        "FileNbr": 2
+      },
+      {
+        "AppName": "Cellular",
+        "FileSize": 400000,
+        "FileNbr": 5
+      }
+    ],
+    "OSLogMemoryDiskSize": 20,
+    "OSLogDirectory": "/log/os",
+    "OSLogAPPNameFilter": [
+      "LOG.CELLULARAGENT",
+      "ethmon"
+    ],
+    "OSLogContentFilter": [
+      "ai_controller:",
+      "gps",
+      "GPS",
+      "gnss",
+      "conninfra",
+      "netagent",
+      "mtk_wdt"
+    ],
+    "ModemLogMemoryDiskSize": 36,
+    "ModemLogDirectory": "/log/modem",
+    "ModemLogFileSize": 50,
+    "ModemLogFileNbr": 20,
+    "ControllerModemLogDirectory": "/user_data/modemlog",
+    "SysLogOwnHighSeverityDirectory": "/log/os",
+    "SysLogOwnHighSeverityFileSize": 500000,
+    "SysLogOwnLowSeverityDirectory": "/log",
+    "SysLogOwnLowSeverityFileSize": 2000000,
+    "SysLogExternalHighSeverityDirectory": "/log",
+    "SysLogExternalHighSeverityFileSize": 1000000,
+    "SysLogExternalLowSeverityDirectory": "/log/os",
+    "SysLogExternalLowSeverityFileSize": 1000000,
+    "SysLogExternalTLSFileDirectory": "/etc",
+    "SpeedTestServer": "www.speedtest.net",
+    "SpeedTestThreads": 1,
+    "ApplicationHeartBeatPeriod": 10,
+    "ApplicationHeartBeatThreshold": 12,
+    "ApplicationHeartBeatList": [
+      "InitMgr",
+      "SWMgr",
+      "SWMAgent",
+      "DiagMgr",
+      "DiagAgent",
+      "CellularMgr",
+      "SyncMgr",
+      "SyncAgent",
+      "HAMgr",
+      "DMMgr"
+    ],
+    "ResourceMonitoring": {
+      "Period": 10,
+      "MainChipResource": {
+        "CPUTemperature": {
+          "HighAlarmOnThreshold": 110,
+          "LowAlarmOnThreshold": 0,
+          "LowAlarmMonitoringDelay": 300,
+          "AlarmClearDeltaTemperature": 5,
+          "DeltaFanMgrReportTemperatureThreshold": 2
+        },
+        "CPU": {
+          "AlarmOnThreshold": 95,
+          "AlarmClearThreshold": 85
+        },
+        "Memory": {
+          "AlarmOnThreshold": 95,
+          "AlarmClearThreshold": 85
+        },
+        "FlashPartitionList": [
+          {
+            "Partition": "/tmp",
+            "AlarmOnThreshold": 95,
+            "AlarmClearThreshold": 85
+          },
+          {
+            "Partition": "/configs",
+            "AlarmOnThreshold": 95,
+            "AlarmClearThreshold": 85
+          },
+          {
+            "Partition": "/data",
+            "AlarmOnThreshold": 95,
+            "AlarmClearThreshold": 85
+          },
+          {
+            "Partition": "/",
+            "AlarmOnThreshold": 95,
+            "AlarmClearThreshold": 85
+          }
+        ],
+        "ProcessList": [
+          "cfgmgr",
+          "tr_agent",
+          "InitMgr",
+          "SWMgr",
+          "DiagMgr",
+          "CellularMgr",
+          "ItfMgr",
+          "SyncMgr",
+          "HAMgr",
+          "DMMgr",
+          "FirewallMgr",
+          "SyncAgent",
+          "SWMAgent",
+          "DiagAgent"
+        ]
+      },
+      "ModemChipResource": {
+        "CPUTemperature": {},
+        "CPU": {},
+        "Memory": {},
+        "FlashPartitionList": [],
+        "ProcessList": []
+      }
+    }
+  }
+}

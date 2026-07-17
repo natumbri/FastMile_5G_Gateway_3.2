@@ -1,0 +1,10 @@
+Package: MdmAppsrcInstall
+Version: 1
+Depends: libc, AppsrcInstall
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/HB_MDM_Appsrc/feeds/MdmAppsrcInstall
+SourceName: MdmAppsrcInstall
+Section: nokia
+SourceDateEpoch: 1621472923
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 1675
+Description:  This package pack Mdm_Appsrc

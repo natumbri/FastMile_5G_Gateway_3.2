@@ -1,0 +1,549 @@
+{
+  "Default": [
+    {
+      "displayName": "OVERVIEW",
+      "route": "overview",
+      "children": []
+    },
+    {
+      "displayName": "STATUS",
+      "children": [
+        {
+          "displayName": "GENERAL",
+          "route": "status/general",
+          "children": []
+        },
+        {
+          "displayName": "CELLULAR",
+          "route": "status/cellular",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "STATISTICS",
+      "route": "statistics",
+      "children": []
+    },
+    {
+      "displayName": "MESSAGES",
+      "route": "messages",
+      "children": []
+    },
+    {
+      "displayName": "NETWORK",
+      "children": [
+        {
+          "displayName": "WIFI",
+          "children": [
+            {
+              "displayName": "24GHZ",
+              "route": "network/wifi-networks/2.4Ghz",
+              "children": []
+            },
+            {
+              "displayName": "5GHZ",
+              "route": "network/wifi-networks/5Ghz",
+              "children": []
+            },
+            {
+              "displayName": "WIFI_SCHEDULE",
+              "route": "network/wifi-networks/wifi-schedule",
+              "children": []
+            }
+          ]
+        },
+        {
+          "displayName": "CELLULAR",
+          "children": [
+            {
+              "displayName": "ACCESSPOINT",
+              "route": "network/cellular/accessPoint",
+              "children": []
+            },
+            {
+              "displayName": "CELL_MGMT",
+              "route": "network/cellular/cellManagement",
+              "access": "superadmin",
+              "children": []
+            }
+          ]
+        },
+        {
+          "displayName": "ETHERNET_WAN",
+          "route": "network/ethernetWAN",
+          "children": []
+        },
+        {
+          "displayName": "STATICROUTE",
+          "route": "network/staticRoutes",
+          "children": []
+        },
+        {
+          "displayName": "LAN_SETTINGS",
+          "children": [
+            {
+              "displayName": "LAN",
+              "route": "network/lan-settings/lan"
+            },
+            {
+              "displayName": "IPV6LAN",
+              "route": "network/lan-settings/lan-ipv6"
+            }
+          ]
+        },
+        {
+          "displayName": "ACS",
+          "route": "network/controller",
+          "access": "superadmin",
+          "children": []
+        },
+        {
+          "displayName": "CONNECTED_DEVICES",
+          "route": "network/connected-devices",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "APPLICATION",
+      "children": [
+        {
+          "displayName": "PORT_FORWARDING",
+          "route": "/application/portforwarding",
+          "children": []
+        },
+        {
+          "displayName": "PORT_TRIGGERING",
+          "route": "/application/porttriggering",
+          "children": []
+        },
+        {
+          "displayName": "NTP",
+          "route": "/application/ntp",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "SECURITY",
+      "children": [
+        {
+          "displayName": "ACCESS_CONTROL",
+          "access": "superadmin",
+          "route": "/security/accessControl",
+          "children": []
+        },
+        {
+          "displayName": "FIREWALL",
+          "route": "/security/firewall",
+          "children": []
+        },
+        {
+          "displayName": "IPFILTER",
+          "route": "/security/IPFilter",
+          "children": []
+        },
+        {
+          "displayName": "DMZ_ALG",
+          "route": "/security/dmz-alg",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "DIAGNOSTICS",
+      "children": [
+        {
+          "displayName": "LOG",
+          "route": "/diagnostics/log",
+          "children": []
+        },
+        {
+          "displayName": "SPEEDTEST",
+          "route": "/diagnostics/speedtest",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "SYSTEM",
+      "children": [
+        {
+          "displayName": "GENERAL",
+          "route": "/system/general",
+          "children": []
+        },
+        {
+          "displayName": "DEVICE_MANAGEMENT",
+          "route": "/system/deviceManagement",
+          "children": []
+        },
+        {
+          "displayName": "LED_MANAGEMENT",
+          "route": "/system/ledManagement",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "AUTP": [
+    {
+      "displayName": "OVERVIEW",
+      "route": "overview",
+      "children": []
+    },
+    {
+      "displayName": "STATUS",
+      "children": [
+        {
+          "displayName": "GENERAL",
+          "route": "status/general",
+          "children": []
+        },
+        {
+          "displayName": "CELLULAR",
+          "route": "status/cellular",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "STATISTICS",
+      "route": "statistics",
+      "children": []
+    },
+    {
+      "displayName": "NETWORK",
+      "children": [
+        {
+          "displayName": "WIFI",
+          "children": [
+            {
+              "displayName": "24GHZ",
+              "route": "network/wifi-networks/2.4Ghz",
+              "children": []
+            },
+            {
+              "displayName": "5GHZ",
+              "route": "network/wifi-networks/5Ghz",
+              "children": []
+            },
+            {
+              "displayName": "WIFI_SCHEDULE",
+              "route": "network/wifi-networks/wifi-schedule",
+              "children": []
+            }
+          ]
+        },
+        {
+          "displayName": "CELLULAR",
+          "children": [
+            {
+              "displayName": "ACCESSPOINT",
+              "route": "network/cellular/accessPoint",
+              "children": []
+            },
+            {
+              "displayName": "CELL_MGMT",
+              "route": "network/cellular/cellManagement",
+              "access": "superadmin",
+              "children": []
+            }
+          ]
+        },
+        {
+          "displayName": "ETHERNET_WAN",
+          "route": "network/ethernetWAN",
+          "children": []
+        },
+        {
+          "displayName": "STATICROUTE",
+          "route": "network/staticRoutes",
+          "children": []
+        },
+        {
+          "displayName": "LAN_SETTINGS",
+          "children": [
+            {
+              "displayName": "LAN",
+              "route": "network/lan-settings/lan"
+            },
+            {
+              "displayName": "IPV6LAN",
+              "route": "network/lan-settings/lan-ipv6"
+            }
+          ]
+        },
+        {
+          "displayName": "ACS",
+          "route": "network/controller",
+          "access": "superadmin",
+          "children": []
+        },
+        {
+          "displayName": "CONNECTED_DEVICES",
+          "route": "network/connected-devices",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "APPLICATION",
+      "children": [
+        {
+          "displayName": "PORT_FORWARDING",
+          "route": "/application/portforwarding",
+          "children": []
+        },
+        {
+          "displayName": "PORT_TRIGGERING",
+          "route": "/application/porttriggering",
+          "children": []
+        },
+        {
+          "displayName": "NTP",
+          "route": "/application/ntp",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "SECURITY",
+      "children": [
+        {
+          "displayName": "ACCESS_CONTROL",
+          "access": "superadmin",
+          "route": "/security/accessControl",
+          "children": []
+        },
+        {
+          "displayName": "FIREWALL",
+          "route": "/security/firewall",
+          "children": []
+        },
+        {
+          "displayName": "IPFILTER",
+          "route": "/security/IPFilter",
+          "children": []
+        },
+        {
+          "displayName": "DMZ_ALG",
+          "route": "/security/dmz-alg",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "DIAGNOSTICS",
+      "children": [
+        {
+          "displayName": "LOG",
+          "route": "/diagnostics/log",
+          "children": []
+        },
+        {
+          "displayName": "SPEEDTEST",
+          "route": "/diagnostics/speedtest",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "SYSTEM",
+      "children": [
+        {
+          "displayName": "GENERAL",
+          "route": "/system/general",
+          "children": []
+        },
+        {
+          "displayName": "DEVICE_MANAGEMENT",
+          "route": "/system/deviceManagement",
+          "children": []
+        },
+        {
+          "displayName": "LED_MANAGEMENT",
+          "route": "/system/ledManagement",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "DUXX": [
+    {
+      "displayName": "OVERVIEW",
+      "route": "OVERVIEW",
+      "children": []
+    },
+    {
+      "displayName": "STATUS",
+      "children": [
+        {
+          "displayName": "GENERAL",
+          "route": "status/general",
+          "children": []
+        },
+        {
+          "displayName": "CELLULAR",
+          "route": "status/cellular",
+          "access": "superadmin",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "STATISTICS",
+      "route": "statistics",
+      "children": []
+    },
+    {
+      "displayName": "NETWORK",
+      "children": [
+        {
+          "displayName": "WIFI",
+          "children": [
+            {
+              "displayName": "24GHZ",
+              "route": "network/wifi-networks/2.4Ghz",
+              "children": []
+            },
+            {
+              "displayName": "5GHZ",
+              "route": "network/wifi-networks/5Ghz",
+              "children": []
+            },
+            {
+              "displayName": "WIFI_SCHEDULE",
+              "route": "network/wifi-networks/wifi-schedule",
+              "children": []
+            }
+          ]
+        },
+        {
+          "displayName": "CELLULAR",
+          "access": "superadmin",
+          "children": [
+            {
+              "displayName": "ACCESSPOINT",
+              "route": "network/cellular/accessPoint",
+              "access": "superadmin",
+              "children": []
+            }
+          ]
+        },
+        {
+          "displayName": "STATICROUTE",
+          "route": "network/staticRoutes",
+          "access": "superadmin",
+          "children": []
+        },
+        {
+          "displayName": "LAN_SETTINGS",
+          "children": [
+            {
+              "displayName": "LAN",
+              "route": "network/lan-settings/lan"
+            },
+            {
+              "displayName": "IPV6LAN",
+              "route": "network/lan-settings/lan-ipv6"
+            }
+          ]
+        },
+        {
+          "displayName": "ACS",
+          "route": "network/controller",
+          "access": "superadmin",
+          "children": []
+        },
+        {
+          "displayName": "CONNECTED_DEVICES",
+          "route": "network/connected-devices",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "APPLICATION",
+      "children": [
+        {
+          "displayName": "PORT_FORWARDING",
+          "route": "/application/portforwarding",
+          "children": []
+        },
+        {
+          "displayName": "PORT_TRIGGERING",
+          "route": "/application/porttriggering",
+          "children": []
+        },
+        {
+          "displayName": "NTP",
+          "route": "/application/ntp",
+          "access": "superadmin",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "SECURITY",
+      "children": [
+        {
+          "displayName": "ACCESS_CONTROL",
+          "access": "superadmin",
+          "route": "/security/accessControl",
+          "children": []
+        },
+        {
+          "displayName": "FIREWALL",
+          "route": "/security/firewall",
+          "access": "superadmin",
+          "children": []
+        },
+        {
+          "displayName": "IPFILTER",
+          "route": "/security/IPFilter",
+          "children": []
+        },
+        {
+          "displayName": "DMZ_ALG",
+          "route": "/security/dmz-alg",
+          "access": "superadmin",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "DIAGNOSTICS",
+      "access": "superadmin",
+      "children": [
+        {
+          "displayName": "LOG",
+          "route": "/diagnostics/log",
+          "access": "superadmin",
+          "children": []
+        }
+      ]
+    },
+    {
+      "displayName": "SYSTEM",
+      "children": [
+        {
+          "displayName": "GENERAL",
+          "route": "/system/general",
+          "children": []
+        },
+        {
+          "displayName": "DEVICE_MANAGEMENT",
+          "route": "/system/deviceManagement",
+          "children": []
+        },
+        {
+          "displayName": "LED_MANAGEMENT",
+          "route": "/system/ledManagement",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

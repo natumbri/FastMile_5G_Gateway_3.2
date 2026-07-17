@@ -1,0 +1,21 @@
+
+config interface 'loopback'
+	option device 'lo'
+	option proto 'static'
+	option ipaddr '127.0.0.1'
+	option netmask '255.0.0.0'
+
+config interface 'lan'
+        option type 'bridge'
+        option proto 'static'
+        option netmask '255.255.255.0'
+        option gateway '192.168.0.205'
+        option dns '192.168.0.205'
+        option mtu '1500'
+        option stp '0'
+        option igmp_snooping '0'
+        option macaddr '28:74:F5:72:0A:AF'
+        option ipaddr '192.168.0.175'
+        option ifname 'eth0 eth1 ecd0'
+
+

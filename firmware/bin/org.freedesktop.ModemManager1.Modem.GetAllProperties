@@ -1,0 +1,200 @@
+#!/bin/bash
+INTERFACE=org.freedesktop.ModemManager1.Modem
+PROPERTY=/etc/hb/PropertyMappingConfig.json
+MQTTIP=169.254.250.1
+MQTTPORT=1883
+
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+  exit 
+}
+
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": {
+      $3
+	}
+}
+"
+	echo $output
+  exit 
+}
+
+fct_get_one_object()
+{
+	#P1: property
+	local i line key value dboutput
+#	cfgcli -G ${SourceDataObject} 2>/dev/null |tail -n +3 >/tmp/GetOneProperty_tmp
+  dboutput=$(cfgcli -G ${SourceDataObject} 2>/dev/null |tail -n +3 )
+	i=0
+	if [ ${start_property} -eq 1 ];then
+	  output="${output} \"$1\":{"
+	else
+	  output="${output}, \"$1\":{"
+  fi
+
+  while read line 
+  do
+    line=$(echo $line)
+    [ "R${line}" = "R" ] && continue
+    key=$(echo "$line" | awk '{print $1}')
+    value=$(echo "$line" | awk -F= '{print $2}')
+    value=$(echo $value)
+    if [ $i -eq 0 ];then
+      output="${output} \"${key}\":\"$value\""
+    else
+      output="$output, \"${key}\":\"$value\""
+    fi
+    i=$(( $i  + 1 ))
+  done <<< ${dboutput}
+	output="${output} }"
+#	fct_output 0 "" "$output"
+}
+fct_get_all_instances_of_one_object()
+{
+	#P1: property
+	#P2: data path to instance nbr 
+	local instance_nbr start start_element counter i lines line key value dboutput  
+	Translated_SourceDataObject=$(echo ${SourceDataObject} |sed 's/\.{i}\.$//')
+	instance_nbr=$(cfgcli -g $2 2>/dev/null |awk -F= '{print $2}')
+	instance_nbr=$(echo ${instance_nbr})
+	start=1
+#	output="\"$1\":["
+	if [ ${start_property} -eq 1 ];then
+	  output="${output} \"$1\":["
+	else
+	  output="${output}, \"$1\":["
+  fi
+	if [ ${instance_nbr} -gt 0 ];then
+	    counter=0
+	    for (( i = 1; i <= 256 ; i ++ )) 
+      do
+      	  [ $counter -eq ${instance_nbr} ] && break
+        	lines=$(cfgcli -G ${Translated_SourceDataObject}.$i. |wc -l)
+        	[ $lines -eq 0 ] && continue
+        	counter=$(( $counter + 1 ))
+
+	        #cfgcli -G ${Translated_SourceDataObject}.$i. 2>/dev/null |tail -n +3 >/tmp/GetOneProperty_tmp
+	        dboutput=$(cfgcli -G ${Translated_SourceDataObject}.$i. 2>/dev/null |tail -n +3 )
+	        if [ $start -eq 1 ];then
+	          output="${output} {"
+	        else
+	          output="${output},{"
+	        fi
+	      
+	        start_element=1
+          while read line 
+          do
+            line=$(echo $line)
+            [ "R${line}" = "R" ] && continue
+            key=$(echo "$line" | awk '{print $1}')
+            value=$(echo "$line" | awk -F= '{print $2}')
+            value=$(echo $value)
+            if [ ${start_element} -eq 1 ];then
+              output="${output} \"${key}\":\"$value\""
+            else
+              output="$output, \"${key}\":\"$value\""
+            fi
+            start_element=0
+          done <<< ${dboutput}
+          output="${output} }"
+          start=0
+      done		
+	fi
+
+	output="${output} ]"
+#	fct_output 0 "" "$output"
+}
+main()
+{
+	#P1: originator
+	#P2: input json
+	local nbr i itf propertynbr j property value kvpair 
+	[ ! -f ${PROPERTY} ] && fct_exit -1 "${PROPERTY} is not existing"
+	nbr=$(cat ${PROPERTY} |jq '.PropertyMappingConfig.ModemManagerInterfaceList|length')
+	for (( i = 0; i < ${nbr} ; i ++ ))  
+	do
+	  itf=$(cat ${PROPERTY} | jq ".PropertyMappingConfig.ModemManagerInterfaceList[$i].Interface"|sed 's/"//g')
+	  [ "$itf" != "${INTERFACE}" ] && continue
+	  start_property=1
+	  propertynbr=$(cat ${PROPERTY} |jq ".PropertyMappingConfig.ModemManagerInterfaceList[$i].PropertyList|length")
+	  for (( j = 0; j < ${propertynbr} ; j ++ ))  
+	  do
+	    property=$(cat ${PROPERTY} | jq ".PropertyMappingConfig.ModemManagerInterfaceList[$i].PropertyList[$j].Property"|sed 's/"//g')
+	    DataSource=$(cat ${PROPERTY} | jq ".PropertyMappingConfig.ModemManagerInterfaceList[$i].PropertyList[$j].DataSource"|sed 's/"//g')
+  	  if [ "R$DataSource" = "R" ] || [ "$DataSource" = "null" ];then
+	      fct_exit -1 "DataSource of property (${property}) is not defined in config file"
+	    fi
+	    SourceDataObject=$(cat ${PROPERTY} | jq ".PropertyMappingConfig.ModemManagerInterfaceList[$i].PropertyList[$j].SourceDataObject"|sed 's/"//g')
+	    SourceDataObjectInstanceNbr=$(cat ${PROPERTY} | jq ".PropertyMappingConfig.ModemManagerInterfaceList[$i].PropertyList[$j].SourceDataObjectInstanceNbr"|sed 's/"//g')
+	    SourceParameter=$(cat ${PROPERTY} | jq ".PropertyMappingConfig.ModemManagerInterfaceList[$i].PropertyList[$j].SourceParameter"|sed 's/"//g')
+	    Command=$(cat ${PROPERTY} | jq ".PropertyMappingConfig.ModemManagerInterfaceList[$i].PropertyList[$j].Command"|sed 's/"//g')
+	    if [ "${DataSource}" = "Database" ];then
+      	  if [ "R$SourceDataObject" = "R" ] || [ "$SourceDataObject" = "null" ];then
+	          fct_exit -1 "SourceDataObject is not defined in config file"
+	        fi
+      	  pidof cfgmgr &>/dev/null
+	        [ $? -ne 0 ] && fct_exit -1 "DB management process is not running"
+	        if [ "R$SourceParameter" = "R" ] || [ "$SourceParameter" = "null" ];then
+	    	      echo  ${SourceDataObject} | grep -E "\.\{i\}\.$" &>/dev/null
+	    	      if [ $? -ne 0 ];then
+	    	        fct_get_one_object ${property}
+	    	      else
+	    	        if [ "R$SourceDataObjectInstanceNbr" = "R" ] || [ "$SourceDataObjectInstanceNbr" = "null" ];then
+	    	        	fct_exit -1 "SourceDataObjectInstanceNbr is not defined in config file"
+	    	        else
+	    	          fct_get_all_instances_of_one_object  ${property} ${SourceDataObjectInstanceNbr}
+	    	        fi
+	            fi
+
+
+	        else
+	            value=$(cfgcli -g ${SourceDataObject}${SourceParameter} 2>/dev/null |awk -F= '{print $2}')
+	            value=$(echo $value)
+              if [ ${start_property} -eq 1 ];then
+                output="${output} \"${property}\":\"$value\""
+              else
+                output="$output, \"${property}\":\"$value\""
+              fi
+	        fi
+	    elif  [ "${DataSource}" = "Command" ];then
+	    	  if [ "R$Command" = "R" ] || [ "$Command" = "null" ];then
+	    	  	fct_exit -1 "Command is not defined in config file"
+	    	  fi
+          type ${Command} &>/dev/null
+          [ $? -ne 0 ] && fct_exit -1 "${Command} does not exist"
+	    	  cmd_output=$( ${Command} ${property} 2>/dev/null )
+          if [ ${start_property} -eq 1 ];then
+            output="${output} ${cmd_output}"
+          else
+            output="$output, ${cmd_output}"
+          fi
+	    	  
+      else
+          fct_exit -1 "Unkown DataSource (${DataSource})"
+	    fi
+      start_property=0
+	  done
+		
+	done
+  fct_output 0 "" "$output"
+}
+
+main $1 "$2"

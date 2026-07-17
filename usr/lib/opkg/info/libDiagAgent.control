@@ -1,0 +1,10 @@
+Package: libDiagAgent
+Version: 1
+Depends: libc, rdkloggers, libctimer, cslib, dbuswrapper, hal-nokia
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/HB_MDM_Appsrc/feeds/Services/libDiagAgent
+SourceName: libDiagAgent
+Section: nokia
+SourceDateEpoch: 1641558222
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 93812
+Description:  Support for the system resource monitor library of DiagAgent

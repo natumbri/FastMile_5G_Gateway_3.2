@@ -1,0 +1,19 @@
+Package: kmod-ipsec6
+Version: 5.4.179-1
+Depends: kernel (=5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipsec, kmod-iptunnel6
+Source: package/kernel/linux
+SourceName: kmod-ipsec6
+License: GPL-2.0
+Section: kernel
+SourceDateEpoch: 1651899105
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 17339
+Description:  Kernel modules for IPsec support in IPv6.
+ Includes:
+ - ah6
+ - esp6
+ - ipcomp6
+ - xfrm6_mode_beet
+ - xfrm6_mode_transport
+ - xfrm6_mode_tunnel
+ - xfrm6_tunnel

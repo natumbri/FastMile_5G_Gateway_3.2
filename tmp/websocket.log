@@ -1,0 +1,125 @@
+11-06 13:32:41 debug: Waiting for websocket server to ready...[Current Status:0, Required Status:1]
+11-06 13:32:41 info: Websocket Started and waiting for clients to connect...
+11-06 13:32:43 debug: Websocket Server Status Changed to Ready.
+11-06 13:32:45 info: RESET: All Websocket connections are closed.
+11-06 13:32:45 info: RESET: All Websocket connections are closed.
+11-06 14:52:55 info: New Client Connection Configured successfully.[93]
+11-06 14:52:55 err: Thread Created, New Client [-1946412280]
+11-06 14:52:55 info: [192.168.1.123]New Client Connected. Authenticating Client..
+11-06 14:52:55 info: Didn't receive any headers from the client.
+11-06 14:52:55 err: [(null)][ws_cleanup]Shutting client down..
+11-06 14:52:55 info: New Client Connection Configured successfully.[93]
+11-06 14:52:55 err: Thread Created, New Client [-1946412280]
+11-06 14:52:55 info: [192.168.1.123]New Client Connected. Authenticating Client..
+11-06 14:52:55 debug: [192.168.1.123]Server responds with the following headers:
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: oBvDpbtjoDeKg0MrgG0liMVRb6U=
+
+
+11-06 14:52:55 info: [192.168.1.123]Waiting for username and password from client.
+11-06 14:52:55 err: Handling platform  Authentication.
+11-06 14:52:55 info: Got response from CGI for token validation
+11-06 14:52:55 info: line = {"result":0,"reason":0}
+11-06 14:52:55 info: Got CGI result = 0, reason = 0
+11-06 14:52:55 info: Websocket is authenticated !!!
+11-06 14:52:55 info: websocket Authentication returns as =1
+11-06 14:52:55 info: ACCESS_OK is returned to ws client 
+11-06 14:52:55 info: [Login Successful][192.168.1.123]Client login successful
+11-06 14:52:55 debug: [192.168.1.123]Client has been validated and is now connected
+11-06 14:56:23 info: [192.168.1.123]Client reports that he is shutting down.
+11-06 14:56:23 err: [192.168.1.123]Closing Client Connection...
+11-06 14:56:23 info: [192.168.1.123]Shutting client down...
+11-06 14:58:10 info: New Client Connection Configured successfully.[93]
+11-06 14:58:10 err: Thread Created, New Client [-1946412280]
+11-06 14:58:10 info: [192.168.1.123]New Client Connected. Authenticating Client..
+11-06 14:58:10 debug: [192.168.1.123]Server responds with the following headers:
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: g0tixgw/4mMK04QunA7Uwf5Yar8=
+
+
+11-06 14:58:10 info: [192.168.1.123]Waiting for username and password from client.
+11-06 14:58:10 err: Handling platform  Authentication.
+11-06 14:58:10 info: Got response from CGI for token validation
+11-06 14:58:10 info: line = {"result":0,"reason":0}
+11-06 14:58:10 info: Got CGI result = 0, reason = 0
+11-06 14:58:10 info: Websocket is authenticated !!!
+11-06 14:58:10 info: websocket Authentication returns as =1
+11-06 14:58:10 info: ACCESS_OK is returned to ws client 
+11-06 14:58:10 info: [Login Successful][192.168.1.123]Client login successful
+11-06 14:58:10 debug: [192.168.1.123]Client has been validated and is now connected
+11-06 14:59:55 info: [192.168.1.123]Client reports that he is shutting down.
+11-06 14:59:55 err: [192.168.1.123]Closing Client Connection...
+11-06 14:59:55 info: [192.168.1.123]Shutting client down...
+11-06 21:55:51 info: New Client Connection Configured successfully.[93]
+11-06 21:55:51 err: Thread Created, New Client [-1946412280]
+11-06 21:55:51 info: [192.168.1.123]New Client Connected. Authenticating Client..
+11-06 21:55:51 debug: [192.168.1.123]Server responds with the following headers:
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: 8p/k8oIaV1m8OGQnGm/0oijGZx4=
+
+
+11-06 21:55:51 info: [192.168.1.123]Waiting for username and password from client.
+11-06 21:55:51 err: Handling platform  Authentication.
+11-06 21:55:51 info: Got response from CGI for token validation
+11-06 21:55:51 info: line = {"result":0,"reason":0}
+11-06 21:55:51 info: Got CGI result = 0, reason = 0
+11-06 21:55:51 info: Websocket is authenticated !!!
+11-06 21:55:51 info: websocket Authentication returns as =1
+11-06 21:55:51 info: ACCESS_OK is returned to ws client 
+11-06 21:55:51 info: [Login Successful][192.168.1.123]Client login successful
+11-06 21:55:51 debug: [192.168.1.123]Client has been validated and is now connected
+11-06 21:56:16 info: [192.168.1.123]Client reports that he is shutting down.
+11-06 21:56:16 err: [192.168.1.123]Closing Client Connection...
+11-06 21:56:16 info: [192.168.1.123]Shutting client down...
+11-06 21:56:34 info: New Client Connection Configured successfully.[93]
+11-06 21:56:34 err: Thread Created, New Client [-1946412280]
+11-06 21:56:34 info: [192.168.1.123]New Client Connected. Authenticating Client..
+11-06 21:56:34 debug: [192.168.1.123]Server responds with the following headers:
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: fRZ0WKm1A9Vf6Tct4Np1yZoSlEE=
+
+
+11-06 21:56:34 info: [192.168.1.123]Waiting for username and password from client.
+11-06 21:56:34 err: Handling platform  Authentication.
+11-06 21:56:34 info: Got response from CGI for token validation
+11-06 21:56:34 info: line = {"result":0,"reason":0}
+11-06 21:56:34 info: Got CGI result = 0, reason = 0
+11-06 21:56:34 info: Websocket is authenticated !!!
+11-06 21:56:34 info: websocket Authentication returns as =1
+11-06 21:56:34 info: ACCESS_OK is returned to ws client 
+11-06 21:56:34 info: [Login Successful][192.168.1.123]Client login successful
+11-06 21:56:34 debug: [192.168.1.123]Client has been validated and is now connected
+11-06 21:57:25 info: [192.168.1.123]Client reports that he is shutting down.
+11-06 21:57:25 err: [192.168.1.123]Closing Client Connection...
+11-06 21:57:25 info: [192.168.1.123]Shutting client down...
+11-06 22:00:16 info: New Client Connection Configured successfully.[93]
+11-06 22:00:16 err: Thread Created, New Client [-1946412280]
+11-06 22:00:16 info: [192.168.1.123]New Client Connected. Authenticating Client..
+11-06 22:00:16 debug: [192.168.1.123]Server responds with the following headers:
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: +OpunH63k3YFcaqxHfZCAVprM08=
+
+","mac":"26:14:¡
+11-06 22:00:16 info: [192.168.1.123]Waiting for username and password from client.
+11-06 22:00:16 err: Handling platform  Authentication.
+11-06 22:00:16 info: Got response from CGI for token validation
+11-06 22:00:17 info: line = {"result":0,"reason":0}
+11-06 22:00:17 info: Got CGI result = 0, reason = 0
+11-06 22:00:17 info: Websocket is authenticated !!!
+11-06 22:00:17 info: websocket Authentication returns as =1
+11-06 22:00:17 info: ACCESS_OK is returned to ws client 
+11-06 22:00:17 info: [Login Successful][192.168.1.123]Client login successful
+11-06 22:00:17 debug: [192.168.1.123]Client has been validated and is now connected
+11-06 22:00:18 info: [192.168.1.123]Client reports that he is shutting down.
+11-06 22:00:18 err: [192.168.1.123]Closing Client Connection...
+11-06 22:00:18 info: [192.168.1.123]Shutting client down...

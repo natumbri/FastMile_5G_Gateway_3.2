@@ -1,0 +1,15 @@
+Package: liblzo2
+Version: 2.10-4
+Depends: libc
+Provides: liblzo
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/libs/lzo
+SourceName: liblzo
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+Section: libs
+SourceDateEpoch: 1649813324
+ABIVersion: 2
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 48319
+Description:  LZO is a data compression library which is suitable for data de-/compression
+ in real-time. This means it favours speed over compression ratio.

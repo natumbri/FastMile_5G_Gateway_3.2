@@ -1,0 +1,4 @@
+network.loopback.up='1'
+network.loopback.ifname='lo'
+network.lan.up='1'
+network.lan.ifname='br-lan'

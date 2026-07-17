@@ -1,0 +1,819 @@
+2025-11-06T12:46:54.667088+00:00 [debug] WM_CGI 29312  [service_function]: call entered
+2025-11-06T12:46:54.667156+00:00 [debug] WM_CGI 29312  [service_function]: PostBuf is {"version":1,"csrf_token":null,"id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T12:46:54.667809+00:00 [debug] WM_CGI 29312  [service_function]: lookup successs
+2025-11-06T12:46:54.741437+00:00 [debug] WM_CGI 29312  [service_function]: servicefunction_cb entered
+2025-11-06T12:46:54.741782+00:00 [debug] WM_CGI 29312  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:47:20.193584+00:00 [debug] WM_CGI 29714  [service_function]: call entered
+2025-11-06T12:47:20.193632+00:00 [debug] WM_CGI 29714  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T12:47:20.194129+00:00 [debug] WM_CGI 29714  [service_function]: lookup successs
+2025-11-06T12:47:20.598534+00:00 [debug] WM_CGI 29714  [service_function]: servicefunction_cb entered
+2025-11-06T12:47:20.598620+00:00 [debug] WM_CGI 29714  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:47:35.660592+00:00 [debug] WM_CGI 30226  [service_function]: call entered
+2025-11-06T12:47:35.660642+00:00 [debug] WM_CGI 30226  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetCAState","paralist":[]}
+2025-11-06T12:47:35.661147+00:00 [debug] WM_CGI 30226  [service_function]: lookup successs
+2025-11-06T12:47:35.717530+00:00 [debug] WM_CGI 30226  [service_function]: servicefunction_cb entered
+2025-11-06T12:47:35.717658+00:00 [debug] WM_CGI 30226  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:47:40.623616+00:00 [debug] WM_CGI 30309  [service_function]: call entered
+2025-11-06T12:47:40.623666+00:00 [debug] WM_CGI 30309  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSMSList","paralist":[]}
+2025-11-06T12:47:40.624180+00:00 [debug] WM_CGI 30309  [service_function]: lookup successs
+2025-11-06T12:47:40.647549+00:00 [debug] WM_CGI 30309  [service_function]: servicefunction_cb entered
+2025-11-06T12:47:40.647624+00:00 [debug] WM_CGI 30309  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:47:47.740675+00:00 [debug] WM_CGI 30429  [service_function]: call entered
+2025-11-06T12:47:47.740724+00:00 [debug] WM_CGI 30429  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T12:47:47.741274+00:00 [debug] WM_CGI 30429  [service_function]: lookup successs
+2025-11-06T12:47:48.009143+00:00 [debug] WM_CGI 30429  [service_function]: servicefunction_cb entered
+2025-11-06T12:47:48.009255+00:00 [debug] WM_CGI 30429  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:47:50.569486+00:00 [debug] WM_CGI 30502  [service_function]: call entered
+2025-11-06T12:47:50.569539+00:00 [debug] WM_CGI 30502  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T12:47:50.570140+00:00 [debug] WM_CGI 30502  [service_function]: lookup successs
+2025-11-06T12:47:50.824696+00:00 [debug] WM_CGI 30502  [service_function]: servicefunction_cb entered
+2025-11-06T12:47:50.824802+00:00 [debug] WM_CGI 30502  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:47:52.795569+00:00 [debug] WM_CGI 30767  [service_function]: call entered
+2025-11-06T12:47:52.795619+00:00 [debug] WM_CGI 30767  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T12:47:52.796126+00:00 [debug] WM_CGI 30767  [service_function]: lookup successs
+2025-11-06T12:47:53.053402+00:00 [debug] WM_CGI 30767  [service_function]: servicefunction_cb entered
+2025-11-06T12:47:53.053506+00:00 [debug] WM_CGI 30767  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:47:54.828034+00:00 [debug] WM_CGI 30887  [service_function]: call entered
+2025-11-06T12:47:54.828080+00:00 [debug] WM_CGI 30887  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T12:47:54.828554+00:00 [debug] WM_CGI 30887  [service_function]: lookup successs
+2025-11-06T12:47:55.085147+00:00 [debug] WM_CGI 30887  [service_function]: servicefunction_cb entered
+2025-11-06T12:47:55.085249+00:00 [debug] WM_CGI 30887  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:48:04.414372+00:00 [debug] WM_CGI 31059  [service_function]: call entered
+2025-11-06T12:48:04.414416+00:00 [debug] WM_CGI 31059  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetAPN","paralist":[{"APNInstanceID":0}]}
+2025-11-06T12:48:04.414514+00:00 [debug] WM_CGI 31061  [service_function]: call entered
+2025-11-06T12:48:04.414606+00:00 [debug] WM_CGI 31061  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T12:48:04.414668+00:00 [debug] WM_CGI 31058  [service_function]: call entered
+2025-11-06T12:48:04.414706+00:00 [debug] WM_CGI 31058  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetLanItfInfo","paralist":[{"LANItfType":1,"LANItfInstanceID":0}]}
+2025-11-06T12:48:04.415306+00:00 [debug] WM_CGI 31058  [service_function]: lookup successs
+2025-11-06T12:48:04.415446+00:00 [debug] WM_CGI 31059  [service_function]: lookup successs
+2025-11-06T12:48:04.415451+00:00 [debug] WM_CGI 31061  [service_function]: lookup successs
+2025-11-06T12:48:04.474493+00:00 [debug] WM_CGI 31059  [service_function]: servicefunction_cb entered
+2025-11-06T12:48:04.474605+00:00 [debug] WM_CGI 31059  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:48:04.574486+00:00 [debug] WM_CGI 31061  [service_function]: servicefunction_cb entered
+2025-11-06T12:48:04.574641+00:00 [debug] WM_CGI 31061  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:48:04.642020+00:00 [debug] WM_CGI 31058  [service_function]: servicefunction_cb entered
+2025-11-06T12:48:04.642106+00:00 [debug] WM_CGI 31058  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:48:14.689574+00:00 [debug] WM_CGI 31248  [service_function]: call entered
+2025-11-06T12:48:14.689627+00:00 [debug] WM_CGI 31248  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWANAccessMode","paralist":[]}
+2025-11-06T12:48:14.690233+00:00 [debug] WM_CGI 31248  [service_function]: lookup successs
+2025-11-06T12:48:14.693493+00:00 [debug] WM_CGI 31249  [service_function]: call entered
+2025-11-06T12:48:14.693546+00:00 [debug] WM_CGI 31249  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetEthernetWANConnectionConfig","paralist":[{"EthWANInstanceID":0}]}
+2025-11-06T12:48:14.694074+00:00 [debug] WM_CGI 31249  [service_function]: lookup successs
+2025-11-06T12:48:14.714127+00:00 [debug] WM_CGI 31248  [service_function]: servicefunction_cb entered
+2025-11-06T12:48:14.714210+00:00 [debug] WM_CGI 31248  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:48:14.721407+00:00 [debug] WM_CGI 31249  [service_function]: servicefunction_cb entered
+2025-11-06T12:48:14.721498+00:00 [debug] WM_CGI 31249  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:48:46.357695+00:00 [debug] WM_CGI 31903  [service_function]: call entered
+2025-11-06T12:48:46.357788+00:00 [debug] WM_CGI 31903  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWANAccessMode","paralist":[]}
+2025-11-06T12:48:46.358311+00:00 [debug] WM_CGI 31903  [service_function]: lookup successs
+2025-11-06T12:48:46.359158+00:00 [debug] WM_CGI 31904  [service_function]: call entered
+2025-11-06T12:48:46.359206+00:00 [debug] WM_CGI 31904  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetEthernetWANConnectionConfig","paralist":[{"EthWANInstanceID":0}]}
+2025-11-06T12:48:46.359741+00:00 [debug] WM_CGI 31904  [service_function]: lookup successs
+2025-11-06T12:48:46.381521+00:00 [debug] WM_CGI 31903  [service_function]: servicefunction_cb entered
+2025-11-06T12:48:46.381605+00:00 [debug] WM_CGI 31903  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:48:46.387720+00:00 [debug] WM_CGI 31904  [service_function]: servicefunction_cb entered
+2025-11-06T12:48:46.387817+00:00 [debug] WM_CGI 31904  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:10.546421+00:00 [debug] WM_CGI 5610  [service_function]: call entered
+2025-11-06T12:53:10.546538+00:00 [debug] WM_CGI 5610  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSpeedTestResult","paralist":[{"History":"true"}]}
+2025-11-06T12:53:10.547095+00:00 [debug] WM_CGI 5610  [service_function]: lookup successs
+2025-11-06T12:53:10.558974+00:00 [debug] WM_CGI 5612  [service_function]: call entered
+2025-11-06T12:53:10.559021+00:00 [debug] WM_CGI 5612  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSpeedTestResult","paralist":[{"History":"false"}]}
+2025-11-06T12:53:10.559506+00:00 [debug] WM_CGI 5612  [service_function]: lookup successs
+2025-11-06T12:53:10.571464+00:00 [debug] WM_CGI 5610  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:10.571565+00:00 [debug] WM_CGI 5610  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:10.583565+00:00 [debug] WM_CGI 5612  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:10.583676+00:00 [debug] WM_CGI 5612  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:10.626350+00:00 [debug] WM_CGI 5620  [service_function]: call entered
+2025-11-06T12:53:10.626398+00:00 [debug] WM_CGI 5620  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSpeedTestResult","paralist":[{"History":"true"}]}
+2025-11-06T12:53:10.626884+00:00 [debug] WM_CGI 5620  [service_function]: lookup successs
+2025-11-06T12:53:10.650604+00:00 [debug] WM_CGI 5620  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:10.650702+00:00 [debug] WM_CGI 5620  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:21.565081+00:00 [debug] WM_CGI 5924  [service_function]: call entered
+2025-11-06T12:53:21.565173+00:00 [debug] WM_CGI 5924  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"StartSpeedTest","paralist":[]}
+2025-11-06T12:53:21.565662+00:00 [debug] WM_CGI 5924  [service_function]: lookup successs
+2025-11-06T12:53:21.591528+00:00 [debug] WM_CGI 5924  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:21.592292+00:00 [debug] WM_CGI 5924  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:23.633232+00:00 [debug] WM_CGI 6063  [service_function]: call entered
+2025-11-06T12:53:23.633276+00:00 [debug] WM_CGI 6063  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSpeedTestResult","paralist":[{"History":"false"}]}
+2025-11-06T12:53:23.633735+00:00 [debug] WM_CGI 6063  [service_function]: lookup successs
+2025-11-06T12:53:23.657579+00:00 [debug] WM_CGI 6063  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:23.657680+00:00 [debug] WM_CGI 6063  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:23.694089+00:00 [debug] WM_CGI 6067  [service_function]: call entered
+2025-11-06T12:53:23.694138+00:00 [debug] WM_CGI 6067  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSpeedTestResult","paralist":[{"History":"true"}]}
+2025-11-06T12:53:23.694639+00:00 [debug] WM_CGI 6067  [service_function]: lookup successs
+2025-11-06T12:53:23.719025+00:00 [debug] WM_CGI 6067  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:23.719144+00:00 [debug] WM_CGI 6067  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:31.514545+00:00 [debug] WM_CGI 6151  [service_function]: call entered
+2025-11-06T12:53:31.514600+00:00 [debug] WM_CGI 6151  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSIMSelectionPolicy","paralist":[]}
+2025-11-06T12:53:31.515207+00:00 [debug] WM_CGI 6151  [service_function]: lookup successs
+2025-11-06T12:53:31.527085+00:00 [debug] WM_CGI 6152  [service_function]: call entered
+2025-11-06T12:53:31.527134+00:00 [debug] WM_CGI 6152  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T12:53:31.527631+00:00 [debug] WM_CGI 6152  [service_function]: lookup successs
+2025-11-06T12:53:31.529407+00:00 [debug] WM_CGI 6151  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:31.529482+00:00 [debug] WM_CGI 6151  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:31.539920+00:00 [debug] WM_CGI 6154  [service_function]: call entered
+2025-11-06T12:53:31.540146+00:00 [debug] WM_CGI 6154  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSIMInfo","paralist":[]}
+2025-11-06T12:53:31.540886+00:00 [debug] WM_CGI 6154  [service_function]: lookup successs
+2025-11-06T12:53:31.599934+00:00 [debug] WM_CGI 6168  [service_function]: call entered
+2025-11-06T12:53:31.599977+00:00 [debug] WM_CGI 6168  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetModemLogMode","paralist":[]}
+2025-11-06T12:53:31.600261+00:00 [debug] WM_CGI 6154  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:31.600345+00:00 [debug] WM_CGI 6154  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:31.601402+00:00 [debug] WM_CGI 6168  [service_function]: lookup successs
+2025-11-06T12:53:31.601715+00:00 [debug] WM_CGI 6168  [service_function]: ubus_invoke return value is 3
+2025-11-06T12:53:31.601778+00:00 [err] WM_CGI 6168  [service_function]: error when call ubus interface , function 
+2025-11-06T12:53:31.675779+00:00 [debug] WM_CGI 6152  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:31.675872+00:00 [debug] WM_CGI 6152  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:53:57.856626+00:00 [debug] WM_CGI 6835  [service_function]: call entered
+2025-11-06T12:53:57.856675+00:00 [debug] WM_CGI 6835  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T12:53:57.857138+00:00 [debug] WM_CGI 6835  [service_function]: lookup successs
+2025-11-06T12:53:58.255835+00:00 [debug] WM_CGI 6835  [service_function]: servicefunction_cb entered
+2025-11-06T12:53:58.255923+00:00 [debug] WM_CGI 6835  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:54:18.738504+00:00 [debug] WM_CGI 7190  [service_function]: call entered
+2025-11-06T12:54:18.738558+00:00 [debug] WM_CGI 7190  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T12:54:18.739067+00:00 [debug] WM_CGI 7190  [service_function]: lookup successs
+2025-11-06T12:54:19.002036+00:00 [debug] WM_CGI 7190  [service_function]: servicefunction_cb entered
+2025-11-06T12:54:19.002140+00:00 [debug] WM_CGI 7190  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:54:21.291341+00:00 [debug] WM_CGI 7345  [service_function]: call entered
+2025-11-06T12:54:21.291398+00:00 [debug] WM_CGI 7345  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWANAccessMode","paralist":[]}
+2025-11-06T12:54:21.292332+00:00 [debug] WM_CGI 7345  [service_function]: lookup successs
+2025-11-06T12:54:21.295140+00:00 [debug] WM_CGI 7346  [service_function]: call entered
+2025-11-06T12:54:21.295192+00:00 [debug] WM_CGI 7346  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetEthernetWANConnectionConfig","paralist":[{"EthWANInstanceID":0}]}
+2025-11-06T12:54:21.295732+00:00 [debug] WM_CGI 7346  [service_function]: lookup successs
+2025-11-06T12:54:21.317158+00:00 [debug] WM_CGI 7345  [service_function]: servicefunction_cb entered
+2025-11-06T12:54:21.317505+00:00 [debug] WM_CGI 7345  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:54:21.329467+00:00 [debug] WM_CGI 7346  [service_function]: servicefunction_cb entered
+2025-11-06T12:54:21.329556+00:00 [debug] WM_CGI 7346  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:54:50.336494+00:00 [debug] WM_CGI 7903  [service_function]: call entered
+2025-11-06T12:54:50.336691+00:00 [debug] WM_CGI 7903  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWANAccessMode","paralist":[]}
+2025-11-06T12:54:50.337197+00:00 [debug] WM_CGI 7903  [service_function]: lookup successs
+2025-11-06T12:54:50.338050+00:00 [debug] WM_CGI 7904  [service_function]: call entered
+2025-11-06T12:54:50.338208+00:00 [debug] WM_CGI 7904  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetEthernetWANConnectionConfig","paralist":[{"EthWANInstanceID":0}]}
+2025-11-06T12:54:50.339351+00:00 [debug] WM_CGI 7904  [service_function]: lookup successs
+2025-11-06T12:54:50.361018+00:00 [debug] WM_CGI 7903  [service_function]: servicefunction_cb entered
+2025-11-06T12:54:50.361390+00:00 [debug] WM_CGI 7903  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:54:50.371882+00:00 [debug] WM_CGI 7904  [service_function]: servicefunction_cb entered
+2025-11-06T12:54:50.371969+00:00 [debug] WM_CGI 7904  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:55:56.579070+00:00 [debug] WM_CGI 9458  [service_function]: call entered
+2025-11-06T12:55:56.579115+00:00 [debug] WM_CGI 9458  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T12:55:56.579558+00:00 [debug] WM_CGI 9458  [service_function]: lookup successs
+2025-11-06T12:55:56.838059+00:00 [debug] WM_CGI 9458  [service_function]: servicefunction_cb entered
+2025-11-06T12:55:56.838245+00:00 [debug] WM_CGI 9458  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:56:20.780364+00:00 [debug] WM_CGI 9829  [service_function]: call entered
+2025-11-06T12:56:20.780528+00:00 [debug] WM_CGI 9829  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSIMSelectionPolicy","paralist":[]}
+2025-11-06T12:56:20.781113+00:00 [debug] WM_CGI 9829  [service_function]: lookup successs
+2025-11-06T12:56:20.788284+00:00 [debug] WM_CGI 9830  [service_function]: call entered
+2025-11-06T12:56:20.788472+00:00 [debug] WM_CGI 9830  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSIMInfo","paralist":[]}
+2025-11-06T12:56:20.789172+00:00 [debug] WM_CGI 9830  [service_function]: lookup successs
+2025-11-06T12:56:20.802252+00:00 [debug] WM_CGI 9829  [service_function]: servicefunction_cb entered
+2025-11-06T12:56:20.802330+00:00 [debug] WM_CGI 9829  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:56:20.808874+00:00 [debug] WM_CGI 9833  [service_function]: call entered
+2025-11-06T12:56:20.808928+00:00 [debug] WM_CGI 9833  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T12:56:20.809480+00:00 [debug] WM_CGI 9833  [service_function]: lookup successs
+2025-11-06T12:56:20.862339+00:00 [debug] WM_CGI 9830  [service_function]: servicefunction_cb entered
+2025-11-06T12:56:20.862436+00:00 [debug] WM_CGI 9830  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:56:20.868763+00:00 [debug] WM_CGI 9843  [service_function]: call entered
+2025-11-06T12:56:20.868836+00:00 [debug] WM_CGI 9843  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetModemLogMode","paralist":[]}
+2025-11-06T12:56:20.869583+00:00 [debug] WM_CGI 9843  [service_function]: lookup successs
+2025-11-06T12:56:20.869972+00:00 [debug] WM_CGI 9843  [service_function]: ubus_invoke return value is 3
+2025-11-06T12:56:20.870033+00:00 [err] WM_CGI 9843  [service_function]: error when call ubus interface , function 
+2025-11-06T12:56:20.953763+00:00 [debug] WM_CGI 9833  [service_function]: servicefunction_cb entered
+2025-11-06T12:56:20.953846+00:00 [debug] WM_CGI 9833  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:57:04.018221+00:00 [debug] WM_CGI 11283  [service_function]: call entered
+2025-11-06T12:57:04.018271+00:00 [debug] WM_CGI 11283  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T12:57:04.018727+00:00 [debug] WM_CGI 11283  [service_function]: lookup successs
+2025-11-06T12:57:04.271374+00:00 [debug] WM_CGI 11283  [service_function]: servicefunction_cb entered
+2025-11-06T12:57:04.271474+00:00 [debug] WM_CGI 11283  [service_function]: ubus_invoke return value is 0
+2025-11-06T12:59:51.135663+00:00 [debug] WM_CGI 14679  [service_function]: call entered
+2025-11-06T12:59:51.135726+00:00 [debug] WM_CGI 14679  [service_function]: PostBuf is {"version":1,"csrf_token":"aUYtsXfxjtAdwfDT","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T12:59:51.136516+00:00 [debug] WM_CGI 14679  [service_function]: lookup successs
+2025-11-06T12:59:51.236035+00:00 [debug] WM_CGI 14679  [service_function]: servicefunction_cb entered
+2025-11-06T12:59:51.236397+00:00 [debug] WM_CGI 14679  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:01:33.754308+00:00 [debug] WM_CGI 16948  [service_function]: call entered
+2025-11-06T13:01:33.754612+00:00 [debug] WM_CGI 16948  [service_function]: PostBuf is {"version":1,"csrf_token":null,"id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T13:01:33.756805+00:00 [debug] WM_CGI 16948  [service_function]: lookup successs
+2025-11-06T13:01:33.824072+00:00 [debug] WM_CGI 16948  [service_function]: servicefunction_cb entered
+2025-11-06T13:01:33.824383+00:00 [debug] WM_CGI 16948  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:02:22.433797+00:00 [debug] WM_CGI 18131  [service_function]: call entered
+2025-11-06T13:02:22.433844+00:00 [debug] WM_CGI 18131  [service_function]: PostBuf is {"version":1,"csrf_token":"iCQXTKmJckXiDoex","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWANAccessMode","paralist":[]}
+2025-11-06T13:02:22.434401+00:00 [debug] WM_CGI 18131  [service_function]: lookup successs
+2025-11-06T13:02:22.435233+00:00 [debug] WM_CGI 18132  [service_function]: call entered
+2025-11-06T13:02:22.435280+00:00 [debug] WM_CGI 18132  [service_function]: PostBuf is {"version":1,"csrf_token":"iCQXTKmJckXiDoex","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetEthernetWANConnectionConfig","paralist":[{"EthWANInstanceID":0}]}
+2025-11-06T13:02:22.435792+00:00 [debug] WM_CGI 18132  [service_function]: lookup successs
+2025-11-06T13:02:22.457271+00:00 [debug] WM_CGI 18131  [service_function]: servicefunction_cb entered
+2025-11-06T13:02:22.457405+00:00 [debug] WM_CGI 18131  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:02:22.461685+00:00 [debug] WM_CGI 18132  [service_function]: servicefunction_cb entered
+2025-11-06T13:02:22.461771+00:00 [debug] WM_CGI 18132  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:08:28.464070+00:00 [debug] WM_CGI 25650  [service_function]: call entered
+2025-11-06T13:08:28.464138+00:00 [debug] WM_CGI 25650  [service_function]: PostBuf is {"version":1,"csrf_token":"iCQXTKmJckXiDoex","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T13:08:28.464842+00:00 [debug] WM_CGI 25650  [service_function]: lookup successs
+2025-11-06T13:08:28.532675+00:00 [debug] WM_CGI 25650  [service_function]: servicefunction_cb entered
+2025-11-06T13:08:28.532849+00:00 [debug] WM_CGI 25650  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:11:37.837129+00:00 [debug] WM_CGI 29604  [service_function]: call entered
+2025-11-06T13:11:37.837316+00:00 [debug] WM_CGI 29604  [service_function]: PostBuf is {"version":1,"csrf_token":null,"id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T13:11:37.837963+00:00 [debug] WM_CGI 29604  [service_function]: lookup successs
+2025-11-06T13:11:37.910664+00:00 [debug] WM_CGI 29604  [service_function]: servicefunction_cb entered
+2025-11-06T13:11:37.910929+00:00 [debug] WM_CGI 29604  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:12:14.106727+00:00 [debug] WM_CGI 30337  [service_function]: call entered
+2025-11-06T13:12:14.106774+00:00 [debug] WM_CGI 30337  [service_function]: PostBuf is {"version":1,"csrf_token":"UmHbOcMdmCgorctr","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T13:12:14.107247+00:00 [debug] WM_CGI 30337  [service_function]: lookup successs
+2025-11-06T13:12:14.366524+00:00 [debug] WM_CGI 30337  [service_function]: servicefunction_cb entered
+2025-11-06T13:12:14.366624+00:00 [debug] WM_CGI 30337  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:45:52.437839+00:00 [debug] WM_CGI 7835  [service_function]: call entered
+2025-11-06T13:45:52.437906+00:00 [debug] WM_CGI 7835  [service_function]: PostBuf is {"version":1,"csrf_token":null,"id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T13:45:52.438696+00:00 [debug] WM_CGI 7835  [service_function]: lookup successs
+2025-11-06T13:45:52.502504+00:00 [debug] WM_CGI 7835  [service_function]: servicefunction_cb entered
+2025-11-06T13:45:52.503505+00:00 [debug] WM_CGI 7835  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:45:59.614151+00:00 [debug] WM_CGI 7992  [service_function]: call entered
+2025-11-06T13:45:59.614334+00:00 [debug] WM_CGI 7992  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T13:45:59.615922+00:00 [debug] WM_CGI 7992  [service_function]: lookup successs
+2025-11-06T13:46:00.010836+00:00 [debug] WM_CGI 7992  [service_function]: servicefunction_cb entered
+2025-11-06T13:46:00.010922+00:00 [debug] WM_CGI 7992  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:46:04.996744+00:00 [debug] WM_CGI 8113  [service_function]: call entered
+2025-11-06T13:46:04.996800+00:00 [debug] WM_CGI 8113  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T13:46:04.997348+00:00 [debug] WM_CGI 8113  [service_function]: lookup successs
+2025-11-06T13:46:05.394865+00:00 [debug] WM_CGI 8113  [service_function]: servicefunction_cb entered
+2025-11-06T13:46:05.394953+00:00 [debug] WM_CGI 8113  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:48:30.541287+00:00 [debug] WM_CGI 11406  [service_function]: call entered
+2025-11-06T13:48:30.541343+00:00 [debug] WM_CGI 11406  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T13:48:30.541862+00:00 [debug] WM_CGI 11406  [service_function]: lookup successs
+2025-11-06T13:48:30.795115+00:00 [debug] WM_CGI 11406  [service_function]: servicefunction_cb entered
+2025-11-06T13:48:30.795227+00:00 [debug] WM_CGI 11406  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:48:32.067532+00:00 [debug] WM_CGI 11476  [service_function]: call entered
+2025-11-06T13:48:32.067577+00:00 [debug] WM_CGI 11476  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetBandSteeringConfig","paralist":[]}
+2025-11-06T13:48:32.068023+00:00 [debug] WM_CGI 11476  [service_function]: lookup successs
+2025-11-06T13:48:32.321512+00:00 [debug] WM_CGI 11476  [service_function]: servicefunction_cb entered
+2025-11-06T13:48:32.321615+00:00 [debug] WM_CGI 11476  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:49:04.659765+00:00 [debug] WM_CGI 12186  [service_function]: call entered
+2025-11-06T13:49:04.659812+00:00 [debug] WM_CGI 12186  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSMSList","paralist":[]}
+2025-11-06T13:49:04.660257+00:00 [debug] WM_CGI 12186  [service_function]: lookup successs
+2025-11-06T13:49:04.683554+00:00 [debug] WM_CGI 12186  [service_function]: servicefunction_cb entered
+2025-11-06T13:49:04.683632+00:00 [debug] WM_CGI 12186  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:49:19.749241+00:00 [debug] WM_CGI 12413  [service_function]: call entered
+2025-11-06T13:49:19.749381+00:00 [debug] WM_CGI 12413  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSIMSelectionPolicy","paralist":[]}
+2025-11-06T13:49:19.750322+00:00 [debug] WM_CGI 12413  [service_function]: lookup successs
+2025-11-06T13:49:19.766244+00:00 [debug] WM_CGI 12413  [service_function]: servicefunction_cb entered
+2025-11-06T13:49:19.766644+00:00 [debug] WM_CGI 12413  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:49:19.790947+00:00 [debug] WM_CGI 12416  [service_function]: call entered
+2025-11-06T13:49:19.790995+00:00 [debug] WM_CGI 12416  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetSIMInfo","paralist":[]}
+2025-11-06T13:49:19.791510+00:00 [debug] WM_CGI 12416  [service_function]: lookup successs
+2025-11-06T13:49:19.823279+00:00 [debug] WM_CGI 12416  [service_function]: servicefunction_cb entered
+2025-11-06T13:49:19.823395+00:00 [debug] WM_CGI 12416  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:49:19.825128+00:00 [debug] WM_CGI 12427  [service_function]: call entered
+2025-11-06T13:49:19.825190+00:00 [debug] WM_CGI 12427  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetModemLogMode","paralist":[]}
+2025-11-06T13:49:19.827672+00:00 [debug] WM_CGI 12427  [service_function]: lookup successs
+2025-11-06T13:49:19.828110+00:00 [debug] WM_CGI 12427  [service_function]: ubus_invoke return value is 3
+2025-11-06T13:49:19.828270+00:00 [err] WM_CGI 12427  [service_function]: error when call ubus interface , function 
+2025-11-06T13:49:19.828819+00:00 [debug] WM_CGI 12417  [service_function]: call entered
+2025-11-06T13:49:19.828878+00:00 [debug] WM_CGI 12417  [service_function]: PostBuf is {"version":1,"csrf_token":"HERVzdsTWHRZOwKk","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T13:49:19.829539+00:00 [debug] WM_CGI 12417  [service_function]: lookup successs
+2025-11-06T13:49:19.955522+00:00 [debug] WM_CGI 12417  [service_function]: servicefunction_cb entered
+2025-11-06T13:49:19.955608+00:00 [debug] WM_CGI 12417  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:52:44.514209+00:00 [info] CGI 16741 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T13:52:44.514216+00:00 [info] CGI 16740 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T13:52:44.557532+00:00 [info] CGI 16740 [cgi-app]: Login_Chk whwGwUniqOpid : FWAG
+2025-11-06T13:52:44.557648+00:00 [info] CGI 16740 [cgi-app]:Web mobileapp prechk meshctrl Root Version[5.5] Model[FastMile 5G Gateway 3.2] State[2]
+2025-11-06T13:52:44.578092+00:00 [info] CGI 16741 [cgi-app]: Login_Chk whwGwUniqOpid : FWAG
+2025-11-06T13:52:44.578207+00:00 [info] CGI 16741 [cgi-app]:Web mobileapp prechk meshctrl Root Version[5.5] Model[FastMile 5G Gateway 3.2] State[2]
+2025-11-06T13:52:44.601333+00:00 [info] CGI 16740 [cgi-app]:Web mobileapp login getWhwOnBoardStatus get: 0
+2025-11-06T13:52:44.605336+00:00 [info] CGI 16741 [cgi-app]:Web mobileapp login getWhwOnBoardStatus get: 0
+2025-11-06T13:52:54.551252+00:00 [info] CGI 17133 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T13:52:54.603209+00:00 [info] CGI 17133 [cgi-app]:Web Mobileapp user<aXXXX> acc<user> login ok idx:1 for srcip:192.168.1.123 http200 sid:LzXrXXX
+2025-11-06T13:52:54.756814+00:00 [info] CGI 17143 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T13:52:54.760038+00:00 [info] CGI 17143 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T13:52:54.760087+00:00 [info] CGI 17143 [cgi-app]:line 1 #015
+2025-11-06T13:52:54.810687+00:00 [info] CGI 17144 [cgi-app]:Web Mobileapp RGW getdevcap devname FastMile 5G Gateway 3.2:RGW rgw colidx:0
+2025-11-06T13:52:54.872599+00:00 [info] CGI 17144 [cgi-app]:Web Mobileapp plasmodium retry not scheduled
+2025-11-06T13:52:54.872917+00:00 [info] CGI 17144 [cgi-app]:Web Mobileapp cap no cloud url configured
+2025-11-06T13:52:54.872962+00:00 [info] CGI 17144 [cgi-app]:Web Mobileapp cloudlessSupport = 1
+2025-11-06T13:52:54.924027+00:00 [info] CGI 17163 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T13:52:54.975710+00:00 [info] CGI 17163 [cgi-app]:Web Mobileapp user<aXXXX> acc<user> login ok idx:1 for srcip:192.168.1.123 http200 sid:hihKXXX
+2025-11-06T13:52:55.065220+00:00 [info] CGI 17176 [cgi-app]:Web Mobileapp RGW getdevcap devname FastMile 5G Gateway 3.2:RGW rgw colidx:0
+2025-11-06T13:52:55.129592+00:00 [info] CGI 17176 [cgi-app]:Web Mobileapp plasmodium retry not scheduled
+2025-11-06T13:52:55.129880+00:00 [info] CGI 17176 [cgi-app]:Web Mobileapp cap no cloud url configured
+2025-11-06T13:52:55.129944+00:00 [info] CGI 17176 [cgi-app]:Web Mobileapp cloudlessSupport = 1
+2025-11-06T13:52:55.233279+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:52:55.263172+00:00 [info] CGI 17197 [cgi-app]:Web MobileApp websoc_session_app call entered Session_AUTH{Mobile}:600
+2025-11-06T13:52:55.263260+00:00 [info] CGI 17197 [cgi-app]:Web MobileApp websoc_session_app cmd:Session_AUTH entered
+2025-11-06T13:52:55.263295+00:00 [info] CGI 17197 [cgi-app]: Auth Pswd is read from file
+2025-11-06T13:52:55.263438+00:00 [info] CGI 17197 [cgi-app]: close password file
+2025-11-06T13:52:55.263494+00:00 [info] CGI 17197 [cgi-app]:for  Mobileapp WebSocket auth verify request.
+2025-11-06T13:52:55.272551+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:52:55.308893+00:00 [info] CGI 17197 [cgi-app]: returns  nal_handleUserAccount valid StatusCode
+2025-11-06T13:52:55.308953+00:00 [info] CGI 17197 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:
+2025-11-06T13:52:55.309174+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:52:55.310804+00:00 [info] CGI 17197 [cgi-app]:Web MobileApp websoc_session_app command=Session_AUTH{Mobile} timeout=600 result=0
+2025-11-06T13:52:55.346398+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:52:55.384456+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:52:55.424752+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:52:55.424805+00:00 [info] CGI 17199 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T13:52:55.424848+00:00 [info] CGI 17199 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T13:52:55.426948+00:00 [info] CGI 17199 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T13:52:55.469373+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:52:55.545282+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:52:55.624238+00:00 [info] CGI 17193 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:52:56.218465+00:00 [info] CGI 17208 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T13:52:56.222051+00:00 [info] CGI 17208 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T13:52:56.222096+00:00 [info] CGI 17208 [cgi-app]:line 1 #015
+2025-11-06T13:52:56.232524+00:00 [info] CGI 17209 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:52:56.283793+00:00 [info] CGI 17209 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:52:56.300866+00:00 [info] CGI 17209 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:53:14.496924+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:53:14.542301+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:53:14.579037+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:14.617333+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:14.655338+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:14.694896+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:53:14.732974+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:14.771108+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:14.809103+00:00 [info] CGI 17478 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:24.684175+00:00 [info] CGI 17819 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T13:53:24.687487+00:00 [info] CGI 17819 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T13:53:24.687531+00:00 [info] CGI 17819 [cgi-app]:line 1 #015
+2025-11-06T13:53:44.701611+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:53:44.936619+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:53:44.975634+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:45.012855+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:45.048719+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:45.086690+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:53:45.124950+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:45.163537+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:45.200444+00:00 [info] CGI 18114 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:53:50.374157+00:00 [info] CGI 18226 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:53:50.424938+00:00 [info] CGI 18226 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:53:50.441878+00:00 [info] CGI 18226 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:54:00.691525+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:54:00.732934+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:54:00.770708+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:00.808132+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:00.846491+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:00.885715+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:54:00.921753+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:00.958666+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:00.994764+00:00 [info] CGI 18568 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:06.142257+00:00 [info] CGI 18619 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T13:54:06.142315+00:00 [info] CGI 18619 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T13:54:06.144132+00:00 [info] CGI 18619 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T13:54:11.201122+00:00 [info] CGI 18717 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T13:54:13.714344+00:00 [info] CGI 18734 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T13:54:13.717763+00:00 [info] CGI 18734 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T13:54:13.717820+00:00 [info] CGI 18734 [cgi-app]:line 1 #015
+2025-11-06T13:54:15.617538+00:00 [info] CGI 18755 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:54:15.668816+00:00 [info] CGI 18755 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:54:15.686145+00:00 [info] CGI 18755 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:54:35.749431+00:00 [info] CGI 19254 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:54:35.799976+00:00 [info] CGI 19254 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:54:35.816664+00:00 [info] CGI 19254 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:54:44.180481+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:54:44.185326+00:00 [info] CGI 19393 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T13:54:44.185466+00:00 [info] CGI 19393 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T13:54:44.187317+00:00 [info] CGI 19393 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T13:54:44.225537+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:54:44.301516+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:44.380270+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:44.457311+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:44.501014+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:54:44.537333+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:44.573448+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:44.611162+00:00 [info] CGI 19392 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:57.893718+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:54:57.934135+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:54:57.971138+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:58.008605+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:58.045882+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:58.083608+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:54:58.120029+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:58.157196+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:54:58.194568+00:00 [info] CGI 19765 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:02.690816+00:00 [info] CGI 19805 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:55:02.743264+00:00 [info] CGI 19805 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:55:02.759999+00:00 [info] CGI 19805 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:55:03.384640+00:00 [info] CGI 19841 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:55:03.416751+00:00 [info] CGI 19841 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:55:03.433114+00:00 [info] CGI 19841 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:55:09.084836+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:55:09.126879+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:55:09.164808+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:09.201485+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:09.238784+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:09.277690+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:55:09.314728+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:09.351723+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:09.387898+00:00 [info] CGI 19929 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:13.724781+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:55:13.768128+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:55:13.805325+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:13.841133+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:13.877695+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:13.917104+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:55:13.955812+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:13.994002+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:14.031964+00:00 [info] CGI 19966 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:55:19.248462+00:00 [info] CGI 20098 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T13:55:19.248523+00:00 [info] CGI 20098 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T13:55:19.250302+00:00 [info] CGI 20098 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T13:55:24.307758+00:00 [info] CGI 20340 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T13:56:10.855452+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:56:10.901906+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:56:10.939365+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:10.975950+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:11.013178+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:11.051068+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:56:11.088335+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:11.125288+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:11.162354+00:00 [info] CGI 21243 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:16.282397+00:00 [info] CGI 21294 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:56:16.333352+00:00 [info] CGI 21294 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:56:16.350628+00:00 [info] CGI 21294 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:56:23.922598+00:00 [info] CGI 21622 [cgi-app]:Web MobileApp websoc_session_app call entered Session_STOP{Mobile}:
+2025-11-06T13:56:23.922653+00:00 [info] CGI 21622 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_STOP{Mobile}
+2025-11-06T13:56:23.924236+00:00 [info] CGI 21622 [cgi-app]:Web MobileApp websoc_session_app command=Session_STOP{Mobile} timeout= result=0
+2025-11-06T13:56:27.494017+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:56:27.538283+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:56:27.575112+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:27.612283+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:27.649323+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:27.687941+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:56:27.724901+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:27.761764+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:27.798697+00:00 [info] CGI 21655 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:56:33.498408+00:00 [info] CGI 21762 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T13:56:33.498471+00:00 [info] CGI 21762 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T13:56:33.499975+00:00 [info] CGI 21762 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T13:56:39.458783+00:00 [info] CGI 21821 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T13:58:09.031371+00:00 [info] CGI 23696 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T13:58:09.036286+00:00 [info] CGI 23697 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T13:58:09.078348+00:00 [info] CGI 23696 [cgi-app]: Login_Chk whwGwUniqOpid : FWAG
+2025-11-06T13:58:09.078631+00:00 [info] CGI 23696 [cgi-app]:Web mobileapp prechk meshctrl Root Version[5.5] Model[FastMile 5G Gateway 3.2] State[2]
+2025-11-06T13:58:09.079108+00:00 [info] CGI 23697 [cgi-app]: Login_Chk whwGwUniqOpid : FWAG
+2025-11-06T13:58:09.079353+00:00 [info] CGI 23697 [cgi-app]:Web mobileapp prechk meshctrl Root Version[5.5] Model[FastMile 5G Gateway 3.2] State[2]
+2025-11-06T13:58:09.126721+00:00 [info] CGI 23696 [cgi-app]:Web mobileapp login getWhwOnBoardStatus get: 1
+2025-11-06T13:58:09.131948+00:00 [info] CGI 23697 [cgi-app]:Web mobileapp login getWhwOnBoardStatus get: 1
+2025-11-06T13:58:09.259414+00:00 [info] CGI 23741 [cgi-app]:Web Mobileapp RGW getdevcap devname FastMile 5G Gateway 3.2:RGW rgw colidx:0
+2025-11-06T13:58:09.325556+00:00 [info] CGI 23741 [cgi-app]:Web Mobileapp plasmodium retry not scheduled
+2025-11-06T13:58:09.325839+00:00 [info] CGI 23741 [cgi-app]:Web Mobileapp cap no cloud url configured
+2025-11-06T13:58:09.325884+00:00 [info] CGI 23741 [cgi-app]:Web Mobileapp cloudlessSupport = 1
+2025-11-06T13:58:09.403981+00:00 [info] CGI 23771 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T13:58:09.458615+00:00 [info] CGI 23771 [cgi-app]:Web Mobileapp user<aXXXX> acc<user> login ok idx:1 for srcip:192.168.1.123 http200 sid:WLyFXXX
+2025-11-06T13:58:09.563883+00:00 [info] CGI 23793 [cgi-app]:Web Mobileapp RGW getdevcap devname FastMile 5G Gateway 3.2:RGW rgw colidx:0
+2025-11-06T13:58:09.626873+00:00 [info] CGI 23793 [cgi-app]:Web Mobileapp plasmodium retry not scheduled
+2025-11-06T13:58:09.627151+00:00 [info] CGI 23793 [cgi-app]:Web Mobileapp cap no cloud url configured
+2025-11-06T13:58:09.627195+00:00 [info] CGI 23793 [cgi-app]:Web Mobileapp cloudlessSupport = 1
+2025-11-06T13:58:09.754049+00:00 [debug] WM_CGI 23821  [service_function]: call entered
+2025-11-06T13:58:09.754114+00:00 [debug] WM_CGI 23821  [service_function]: PostBuf is {"version":5,"id":1,"method":"GenericServiceCall","interface":"Nokia.GenericService","service":"TrafficControl","function":"GetTrafficBlockStatus","paralist":[]}
+2025-11-06T13:58:09.754667+00:00 [debug] WM_CGI 23821  [service_function]: lookup successs
+2025-11-06T13:58:09.802101+00:00 [debug] WM_CGI 23821  [service_function]: servicefunction_cb entered
+2025-11-06T13:58:09.802175+00:00 [debug] WM_CGI 23821  [service_function]: ubus_invoke return value is 0
+2025-11-06T13:58:10.333269+00:00 [info] CGI 23859 [cgi-app]:Web MobileApp websoc_session_app call entered Session_AUTH{Mobile}:600
+2025-11-06T13:58:10.333366+00:00 [info] CGI 23859 [cgi-app]:Web MobileApp websoc_session_app cmd:Session_AUTH entered
+2025-11-06T13:58:10.333397+00:00 [info] CGI 23859 [cgi-app]: Auth Pswd is read from file
+2025-11-06T13:58:10.333456+00:00 [info] CGI 23859 [cgi-app]: close password file
+2025-11-06T13:58:10.333499+00:00 [info] CGI 23859 [cgi-app]:for  Mobileapp WebSocket auth verify request.
+2025-11-06T13:58:10.355402+00:00 [info] CGI 23859 [cgi-app]: returns  nal_handleUserAccount valid StatusCode
+2025-11-06T13:58:10.355459+00:00 [info] CGI 23859 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:
+2025-11-06T13:58:10.357153+00:00 [info] CGI 23859 [cgi-app]:Web MobileApp websoc_session_app command=Session_AUTH{Mobile} timeout=600 result=0
+2025-11-06T13:58:10.453893+00:00 [info] CGI 23861 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T13:58:10.453960+00:00 [info] CGI 23861 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T13:58:10.455555+00:00 [info] CGI 23861 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T13:58:11.379841+00:00 [info] CGI 23871 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T13:58:11.381864+00:00 [info] CGI 23872 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:58:11.396299+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:58:11.396788+00:00 [info] CGI 23871 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T13:58:11.396836+00:00 [info] CGI 23871 [cgi-app]:line 1 #015
+2025-11-06T13:58:11.451398+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:58:11.503902+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:11.519357+00:00 [info] CGI 23872 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:58:11.556316+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:11.592839+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:11.608544+00:00 [info] CGI 23872 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:58:11.646878+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:58:11.683466+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:11.727639+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:11.764480+00:00 [info] CGI 23870 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:31.351942+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:58:31.391377+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:58:31.427981+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:31.463717+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:31.500144+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:31.541121+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:58:31.579354+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:31.615778+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:31.651317+00:00 [info] CGI 24346 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:36.774087+00:00 [info] CGI 24421 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:58:36.824991+00:00 [info] CGI 24421 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:58:36.841630+00:00 [info] CGI 24421 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:58:47.106578+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:58:47.145748+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:58:47.182442+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:47.219550+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:47.256429+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:47.294894+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:58:47.332289+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:47.369554+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:47.406855+00:00 [info] CGI 24599 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:58:52.564616+00:00 [info] CGI 24839 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T13:58:52.564668+00:00 [info] CGI 24839 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T13:58:52.566193+00:00 [info] CGI 24839 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T13:58:57.620550+00:00 [info] CGI 24938 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T13:59:30.325455+00:00 [info] CGI 25590 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T13:59:30.328686+00:00 [info] CGI 25590 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T13:59:30.328734+00:00 [info] CGI 25590 [cgi-app]:line 1 #015
+2025-11-06T13:59:35.321405+00:00 [info] CGI 25631 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T13:59:35.324588+00:00 [info] CGI 25631 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T13:59:35.324637+00:00 [info] CGI 25631 [cgi-app]:line 1 #015
+2025-11-06T13:59:35.755404+00:00 [info] CGI 25641 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:59:35.805751+00:00 [info] CGI 25641 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:59:35.822884+00:00 [info] CGI 25641 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:59:38.340030+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:59:38.382316+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:59:38.419383+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:38.456774+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:38.494225+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:38.532988+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:59:38.570140+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:38.607708+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:38.643675+00:00 [info] CGI 25719 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:40.448524+00:00 [info] CGI 25742 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T13:59:40.448576+00:00 [info] CGI 25742 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T13:59:40.450063+00:00 [info] CGI 25742 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T13:59:44.315432+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T13:59:44.357053+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:59:44.393605+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:44.430736+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:44.468188+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:44.506896+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T13:59:44.543891+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:44.581127+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:44.618166+00:00 [info] CGI 25780 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T13:59:49.800026+00:00 [info] CGI 25890 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T13:59:49.851123+00:00 [info] CGI 25890 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T13:59:49.868195+00:00 [info] CGI 25890 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T13:59:55.153518+00:00 [info] CGI 26142 [cgi-app]:Web MobileApp websoc_session_app call entered Session_STOP{Mobile}:
+2025-11-06T13:59:55.153572+00:00 [info] CGI 26142 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_STOP{Mobile}
+2025-11-06T13:59:55.155176+00:00 [info] CGI 26142 [cgi-app]:Web MobileApp websoc_session_app command=Session_STOP{Mobile} timeout= result=0
+2025-11-06T20:55:50.382905+00:00 [info] CGI 25074 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T20:55:50.384518+00:00 [info] CGI 25075 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T20:55:50.427390+00:00 [info] CGI 25074 [cgi-app]: Login_Chk whwGwUniqOpid : FWAG
+2025-11-06T20:55:50.427505+00:00 [info] CGI 25074 [cgi-app]:Web mobileapp prechk meshctrl Root Version[5.5] Model[FastMile 5G Gateway 3.2] State[2]
+2025-11-06T20:55:50.447976+00:00 [info] CGI 25075 [cgi-app]: Login_Chk whwGwUniqOpid : FWAG
+2025-11-06T20:55:50.448101+00:00 [info] CGI 25075 [cgi-app]:Web mobileapp prechk meshctrl Root Version[5.5] Model[FastMile 5G Gateway 3.2] State[2]
+2025-11-06T20:55:50.471558+00:00 [info] CGI 25074 [cgi-app]:Web mobileapp login getWhwOnBoardStatus get: 1
+2025-11-06T20:55:50.475136+00:00 [info] CGI 25075 [cgi-app]:Web mobileapp login getWhwOnBoardStatus get: 1
+2025-11-06T20:55:50.551448+00:00 [info] CGI 25106 [cgi-app]:Web Mobileapp RGW getdevcap devname FastMile 5G Gateway 3.2:RGW rgw colidx:0
+2025-11-06T20:55:50.612159+00:00 [info] CGI 25106 [cgi-app]:Web Mobileapp plasmodium retry not scheduled
+2025-11-06T20:55:50.612452+00:00 [info] CGI 25106 [cgi-app]:Web Mobileapp cap no cloud url configured
+2025-11-06T20:55:50.612504+00:00 [info] CGI 25106 [cgi-app]:Web Mobileapp cloudlessSupport = 1
+2025-11-06T20:55:50.719091+00:00 [info] CGI 25123 [cgi-app]: Mobileapp login_app entered>>
+2025-11-06T20:55:50.770123+00:00 [info] CGI 25123 [cgi-app]:Web Mobileapp user<aXXXX> acc<user> login ok idx:1 for srcip:192.168.1.123 http200 sid:oIxRXXX
+2025-11-06T20:55:50.898634+00:00 [info] CGI 25136 [cgi-app]:Web Mobileapp RGW getdevcap devname FastMile 5G Gateway 3.2:RGW rgw colidx:0
+2025-11-06T20:55:50.962860+00:00 [info] CGI 25136 [cgi-app]:Web Mobileapp plasmodium retry not scheduled
+2025-11-06T20:55:50.963136+00:00 [info] CGI 25136 [cgi-app]:Web Mobileapp cap no cloud url configured
+2025-11-06T20:55:50.963181+00:00 [info] CGI 25136 [cgi-app]:Web Mobileapp cloudlessSupport = 1
+2025-11-06T20:55:51.026135+00:00 [debug] WM_CGI 25155  [service_function]: call entered
+2025-11-06T20:55:51.026206+00:00 [debug] WM_CGI 25155  [service_function]: PostBuf is {"version":5,"id":1,"method":"GenericServiceCall","interface":"Nokia.GenericService","service":"TrafficControl","function":"GetTrafficBlockStatus","paralist":[]}
+2025-11-06T20:55:51.026729+00:00 [debug] WM_CGI 25155  [service_function]: lookup successs
+2025-11-06T20:55:51.073606+00:00 [debug] WM_CGI 25155  [service_function]: servicefunction_cb entered
+2025-11-06T20:55:51.073701+00:00 [debug] WM_CGI 25155  [service_function]: ubus_invoke return value is 0
+2025-11-06T20:55:51.692954+00:00 [info] CGI 25179 [cgi-app]:Web MobileApp websoc_session_app call entered Session_AUTH{Mobile}:600
+2025-11-06T20:55:51.693047+00:00 [info] CGI 25179 [cgi-app]:Web MobileApp websoc_session_app cmd:Session_AUTH entered
+2025-11-06T20:55:51.693083+00:00 [info] CGI 25179 [cgi-app]: Auth Pswd is read from file
+2025-11-06T20:55:51.693141+00:00 [info] CGI 25179 [cgi-app]: close password file
+2025-11-06T20:55:51.693180+00:00 [info] CGI 25179 [cgi-app]:for  Mobileapp WebSocket auth verify request.
+2025-11-06T20:55:51.715570+00:00 [info] CGI 25179 [cgi-app]: returns  nal_handleUserAccount valid StatusCode
+2025-11-06T20:55:51.715622+00:00 [info] CGI 25179 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:
+2025-11-06T20:55:51.717725+00:00 [info] CGI 25179 [cgi-app]:Web MobileApp websoc_session_app command=Session_AUTH{Mobile} timeout=600 result=0
+2025-11-06T20:55:51.774628+00:00 [info] CGI 25181 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T20:55:51.774682+00:00 [info] CGI 25181 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T20:55:51.776346+00:00 [info] CGI 25181 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T20:55:52.711583+00:00 [info] CGI 25387 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T20:55:52.721914+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T20:55:52.724135+00:00 [info] CGI 25390 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T20:55:52.774267+00:00 [info] CGI 25390 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T20:55:52.774319+00:00 [info] CGI 25390 [cgi-app]:line 1 #015
+2025-11-06T20:55:52.777002+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:55:52.828234+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T20:55:52.843490+00:00 [info] CGI 25387 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T20:55:52.889052+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T20:55:52.937861+00:00 [info] CGI 25387 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T20:55:52.940505+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T20:55:52.977989+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:55:53.014526+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T20:55:53.051534+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T20:55:53.088567+00:00 [info] CGI 25386 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:12.738675+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T20:56:12.780483+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:56:12.817346+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:12.854140+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:12.893105+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:12.932821+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:56:12.969632+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:13.006053+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:13.043238+00:00 [info] CGI 25693 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:16.704362+00:00 [info] CGI 25783 [cgi-app]:Web MobileApp websoc_session_app call entered Session_STOP{Mobile}:
+2025-11-06T20:56:16.704413+00:00 [info] CGI 25783 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_STOP{Mobile}
+2025-11-06T20:56:16.705879+00:00 [info] CGI 25783 [cgi-app]:Web MobileApp websoc_session_app command=Session_STOP{Mobile} timeout= result=0
+2025-11-06T20:56:18.449439+00:00 [info] CGI 25800 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T20:56:18.498758+00:00 [info] CGI 25800 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T20:56:18.515116+00:00 [info] CGI 25800 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T20:56:30.425979+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T20:56:30.471551+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:56:30.512576+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:30.551708+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:30.588032+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:30.625448+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:56:30.663883+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:30.701803+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:30.739649+00:00 [info] CGI 26166 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T20:56:34.963926+00:00 [info] CGI 26211 [cgi-app]:Web MobileApp websoc_session_app call entered Session_AUTH{Mobile}:600
+2025-11-06T20:56:34.964026+00:00 [info] CGI 26211 [cgi-app]:Web MobileApp websoc_session_app cmd:Session_AUTH entered
+2025-11-06T20:56:34.964081+00:00 [info] CGI 26211 [cgi-app]: Auth Pswd is read from file
+2025-11-06T20:56:34.964161+00:00 [info] CGI 26211 [cgi-app]: close password file
+2025-11-06T20:56:34.964218+00:00 [info] CGI 26211 [cgi-app]:for  Mobileapp WebSocket auth verify request.
+2025-11-06T20:56:34.987805+00:00 [info] CGI 26211 [cgi-app]: returns  nal_handleUserAccount valid StatusCode
+2025-11-06T20:56:34.987856+00:00 [info] CGI 26211 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:
+2025-11-06T20:56:34.989331+00:00 [info] CGI 26211 [cgi-app]:Web MobileApp websoc_session_app command=Session_AUTH{Mobile} timeout=600 result=0
+2025-11-06T20:56:35.052663+00:00 [info] CGI 26213 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T20:56:35.052722+00:00 [info] CGI 26213 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T20:56:35.054399+00:00 [info] CGI 26213 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T20:56:35.910666+00:00 [info] CGI 26219 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T20:56:35.910719+00:00 [info] CGI 26219 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T20:56:35.912178+00:00 [info] CGI 26219 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T20:56:40.969740+00:00 [info] CGI 26326 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T20:56:50.003577+00:00 [info] CGI 26459 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T20:56:50.055345+00:00 [info] CGI 26459 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T20:56:50.071910+00:00 [info] CGI 26459 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T20:56:52.879565+00:00 [info] CGI 26679 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T20:56:52.884855+00:00 [info] CGI 26679 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T20:56:52.885122+00:00 [info] CGI 26679 [cgi-app]:line 1 #015
+2025-11-06T20:56:52.901593+00:00 [info] CGI 26678 cell_status_app.cgi begin.
+2025-11-06T20:56:53.045082+00:00 [info] CGI 26678 p_simStatus: None, p_cellularStatus: Down
+2025-11-06T20:56:53.046569+00:00 [info] CGI 26678 get the p_threshold : -120 -> -120
+2025-11-06T20:56:53.046632+00:00 [info] CGI 26678 get the p_threshold : -101 -> -101
+2025-11-06T20:56:53.048231+00:00 [info] CGI 26678 p_RSRPCurrent: -32768
+2025-11-06T20:56:53.048315+00:00 [info] CGI 26678 get the p_threshold : -120 -> -120
+2025-11-06T20:56:53.048362+00:00 [info] CGI 26678 get the p_threshold : -101 -> -101
+2025-11-06T20:56:53.049719+00:00 [info] CGI 26678 p_RSRPCurrent: -32768
+2025-11-06T20:56:53.049793+00:00 [info] CGI 26678 cell_status_app.cgi end.
+2025-11-06T20:57:02.341111+00:00 [info] CGI 26845 cell_status_app.cgi begin.
+2025-11-06T20:57:02.342819+00:00 [info] CGI 26846 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T20:57:02.479314+00:00 [info] CGI 26846 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T20:57:02.479565+00:00 [info] CGI 26846 [cgi-app]:line 1 #015
+2025-11-06T20:57:02.489895+00:00 [info] CGI 26845 p_simStatus: None, p_cellularStatus: Down
+2025-11-06T20:57:02.491108+00:00 [info] CGI 26845 get the p_threshold : -120 -> -120
+2025-11-06T20:57:02.491162+00:00 [info] CGI 26845 get the p_threshold : -101 -> -101
+2025-11-06T20:57:02.492487+00:00 [info] CGI 26845 p_RSRPCurrent: -32768
+2025-11-06T20:57:02.492562+00:00 [info] CGI 26845 get the p_threshold : -120 -> -120
+2025-11-06T20:57:02.492601+00:00 [info] CGI 26845 get the p_threshold : -101 -> -101
+2025-11-06T20:57:02.493908+00:00 [info] CGI 26845 p_RSRPCurrent: -32768
+2025-11-06T20:57:02.493974+00:00 [info] CGI 26845 cell_status_app.cgi end.
+2025-11-06T20:57:12.613424+00:00 [info] CGI 27002 [cgi-app]: whw_gatewayrdy_status_app cgi entered
+2025-11-06T20:57:12.617098+00:00 [info] CGI 27002 [cgi-app]:Web Mobileapp no cloud url support
+2025-11-06T20:57:12.617142+00:00 [info] CGI 27002 [cgi-app]:line 1 #015
+2025-11-06T20:57:16.770527+00:00 [info] CGI 27040 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T20:57:16.770585+00:00 [info] CGI 27040 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T20:57:16.772161+00:00 [info] CGI 27040 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T20:57:16.785320+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T20:57:16.827150+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:57:16.902567+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:16.982604+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:17.060883+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:17.104379+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:57:17.141145+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:17.177942+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:17.214468+00:00 [info] CGI 27041 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:25.342295+00:00 [info] CGI 27379 [cgi-app]:Web MobileApp websoc_session_app call entered Session_STOP{Mobile}:
+2025-11-06T20:57:25.342351+00:00 [info] CGI 27379 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_STOP{Mobile}
+2025-11-06T20:57:25.344098+00:00 [info] CGI 27379 [cgi-app]:Web MobileApp websoc_session_app command=Session_STOP{Mobile} timeout= result=0
+2025-11-06T20:57:28.407582+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T20:57:28.451890+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:57:28.488681+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:28.524891+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:28.562658+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:28.600032+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:57:28.637052+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:28.674491+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:28.711059+00:00 [info] CGI 27404 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:34.381211+00:00 [info] CGI 27511 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T20:57:34.433495+00:00 [info] CGI 27511 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T20:57:34.450239+00:00 [info] CGI 27511 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T20:57:46.429242+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T20:57:46.471464+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:57:46.509129+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:46.549499+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:46.592593+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:46.630650+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:57:46.669497+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:46.706577+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:46.743402+00:00 [info] CGI 27699 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T20:57:52.387266+00:00 [info] CGI 27897 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T20:57:52.387322+00:00 [info] CGI 27897 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T20:57:52.388913+00:00 [info] CGI 27897 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T20:57:56.714946+00:00 [debug] WM_CGI 28067  [service_function]: call entered
+2025-11-06T20:57:56.715009+00:00 [debug] WM_CGI 28067  [service_function]: PostBuf is {"version":1,"csrf_token":null,"id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T20:57:56.715635+00:00 [debug] WM_CGI 28067  [service_function]: lookup successs
+2025-11-06T20:57:56.774242+00:00 [debug] WM_CGI 28067  [service_function]: servicefunction_cb entered
+2025-11-06T20:57:56.774441+00:00 [debug] WM_CGI 28067  [service_function]: ubus_invoke return value is 0
+2025-11-06T20:57:58.394244+00:00 [info] CGI 28122 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T20:58:05.236256+00:00 [debug] WM_CGI 28230  [service_function]: call entered
+2025-11-06T20:58:05.236308+00:00 [debug] WM_CGI 28230  [service_function]: PostBuf is {"version":1,"csrf_token":"xYMmaUSDJcsKlLbt","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetLanItfInfo","paralist":[{"LANItfType":1,"LANItfInstanceID":0}]}
+2025-11-06T20:58:05.236806+00:00 [debug] WM_CGI 28230  [service_function]: lookup successs
+2025-11-06T20:58:05.241052+00:00 [debug] WM_CGI 28231  [service_function]: call entered
+2025-11-06T20:58:05.241241+00:00 [debug] WM_CGI 28231  [service_function]: PostBuf is {"version":1,"csrf_token":"xYMmaUSDJcsKlLbt","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetAPN","paralist":[{"APNInstanceID":0}]}
+2025-11-06T20:58:05.241916+00:00 [debug] WM_CGI 28231  [service_function]: lookup successs
+2025-11-06T20:58:05.251098+00:00 [debug] WM_CGI 28232  [service_function]: call entered
+2025-11-06T20:58:05.251153+00:00 [debug] WM_CGI 28232  [service_function]: PostBuf is {"version":1,"csrf_token":"xYMmaUSDJcsKlLbt","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebDBFlag","paralist":[]}
+2025-11-06T20:58:05.252022+00:00 [debug] WM_CGI 28232  [service_function]: lookup successs
+2025-11-06T20:58:05.296537+00:00 [debug] WM_CGI 28231  [service_function]: servicefunction_cb entered
+2025-11-06T20:58:05.296703+00:00 [debug] WM_CGI 28231  [service_function]: ubus_invoke return value is 0
+2025-11-06T20:58:05.434056+00:00 [debug] WM_CGI 28232  [service_function]: servicefunction_cb entered
+2025-11-06T20:58:05.434145+00:00 [debug] WM_CGI 28232  [service_function]: ubus_invoke return value is 0
+2025-11-06T20:58:05.442009+00:00 [debug] WM_CGI 28230  [service_function]: servicefunction_cb entered
+2025-11-06T20:58:05.442085+00:00 [debug] WM_CGI 28230  [service_function]: ubus_invoke return value is 0
+2025-11-06T20:58:54.425386+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T20:58:54.466349+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:58:54.503800+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T20:58:54.541741+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T20:58:54.579319+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T20:58:54.618737+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:58:54.656287+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T20:58:54.695069+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T20:58:54.732604+00:00 [info] CGI 29366 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T20:59:00.413770+00:00 [info] CGI 29473 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T20:59:00.460664+00:00 [info] CGI 29473 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T20:59:00.477737+00:00 [info] CGI 29473 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T20:59:11.013203+00:00 [debug] WM_CGI 29603  [service_function]: call entered
+2025-11-06T20:59:11.013255+00:00 [debug] WM_CGI 29603  [service_function]: PostBuf is {"version":1,"csrf_token":"xYMmaUSDJcsKlLbt","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"ModifyAPN","paralist":[{"WorkMode":"RouteMode","AccessPointName":"Bridge","Services":"TR069,INTERNET","VOIP":"","INTERNET":true,"IPTV":"","UserName":"","Password":"","confirmPwd":"","AuthenticationMode":"None","IPv4":true,"IPv6":true,"IPv4MTU":1500,"IPv6MTU":1500,"MTUSize":1500,"APNInstanceID":1,"ipMode":"IPv4 + IPv6","mtuMode":"Manual","EthernetInterface":"","VLANID":0}]}
+2025-11-06T20:59:11.013827+00:00 [debug] WM_CGI 29603  [service_function]: lookup successs
+2025-11-06T20:59:11.089716+00:00 [debug] WM_CGI 29603  [service_function]: servicefunction_cb entered
+2025-11-06T20:59:11.089792+00:00 [debug] WM_CGI 29603  [service_function]: ubus_invoke return value is 0
+2025-11-06T20:59:11.149335+00:00 [debug] WM_CGI 29626  [service_function]: call entered
+2025-11-06T20:59:11.149382+00:00 [debug] WM_CGI 29626  [service_function]: PostBuf is {"version":1,"csrf_token":"xYMmaUSDJcsKlLbt","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetAPN","paralist":[{"APNInstanceID":0}]}
+2025-11-06T20:59:11.149971+00:00 [debug] WM_CGI 29626  [service_function]: lookup successs
+2025-11-06T20:59:11.193269+00:00 [debug] WM_CGI 29626  [service_function]: servicefunction_cb entered
+2025-11-06T20:59:11.193539+00:00 [debug] WM_CGI 29626  [service_function]: ubus_invoke return value is 0
+2025-11-06T20:59:12.422530+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T20:59:12.465408+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:59:12.502208+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T20:59:12.538833+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T20:59:12.576701+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T20:59:12.615946+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T20:59:12.653647+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T20:59:12.692695+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T20:59:12.730248+00:00 [info] CGI 29653 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T20:59:18.393386+00:00 [info] CGI 29723 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T20:59:18.393451+00:00 [info] CGI 29723 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T20:59:18.395126+00:00 [info] CGI 29723 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T20:59:24.419770+00:00 [info] CGI 30023 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T20:59:27.788070+00:00 [debug] WM_CGI 30062  [service_function]: call entered
+2025-11-06T20:59:27.788116+00:00 [debug] WM_CGI 30062  [service_function]: PostBuf is {"version":1,"csrf_token":"xYMmaUSDJcsKlLbt","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"ModifyAPN","paralist":[{"WorkMode":"RouteMode","AccessPointName":"Bridge","Services":"TR069,INTERNET","VOIP":"","INTERNET":true,"IPTV":"","UserName":"","Password":"","confirmPwd":"","AuthenticationMode":"None","IPv4":true,"IPv6":true,"IPv4MTU":1500,"IPv6MTU":1500,"MTUSize":1500,"APNInstanceID":1,"ipMode":"IPv4 + IPv6","mtuMode":"Manual","EthernetInterface":"","VLANID":0}]}
+2025-11-06T20:59:27.788638+00:00 [debug] WM_CGI 30062  [service_function]: lookup successs
+2025-11-06T20:59:27.866670+00:00 [debug] WM_CGI 30062  [service_function]: servicefunction_cb entered
+2025-11-06T20:59:27.866754+00:00 [debug] WM_CGI 30062  [service_function]: ubus_invoke return value is 0
+2025-11-06T20:59:27.945829+00:00 [debug] WM_CGI 30079  [service_function]: call entered
+2025-11-06T20:59:27.945877+00:00 [debug] WM_CGI 30079  [service_function]: PostBuf is {"version":1,"csrf_token":"xYMmaUSDJcsKlLbt","id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetAPN","paralist":[{"APNInstanceID":0}]}
+2025-11-06T20:59:27.946381+00:00 [debug] WM_CGI 30079  [service_function]: lookup successs
+2025-11-06T20:59:27.988024+00:00 [debug] WM_CGI 30079  [service_function]: servicefunction_cb entered
+2025-11-06T20:59:27.988121+00:00 [debug] WM_CGI 30079  [service_function]: ubus_invoke return value is 0
+2025-11-06T21:00:16.989969+00:00 [info] CGI 31010 [cgi-app]:Web MobileApp websoc_session_app call entered Session_AUTH{Mobile}:600
+2025-11-06T21:00:16.990062+00:00 [info] CGI 31010 [cgi-app]:Web MobileApp websoc_session_app cmd:Session_AUTH entered
+2025-11-06T21:00:16.990096+00:00 [info] CGI 31010 [cgi-app]: Auth Pswd is read from file
+2025-11-06T21:00:16.990230+00:00 [info] CGI 31010 [cgi-app]: close password file
+2025-11-06T21:00:16.990286+00:00 [info] CGI 31010 [cgi-app]:for  Mobileapp WebSocket auth verify request.
+2025-11-06T21:00:17.012298+00:00 [info] CGI 31010 [cgi-app]: returns  nal_handleUserAccount valid StatusCode
+2025-11-06T21:00:17.012354+00:00 [info] CGI 31010 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:
+2025-11-06T21:00:17.014067+00:00 [info] CGI 31010 [cgi-app]:Web MobileApp websoc_session_app command=Session_AUTH{Mobile} timeout=600 result=0
+2025-11-06T21:00:17.106747+00:00 [info] CGI 31017 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T21:00:17.106801+00:00 [info] CGI 31017 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T21:00:17.108348+00:00 [info] CGI 31017 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T21:00:18.245978+00:00 [info] CGI 31026 [cgi-app]:Web MobileApp websoc_session_app call entered Session_STOP{Mobile}:
+2025-11-06T21:00:18.246039+00:00 [info] CGI 31026 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_STOP{Mobile}
+2025-11-06T21:00:18.247896+00:00 [info] CGI 31026 [cgi-app]:Web MobileApp websoc_session_app command=Session_STOP{Mobile} timeout= result=0
+2025-11-06T21:00:20.405358+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T21:00:20.447351+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T21:00:20.483608+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:20.519453+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:20.556555+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:20.593819+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T21:00:20.630879+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:20.667998+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:20.705701+00:00 [info] CGI 31044 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:26.395187+00:00 [info] CGI 31339 [cgi-app]:Web Mobileapp NPC getcall entered gmode:getallinfo
+2025-11-06T21:00:26.644584+00:00 [info] CGI 31339 [cgi-app]:Web Mobileapp global no of url entries 0
+2025-11-06T21:00:26.667708+00:00 [info] CGI 31339 [cgi-app]:Web Mobileapp file:mobileapp/parental_ctrl_nok_status_app.cgi processed
+2025-11-06T21:00:38.415313+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest cfg 2.4G::0:0:0:0 5G::0:0:0:0
+2025-11-06T21:00:38.454737+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest oid:1 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T21:00:38.490999+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest oid:2 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:38.527111+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest oid:3 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:38.563523+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest oid:4 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:38.624903+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest oid:5 en:1 mode:11iandWPA3 key:1 wep:1
+2025-11-06T21:00:38.713351+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest oid:6 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:38.783750+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest oid:7 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:38.837216+00:00 [info] CGI 31540 [cgi-app]:Web Mobileapp wlanlist guest oid:8 en:0 mode:11i key:1 wep:1
+2025-11-06T21:00:44.404994+00:00 [info] CGI 31631 [cgi-app]:Web MobileApp websoc_session_app call entered Session_START{Mobile}:1800
+2025-11-06T21:00:44.405044+00:00 [info] CGI 31631 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
+2025-11-06T21:00:44.406733+00:00 [info] CGI 31631 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
+2025-11-06T21:00:50.429838+00:00 [info] CGI 31737 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T23:25:00.930415+00:00 [debug] WM_CGI 16432  [service_function]: call entered
+2025-11-06T23:25:00.930490+00:00 [debug] WM_CGI 16432  [service_function]: PostBuf is {"version":1,"csrf_token":null,"id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T23:25:00.933917+00:00 [debug] WM_CGI 16432  [service_function]: lookup successs
+2025-11-06T23:25:01.002041+00:00 [debug] WM_CGI 16432  [service_function]: servicefunction_cb entered
+2025-11-06T23:25:01.002209+00:00 [debug] WM_CGI 16432  [service_function]: ubus_invoke return value is 0

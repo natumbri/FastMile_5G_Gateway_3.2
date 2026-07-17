@@ -1,0 +1,10 @@
+Package: DMMgr
+Version: 1
+Depends: libc, libsmi, pcd, libcjson, hwinfo, libunwind8, libtimer, libctimer, libDMMgrHandler, libPortConfig, ubuswrapper
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/feeds/Services/DMMgr
+SourceName: DMMgr
+Section: nokia
+SourceDateEpoch: 1646032775
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 26891
+Description:  service DMMgr

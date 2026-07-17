@@ -1,0 +1,14 @@
+Package: libuwsc-openssl
+Version: 3.3.2-1
+Depends: libc, libev, libopenssl1.1
+Provides: libuwsc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/libuwsc-3.3.2/libuwsc
+SourceName: libuwsc-openssl
+License: MIT
+LicenseFiles: LICENSE
+Section: libs
+SourceDateEpoch: 1617344732
+Maintainer: Jianhui Zhao <jianhuizhao329@gmail.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 15729
+Description:  A lightweight WebSocket client library based on libev

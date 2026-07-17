@@ -1,0 +1,4 @@
+/lib/modules/5.4.179/btmtk_uart.ko
+/etc/modules.d/btmtk_uart
+/lib/modules/5.4.179/bluetooth.ko
+/lib/firmware/mt7915_patch_e2_hdr.bin

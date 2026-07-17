@@ -1,0 +1,191 @@
+#!/bin/sh
+
+. /lib/functions.sh
+
+set -x
+fct_send_mqtt_msg()
+{
+    #P1: Action
+    MQTTIP=127.0.0.1
+    MQTTPORT=1883
+    Channel=/Device/LCD/Display/1/Screen/1/ResetStatus
+    cat >/tmp/$$msg <<EOF
+{
+  "MessageID": "Display1Screen1ResetStatus",
+  "MessageSender": "Button",
+  "MessageSequence": 1,
+  "Content": {
+     "Status"  : "ResetKeyReleased",
+     "Action" : "$1"
+  }
+}        
+EOF
+    mosquitto_pub -h ${MQTTIP} -p ${MQTTPORT} -t ${Channel}  -f /tmp/$$msg
+}
+
+fct_send_remaining_mqtt_msg()
+{
+    #P1: count
+    #P2: Reboot or FactoryReset
+
+    MQTTIP=127.0.0.1
+    MQTTPORT=1883
+    Channel=/Device/LCD/Display/1/Screen/1/ResetStatus
+    cat >/tmp/$$msg <<EOF
+{
+  "MessageID": "Display1Screen1ResetStatus",
+  "MessageSender": "Button",
+  "MessageSequence": $1,
+  "Content": {
+     "Status"  : "ResetKeyPressed",
+     "Information" : "$2",
+     "Count" : $1
+  }
+}        
+EOF
+    mosquitto_pub -h ${MQTTIP} -p ${MQTTPORT} -t ${Channel}  -f /tmp/$$msg
+    echo $1 >/tmp/msg2lcd
+}
+
+fct_send_mqtt_msg_to_led()
+{
+    #P1: 
+#     1.	Reboot              
+#     2.	Light factory reset 
+#     3.	Normal factory reset
+#     4.	Deep factory reset  
+    
+    MQTTIP=127.0.0.1
+    MQTTPORT=1883
+    Channel=/Device/Service/LogicalLED/FactoryReset
+    cat >/tmp/$$msg <<EOF
+{
+  "MessageID": "ServiceLogicalLEDFactoryReset",
+  "MessageSender": "Button",
+  "MessageSequence": 1,
+  "Content": {
+     "LogicalLED"  : "FactoryReset",
+     "Event" : $1
+  }
+}        
+EOF
+    mosquitto_pub -h ${MQTTIP} -p ${MQTTPORT} -t ${Channel} -r -f /tmp/$$msg
+}
+
+fct_handle_led_blink(){
+    echo "red led blink" > /dev/console
+    echo none > /sys/class/leds/blue/trigger
+    echo none > /sys/class/leds/green/trigger
+    echo timer > /sys/class/leds/red/trigger
+    echo 0 > /sys/class/leds/blue/brightness
+    echo 0 > /sys/class/leds/green/brightness
+    echo 255 > /sys/class/leds/red/brightness
+    echo none > /sys/class/leds/blue1/trigger
+    echo none > /sys/class/leds/green1/trigger
+    echo timer > /sys/class/leds/red1/trigger
+    echo 0 > /sys/class/leds/blue1/brightness
+    echo 0 > /sys/class/leds/green1/brightness
+    echo 255 > /sys/class/leds/red1/brightness  
+}
+
+fct_handle_led_close(){
+    echo "close led" > /dev/console
+    dir=$(ls -l /sys/devices/platform/gpio_leds/leds/ |awk '/^d/ {print $NF}')
+    for i in $dir
+    do
+        echo $i > /dev/console
+	    echo 0 > /sys/devices/platform/gpio_leds/leds/$i/brightness
+    done
+    dir=$(ls -l /sys/devices/platform/pwmleds/leds/ |awk '/^d/ {print $NF}')
+    for i in $dir
+    do
+        echo $i > /dev/console
+        echo 0 > /sys/devices/platform/pwmleds/leds/$i/brightness
+    done
+}
+
+fct_handle_normal_reset(){
+	flag=$(fw_printenv factory_resetbutton_flag | grep -o '[0-9]\+')
+	echo $flag > /dev/console
+	fw_setenv factory_resetbutton_flag 0
+	if [ "${flag}" -eq 1 ]
+	then
+		echo "Factory reset button test" > /dev/console
+	else		
+	    sync
+		echo "END" > /dev/console
+                echo "ResetButton" > /configs/reboot_originator
+                pcd.sh stop
+		reboot -f & 
+	fi
+}
+
+fct_handle_factoryreset(){
+    factory_rst_recover_opid.sh
+    echo "END" > /dev/console
+    echo "ResetButton" > /configs/factoryreset_originator
+     pcd.sh stop
+    #Due to overlayfs mount on ram now, so mark jffs2reset code 
+    reboot -f &
+}
+
+case "$ACTION" in
+pressed)
+	logger "$BUTTON pressed"
+    killall inform_lcd.sh
+    start-stop-daemon -S -b -x inform_lcd.sh
+	return 5
+;;
+timeout)
+	. /etc/diag.sh
+	set_state failsafe
+;;
+released)
+    logger "$BUTTON pressed for $SEEN seconds"
+	killall inform_lcd.sh
+	if [ "$SEEN" -lt 5 ]
+	then
+	    echo "REBOOT" > /dev/console
+		fct_send_mqtt_msg Reboot
+	    fct_handle_normal_reset
+	elif [ "$SEEN" -ge 5 ]
+	then
+		echo "FACTORY RESET" > /dev/console
+		count=$(cat /tmp/msg2lcd 2>/dev/null)
+        if [ "R${count}" != "R" ] && [ ${count} -lt 5 ];then
+            i=$(( $count + 1))
+            while [ $i -le 5 ]
+            do
+                if [ $i -lt 5 ];then
+                  fct_send_remaining_mqtt_msg $i Reboot
+                else
+                  fct_send_remaining_mqtt_msg $i FactoryReset
+                fi
+                i=$(( $i + 1))
+            done
+        fi
+		if [ "$SEEN" -lt 30 ];then
+            echo "NORMAL FACTORY RESET" > /dev/console
+            fw_setenv factory_reset_flag 1
+            fct_send_mqtt_msg FactoryReset
+	        if [ ! -f /tmp/factoryreset_ledmsgsent ];then
+	            fct_send_mqtt_msg_to_led 3
+            	sleep 1
+	        fi
+        else
+            echo "DEEP FACTORY RESET" > /dev/console
+            fw_setenv factory_reset_flag 3
+            fct_send_mqtt_msg DeepFactoryReset
+	        if [ ! -f /tmp/deepfactoryreset_ledmsgsent ];then
+	            fct_send_mqtt_msg_to_led 4
+            	sleep 1
+	        fi
+        fi
+		fct_handle_led_close
+	    fct_handle_led_blink
+    	fct_handle_factoryreset
+	fi
+;;
+esac
+
+return 0

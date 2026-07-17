@@ -1,1010 +1,808 @@
-251106-23:20:11.352850 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
+251107-02:22:42.345742 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
 
-251106-23:20:11.353125 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
+251107-02:22:42.346489 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
 
-251106-23:20:11.353187 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
+251107-02:22:42.346553 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
 
-251106-23:20:11.353247 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
+251107-02:22:42.346613 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
 
-251106-23:20:11.353308 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
+251107-02:22:42.346673 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
 
-251106-23:20:11.353368 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
+251107-02:22:42.346734 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
 
-251106-23:20:11.353428 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
+251107-02:22:42.346793 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
 
-251106-23:20:11.353488 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
+251107-02:22:42.346853 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
 
-251106-23:20:11.353547 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
+251107-02:22:42.346913 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
 
-251106-23:20:11.353606 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
+251107-02:22:42.346973 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
 
-251106-23:20:11.353666 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
+251107-02:22:42.347033 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
 
-251106-23:20:11.353726 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
+251107-02:22:42.347093 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
 
-251106-23:20:11.353785 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
+251107-02:22:42.347152 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
 
-251106-23:20:11.353844 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
+251107-02:22:42.347216 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
 
-251106-23:20:11.353906 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
+251107-02:22:42.347275 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
 
-251106-23:20:11.353965 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
+251107-02:22:42.347335 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
 
-251106-23:20:11.354024 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
+251107-02:22:42.347394 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
 
-251106-23:20:11.354084 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
+251107-02:22:42.347453 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
 
-251106-23:20:11.354144 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
+251107-02:22:47.339872 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:16.345510 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:22:47.340200 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
 
-251106-23:20:16.345635 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
+251107-02:22:47.340456 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
 
-251106-23:20:16.345703 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
+251107-02:22:47.340857 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=6264862
 
-251106-23:20:16.345792 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=5175619
+251107-02:22:47.341100 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
 
-251106-23:20:16.345855 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
+251107-02:22:47.341335 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
 
-251106-23:20:16.345916 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
+251107-02:22:47.341561 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
 
-251106-23:20:16.345976 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
+251107-02:22:47.341717 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
 
-251106-23:20:16.346036 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
+251107-02:22:47.341780 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
 
-251106-23:20:16.346131 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
+251107-02:22:47.341841 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
 
-251106-23:20:16.346196 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
+251107-02:22:47.341903 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
 
-251106-23:20:16.346256 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
+251107-02:22:47.341964 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
 
-251106-23:20:16.346318 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
+251107-02:22:47.342024 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
 
-251106-23:20:16.346378 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
+251107-02:22:47.342085 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=73185
 
-251106-23:20:16.346439 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=61883
+251107-02:22:47.342146 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
 
-251106-23:20:16.346501 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
+251107-02:22:47.342206 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=8350797
 
-251106-23:20:16.346561 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=6936198
+251107-02:22:47.342267 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
 
-251106-23:20:16.346641 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
+251107-02:22:47.342347 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
 
-251106-23:20:16.346703 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
+251107-02:22:47.342410 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
 
-251106-23:20:16.346763 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
+251107-02:22:47.342470 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
 
-251106-23:20:16.346823 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
+251107-02:22:47.342531 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
 
-251106-23:20:16.346884 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
+251107-02:22:47.342593 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
 
-251106-23:20:16.346945 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
+251107-02:22:47.342690 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=74831
 
-251106-23:20:16.347063 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=63667
+251107-02:22:47.342755 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
 
-251106-23:20:16.347126 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
+251107-02:22:47.342789 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:16.347159 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:22:47.342851 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
 
-251106-23:20:16.347220 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
+251107-02:22:47.342911 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
 
-251106-23:20:16.347280 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
+251107-02:22:47.342971 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
 
-251106-23:20:16.347340 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
+251107-02:22:47.343031 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
 
-251106-23:20:16.347400 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
+251107-02:22:47.343091 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
 
-251106-23:20:16.347459 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
+251107-02:22:47.343175 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
 
-251106-23:20:16.347519 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
+251107-02:22:47.343236 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
 
-251106-23:20:16.347579 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
+251107-02:22:47.343296 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
 
-251106-23:20:16.347639 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
+251107-02:22:47.343356 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
 
-251106-23:20:16.347699 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
+251107-02:22:47.343417 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
 
-251106-23:20:16.347821 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
+251107-02:22:47.343477 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
 
-251106-23:20:16.347885 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
+251107-02:22:47.343536 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
 
-251106-23:20:16.347945 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
+251107-02:22:47.343596 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
 
-251106-23:20:16.348004 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
+251107-02:22:47.343656 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
 
-251106-23:20:16.348066 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
+251107-02:22:47.343754 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
 
-251106-23:20:16.348149 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
+251107-02:22:47.343815 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
 
-251106-23:20:16.348211 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
+251107-02:22:47.343876 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
 
-251106-23:20:16.348271 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
+251107-02:22:47.343936 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
 
-251106-23:20:16.348331 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
+251107-02:22:47.343997 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
 
-251106-23:20:16.348391 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
+251107-02:22:47.344056 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
 
-251106-23:20:16.348451 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
+251107-02:22:47.344116 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
 
-251106-23:20:16.348511 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
+251107-02:22:47.344176 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
 
-251106-23:20:16.348571 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
+251107-02:22:47.344235 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
 
-251106-23:20:16.348668 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
+251107-02:22:52.339423 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:21.346428 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:22:52.339742 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
 
-251106-23:20:21.346557 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
+251107-02:22:52.339987 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
 
-251106-23:20:21.346646 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
+251107-02:22:52.340261 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=6265166
 
-251106-23:20:21.346709 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=5176112
+251107-02:22:52.340496 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
 
-251106-23:20:21.346771 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
+251107-02:22:52.340882 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
 
-251106-23:20:21.346832 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
+251107-02:22:52.341143 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
 
-251106-23:20:21.346969 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
+251107-02:22:52.341379 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
 
-251106-23:20:21.347031 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
+251107-02:22:52.341612 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
 
-251106-23:20:21.347092 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
+251107-02:22:52.342126 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
 
-251106-23:20:21.347156 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
+251107-02:22:52.342392 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
 
-251106-23:20:21.347217 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
+251107-02:22:52.342629 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
 
-251106-23:20:21.347278 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
+251107-02:22:52.342861 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
 
-251106-23:20:21.347339 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
+251107-02:22:52.343093 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=73188
 
-251106-23:20:21.347399 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=61889
+251107-02:22:52.343561 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
 
-251106-23:20:21.347461 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
+251107-02:22:52.343685 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=8351324
 
-251106-23:20:21.347522 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=6936636
+251107-02:22:52.343747 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
 
-251106-23:20:21.347582 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
+251107-02:22:52.343808 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
 
-251106-23:20:21.347680 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
+251107-02:22:52.343868 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
 
-251106-23:20:21.347927 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
+251107-02:22:52.343930 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
 
-251106-23:20:21.348153 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
+251107-02:22:52.343990 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
 
-251106-23:20:21.348380 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
+251107-02:22:52.344051 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
 
-251106-23:20:21.348688 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
+251107-02:22:52.344111 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=74835
 
-251106-23:20:21.348933 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=63670
+251107-02:22:52.344172 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
 
-251106-23:20:21.349161 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
+251107-02:22:52.344205 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:21.349285 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:22:52.344266 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
 
-251106-23:20:21.349497 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
+251107-02:22:52.344328 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
 
-251106-23:20:21.349723 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
+251107-02:22:52.344388 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
 
-251106-23:20:21.349949 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
+251107-02:22:52.344448 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
 
-251106-23:20:21.350171 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
+251107-02:22:52.344532 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
 
-251106-23:20:21.350398 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
+251107-02:22:52.344594 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
 
-251106-23:20:21.350627 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
+251107-02:22:52.344653 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
 
-251106-23:20:21.350855 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
+251107-02:22:52.344713 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
 
-251106-23:20:21.351088 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
+251107-02:22:52.344774 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
 
-251106-23:20:21.351466 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
+251107-02:22:52.344834 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
 
-251106-23:20:21.351713 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
+251107-02:22:52.344894 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
 
-251106-23:20:21.351945 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
+251107-02:22:52.344953 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
 
-251106-23:20:21.352211 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
+251107-02:22:52.345028 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
 
-251106-23:20:21.352444 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
+251107-02:22:52.345089 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
 
-251106-23:20:21.352676 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
+251107-02:22:52.345149 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
 
-251106-23:20:21.352906 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
+251107-02:22:52.345209 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
 
-251106-23:20:21.353136 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
+251107-02:22:52.345269 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
 
-251106-23:20:21.353365 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
+251107-02:22:52.345329 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
 
-251106-23:20:21.353595 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
+251107-02:22:52.345389 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
 
-251106-23:20:21.353827 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
+251107-02:22:52.345449 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
 
-251106-23:20:21.354055 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
+251107-02:22:52.345508 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
 
-251106-23:20:21.354285 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
+251107-02:22:52.345569 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
 
-251106-23:20:21.354515 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
+251107-02:22:52.345628 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
 
-251106-23:20:21.354744 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
+251107-02:22:54.326441 [nva,debug,5938]  - - - nal_getRadioFrequencyCfgAbility:3559:DEBUG : nal_getRadioFrequencyCfgAbility, 3559
 
-251106-23:20:23.860363 [nva,debug,5938]  - - - nal_getRadioFrequencyCfgAbility:3559:DEBUG : nal_getRadioFrequencyCfgAbility, 3559
+251107-02:22:54.326588 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
 
-251106-23:20:23.860508 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
+251107-02:22:54.334770 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is ra0
 
-251106-23:20:23.871517 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is ra0
+251107-02:22:54.355011 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface ra0 is not part Domain grouping.
 
-251106-23:20:23.886603 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface ra0 is not part Domain grouping.
+251107-02:22:54.355069 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.1.
 
-251106-23:20:23.886661 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.1.
+251107-02:22:54.390964 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.1.
 
-251106-23:20:23.919764 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.1.
+251107-02:22:54.422305 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 11, radioCfg->bandwidth = 0, radioCfg->txpower = 100
 
-251106-23:20:23.951512 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 11, radioCfg->bandwidth = 0, radioCfg->txpower = 100
+251107-02:22:54.422348 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra0
 
-251106-23:20:23.951559 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra0
+251107-02:22:54.429255 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:ba, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:ba, vapCfg->ssid=NOKIA-0AAF 
 
-251106-23:20:23.959024 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:ba, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:ba, vapCfg->ssid=NOKIA-0AAF 
+251107-02:22:54.430135 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:ba, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
 
-251106-23:20:23.959900 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:ba, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
+251107-02:22:54.430184 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra4
 
-251106-23:20:23.959951 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra4
+251107-02:22:54.437016 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:ba, wlanObj->ssid = qyzUzk98 vapCfg->bssid=2a:74:f5:42:0a:ba, vapCfg->ssid=qyzUzk98 
 
-251106-23:20:23.967207 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:ba, wlanObj->ssid = qyzUzk98 vapCfg->bssid=2a:74:f5:42:0a:ba, vapCfg->ssid=qyzUzk98 
+251107-02:22:54.437810 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:ba, vapCfg->ssid = qyzUzk98, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
 
-251106-23:20:23.968046 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:ba, vapCfg->ssid = qyzUzk98, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
+251107-02:22:54.437855 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
 
-251106-23:20:23.968097 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
+251107-02:22:54.444596 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is rai0
 
-251106-23:20:23.974814 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is rai0
+251107-02:22:54.460173 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface rai0 is not part Domain grouping.
 
-251106-23:20:23.990626 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface rai0 is not part Domain grouping.
+251107-02:22:54.460229 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.5.
 
-251106-23:20:23.990689 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.5.
+251107-02:22:54.494864 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.5.
 
-251106-23:20:24.025950 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.5.
+251107-02:22:54.525951 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 161, radioCfg->bandwidth = 2, radioCfg->txpower = 100
 
-251106-23:20:24.057197 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 161, radioCfg->bandwidth = 2, radioCfg->txpower = 100
+251107-02:22:54.526014 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai0
 
-251106-23:20:24.057239 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai0
+251107-02:22:54.532616 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:be, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:be, vapCfg->ssid=NOKIA-0AAF 
 
-251106-23:20:24.063736 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:be, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:be, vapCfg->ssid=NOKIA-0AAF 
+251107-02:22:54.533460 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:be, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
 
-251106-23:20:24.064529 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:be, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
+251107-02:22:54.533541 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai4
 
-251106-23:20:24.064575 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai4
+251107-02:22:54.540059 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:be, wlanObj->ssid = ncjIdZhn vapCfg->bssid=2a:74:f5:42:0a:be, vapCfg->ssid=ncjIdZhn 
 
-251106-23:20:24.071205 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:be, wlanObj->ssid = ncjIdZhn vapCfg->bssid=2a:74:f5:42:0a:be, vapCfg->ssid=ncjIdZhn 
+251107-02:22:54.540968 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:be, vapCfg->ssid = ncjIdZhn, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
 
-251106-23:20:24.071980 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:be, vapCfg->ssid = ncjIdZhn, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
+251107-02:22:57.338854 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:26.346129 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:22:57.338983 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
 
-251106-23:20:26.346262 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
+251107-02:22:57.339051 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
 
-251106-23:20:26.346343 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
+251107-02:22:57.339113 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=6265902
 
-251106-23:20:26.346410 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=5176659
+251107-02:22:57.339175 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
 
-251106-23:20:26.346474 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
+251107-02:22:57.339236 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
 
-251106-23:20:26.346535 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
+251107-02:22:57.339298 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
 
-251106-23:20:26.346597 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
+251107-02:22:57.339358 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
 
-251106-23:20:26.346658 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
+251107-02:22:57.339419 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
 
-251106-23:20:26.346720 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
+251107-02:22:57.339479 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
 
-251106-23:20:26.346781 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
+251107-02:22:57.339539 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
 
-251106-23:20:26.346841 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
+251107-02:22:57.339599 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
 
-251106-23:20:26.346946 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
+251107-02:22:57.339659 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
 
-251106-23:20:26.347009 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
+251107-02:22:57.339720 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=73196
 
-251106-23:20:26.347070 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=61894
+251107-02:22:57.339782 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
 
-251106-23:20:26.347131 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
+251107-02:22:57.339842 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=8351965
 
-251106-23:20:26.347191 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=6937366
+251107-02:22:57.339902 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
 
-251106-23:20:26.347252 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
+251107-02:22:57.339962 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
 
-251106-23:20:26.347312 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
+251107-02:22:57.340022 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
 
-251106-23:20:26.347373 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
+251107-02:22:57.340083 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
 
-251106-23:20:26.347433 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
+251107-02:22:57.340144 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
 
-251106-23:20:26.347494 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
+251107-02:22:57.340205 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
 
-251106-23:20:26.347555 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
+251107-02:22:57.340265 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=74840
 
-251106-23:20:26.347632 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=63676
+251107-02:22:57.340342 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
 
-251106-23:20:26.347694 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
+251107-02:22:57.340376 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:26.347727 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:22:57.340437 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
 
-251106-23:20:26.347788 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
+251107-02:22:57.340497 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
 
-251106-23:20:26.347848 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
+251107-02:22:57.340557 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
 
-251106-23:20:26.347945 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
+251107-02:22:57.340617 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
 
-251106-23:20:26.348010 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
+251107-02:22:57.340677 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
 
-251106-23:20:26.348070 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
+251107-02:22:57.340737 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
 
-251106-23:20:26.348131 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
+251107-02:22:57.340797 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
 
-251106-23:20:26.348193 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
+251107-02:22:57.340856 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
 
-251106-23:20:26.348253 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
+251107-02:22:57.340916 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
 
-251106-23:20:26.348313 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
+251107-02:22:57.340975 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
 
-251106-23:20:26.348373 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
+251107-02:22:57.341035 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
 
-251106-23:20:26.348433 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
+251107-02:22:57.341094 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
 
-251106-23:20:26.348492 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
+251107-02:22:57.341154 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
 
-251106-23:20:26.348552 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
+251107-02:22:57.341214 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
 
-251106-23:20:26.348613 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
+251107-02:22:57.341274 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
 
-251106-23:20:26.348673 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
+251107-02:22:57.341334 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
 
-251106-23:20:26.348733 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
+251107-02:22:57.341394 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
 
-251106-23:20:26.348792 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
+251107-02:22:57.341455 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
 
-251106-23:20:26.348853 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
+251107-02:22:57.341515 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
 
-251106-23:20:26.348914 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
+251107-02:22:57.341574 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
 
-251106-23:20:26.349013 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
+251107-02:22:57.341634 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
 
-251106-23:20:26.349075 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
+251107-02:22:57.341693 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
 
-251106-23:20:26.349135 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
+251107-02:22:57.341753 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
 
-251106-23:20:26.349195 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
+251107-02:23:02.339463 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:31.348712 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:23:02.339581 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
 
-251106-23:20:31.349029 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
+251107-02:23:02.339650 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
 
-251106-23:20:31.349280 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
+251107-02:23:02.339713 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=6266206
 
-251106-23:20:31.349657 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=5176963
+251107-02:23:02.339775 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
 
-251106-23:20:31.349894 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
+251107-02:23:02.339837 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
 
-251106-23:20:31.350125 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
+251107-02:23:02.339898 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
 
-251106-23:20:31.350357 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
+251107-02:23:02.339959 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
 
-251106-23:20:31.350719 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
+251107-02:23:02.340020 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
 
-251106-23:20:31.350998 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
+251107-02:23:02.340100 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
 
-251106-23:20:31.351234 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
+251107-02:23:02.340162 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
 
-251106-23:20:31.351586 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
+251107-02:23:02.340224 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
 
-251106-23:20:31.351841 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
+251107-02:23:02.340284 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
 
-251106-23:20:31.352078 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
+251107-02:23:02.340346 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=73199
 
-251106-23:20:31.352311 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=61897
+251107-02:23:02.340407 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
 
-251106-23:20:31.352540 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
+251107-02:23:02.340467 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=8352492
 
-251106-23:20:31.352734 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=6937804
+251107-02:23:02.340527 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
 
-251106-23:20:31.352795 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
+251107-02:23:02.340589 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
 
-251106-23:20:31.352858 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
+251107-02:23:02.340651 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
 
-251106-23:20:31.352920 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
+251107-02:23:02.340713 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
 
-251106-23:20:31.352980 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
+251107-02:23:02.340774 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
 
-251106-23:20:31.353041 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
+251107-02:23:02.340836 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
 
-251106-23:20:31.353102 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
+251107-02:23:02.340896 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=74844
 
-251106-23:20:31.353161 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=63679
+251107-02:23:02.340957 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
 
-251106-23:20:31.353221 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
+251107-02:23:02.340990 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:31.353254 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:23:02.341050 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
 
-251106-23:20:31.353315 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
+251107-02:23:02.341111 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
 
-251106-23:20:31.353375 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
+251107-02:23:02.341171 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
 
-251106-23:20:31.353435 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
+251107-02:23:02.341232 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
 
-251106-23:20:31.353495 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
+251107-02:23:02.341294 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
 
-251106-23:20:31.353554 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
+251107-02:23:02.341355 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
 
-251106-23:20:31.353614 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
+251107-02:23:02.341416 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
 
-251106-23:20:31.353711 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
+251107-02:23:02.341477 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
 
-251106-23:20:31.353772 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
+251107-02:23:02.341536 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
 
-251106-23:20:31.353833 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
+251107-02:23:02.341597 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
 
-251106-23:20:31.353893 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
+251107-02:23:02.341657 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
 
-251106-23:20:31.353952 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
+251107-02:23:02.341717 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
 
-251106-23:20:31.354012 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
+251107-02:23:02.341777 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
 
-251106-23:20:31.354071 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
+251107-02:23:02.341838 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
 
-251106-23:20:31.354131 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
+251107-02:23:02.341897 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
 
-251106-23:20:31.354190 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
+251107-02:23:02.341957 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
 
-251106-23:20:31.354250 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
+251107-02:23:02.342018 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
 
-251106-23:20:31.354310 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
+251107-02:23:02.342080 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
 
-251106-23:20:31.354382 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
+251107-02:23:02.342155 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
 
-251106-23:20:31.354442 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
+251107-02:23:02.342215 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
 
-251106-23:20:31.354501 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
+251107-02:23:02.342275 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
 
-251106-23:20:31.354561 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
+251107-02:23:02.342336 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
 
-251106-23:20:31.354620 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
+251107-02:23:02.342396 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
 
-251106-23:20:31.354715 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
+251107-02:23:07.341562 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:36.345309 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:23:07.341880 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
 
-251106-23:20:36.345439 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
+251107-02:23:07.342129 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
 
-251106-23:20:36.345517 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
+251107-02:23:07.342365 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=6266693
 
-251106-23:20:36.345583 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=5177450
+251107-02:23:07.342599 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
 
-251106-23:20:36.345647 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
+251107-02:23:07.342831 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
 
-251106-23:20:36.345708 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
+251107-02:23:07.343064 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
 
-251106-23:20:36.345771 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
+251107-02:23:07.343296 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
 
-251106-23:20:36.345831 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
+251107-02:23:07.343630 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
 
-251106-23:20:36.345892 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
+251107-02:23:07.343863 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
 
-251106-23:20:36.345994 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
+251107-02:23:07.344095 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
 
-251106-23:20:36.346058 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
+251107-02:23:07.344331 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
 
-251106-23:20:36.346161 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
+251107-02:23:07.344562 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
 
-251106-23:20:36.346223 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
+251107-02:23:07.344795 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=73203
 
-251106-23:20:36.346284 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=61901
+251107-02:23:07.345027 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
 
-251106-23:20:36.346345 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
+251107-02:23:07.345253 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=8352990
 
-251106-23:20:36.346406 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=6938391
+251107-02:23:07.345375 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
 
-251106-23:20:36.346466 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
+251107-02:23:07.345436 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
 
-251106-23:20:36.346527 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
+251107-02:23:07.345496 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
 
-251106-23:20:36.346587 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
+251107-02:23:07.345557 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
 
-251106-23:20:36.346647 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
+251107-02:23:07.345618 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
 
-251106-23:20:36.346710 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
+251107-02:23:07.345679 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
 
-251106-23:20:36.346772 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
+251107-02:23:07.345739 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=74848
 
-251106-23:20:36.346832 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=63684
+251107-02:23:07.345800 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
 
-251106-23:20:36.346893 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
+251107-02:23:07.345833 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:36.346926 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:23:07.345893 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
 
-251106-23:20:36.347026 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
+251107-02:23:07.345954 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
 
-251106-23:20:36.347089 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
+251107-02:23:07.346013 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
 
-251106-23:20:36.347149 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
+251107-02:23:07.346112 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
 
-251106-23:20:36.347208 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
+251107-02:23:07.346178 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
 
-251106-23:20:36.347287 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
+251107-02:23:07.346256 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
 
-251106-23:20:36.347349 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
+251107-02:23:07.346317 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
 
-251106-23:20:36.347409 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
+251107-02:23:07.346377 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
 
-251106-23:20:36.347469 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
+251107-02:23:07.346437 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
 
-251106-23:20:36.347529 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
+251107-02:23:07.346497 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
 
-251106-23:20:36.347588 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
+251107-02:23:07.346558 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
 
-251106-23:20:36.347648 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
+251107-02:23:07.346618 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
 
-251106-23:20:36.347707 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
+251107-02:23:07.346677 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
 
-251106-23:20:36.347766 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
+251107-02:23:07.346738 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
 
-251106-23:20:36.347826 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
+251107-02:23:07.346798 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
 
-251106-23:20:36.347886 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
+251107-02:23:07.346858 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
 
-251106-23:20:36.347945 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
+251107-02:23:07.346918 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
 
-251106-23:20:36.348041 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
+251107-02:23:07.346979 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
 
-251106-23:20:36.348104 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
+251107-02:23:07.347039 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
 
-251106-23:20:36.348164 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
+251107-02:23:07.347099 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
 
-251106-23:20:36.348224 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
+251107-02:23:07.347160 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
 
-251106-23:20:36.348284 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
+251107-02:23:07.347220 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
 
-251106-23:20:36.348344 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
+251107-02:23:07.347279 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
 
-251106-23:20:36.348403 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
+251107-02:23:09.326988 [nva,debug,5938]  - - - nal_getRadioFrequencyCfgAbility:3559:DEBUG : nal_getRadioFrequencyCfgAbility, 3559
 
-251106-23:20:38.005052 [nva,err,5938]  - - - nal_getEthPortInfo:2591:No ethernet with mac = !!!SensitiveInfo=>!!! b2:29:f3:28:08:f2
+251107-02:23:09.327043 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
 
-251106-23:20:38.005612 [nva,err,5938]  - - - nal_getEthPortInfo:2564:Invalid ethernet rate!
+251107-02:23:09.333955 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is ra0
 
-251106-23:20:38.006538 [nva,debug,5938]  - - - nal_getRadioFrequencyCfgAbility:3559:DEBUG : nal_getRadioFrequencyCfgAbility, 3559
+251107-02:23:09.354552 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface ra0 is not part Domain grouping.
 
-251106-23:20:38.006588 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
+251107-02:23:09.354608 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.1.
 
-251106-23:20:38.014135 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is ra0
+251107-02:23:09.391199 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.1.
 
-251106-23:20:38.033281 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface ra0 is not part Domain grouping.
+251107-02:23:09.422324 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 11, radioCfg->bandwidth = 0, radioCfg->txpower = 100
 
-251106-23:20:38.033339 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.1.
+251107-02:23:09.422367 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra0
 
-251106-23:20:38.070944 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.1.
+251107-02:23:09.429111 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:ba, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:ba, vapCfg->ssid=NOKIA-0AAF 
 
-251106-23:20:38.102909 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 11, radioCfg->bandwidth = 0, radioCfg->txpower = 100
+251107-02:23:09.429896 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:ba, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
 
-251106-23:20:38.102952 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra0
+251107-02:23:09.429940 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra4
 
-251106-23:20:38.109881 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:ba, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:ba, vapCfg->ssid=NOKIA-0AAF 
+251107-02:23:09.436842 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:ba, wlanObj->ssid = qyzUzk98 vapCfg->bssid=2a:74:f5:42:0a:ba, vapCfg->ssid=qyzUzk98 
 
-251106-23:20:38.110682 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:ba, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
+251107-02:23:09.437713 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:ba, vapCfg->ssid = qyzUzk98, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
 
-251106-23:20:38.110746 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra4
+251107-02:23:09.437759 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
 
-251106-23:20:38.117485 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:ba, wlanObj->ssid = qyzUzk98 vapCfg->bssid=2a:74:f5:42:0a:ba, vapCfg->ssid=qyzUzk98 
+251107-02:23:09.444534 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is rai0
 
-251106-23:20:38.118309 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:ba, vapCfg->ssid = qyzUzk98, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
+251107-02:23:09.460064 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface rai0 is not part Domain grouping.
 
-251106-23:20:38.118355 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
+251107-02:23:09.460117 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.5.
 
-251106-23:20:38.124878 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is rai0
+251107-02:23:09.494963 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.5.
 
-251106-23:20:38.140552 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface rai0 is not part Domain grouping.
+251107-02:23:09.526492 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 161, radioCfg->bandwidth = 2, radioCfg->txpower = 100
 
-251106-23:20:38.140644 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.5.
+251107-02:23:09.526536 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai0
 
-251106-23:20:38.176271 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.5.
+251107-02:23:09.533032 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:be, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:be, vapCfg->ssid=NOKIA-0AAF 
 
-251106-23:20:38.207810 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 161, radioCfg->bandwidth = 2, radioCfg->txpower = 100
+251107-02:23:09.533821 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:be, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
 
-251106-23:20:38.207852 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai0
+251107-02:23:09.533871 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai4
 
-251106-23:20:38.214657 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:be, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:be, vapCfg->ssid=NOKIA-0AAF 
+251107-02:23:09.540630 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:be, wlanObj->ssid = ncjIdZhn vapCfg->bssid=2a:74:f5:42:0a:be, vapCfg->ssid=ncjIdZhn 
 
-251106-23:20:38.215491 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:be, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
+251107-02:23:09.541588 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:be, vapCfg->ssid = ncjIdZhn, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
 
-251106-23:20:38.215539 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai4
+251107-02:23:12.340871 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:38.222269 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:be, wlanObj->ssid = ncjIdZhn vapCfg->bssid=2a:74:f5:42:0a:be, vapCfg->ssid=ncjIdZhn 
+251107-02:23:12.341183 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
 
-251106-23:20:38.223067 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:be, vapCfg->ssid = ncjIdZhn, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
+251107-02:23:12.341430 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
 
-251106-23:20:38.860662 [nva,debug,5938]  - - - nal_getRadioFrequencyCfgAbility:3559:DEBUG : nal_getRadioFrequencyCfgAbility, 3559
+251107-02:23:12.341666 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=6267057
 
-251106-23:20:38.860717 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
+251107-02:23:12.341898 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
 
-251106-23:20:38.867463 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is ra0
+251107-02:23:12.342131 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
 
-251106-23:20:38.885837 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface ra0 is not part Domain grouping.
+251107-02:23:12.342365 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
 
-251106-23:20:38.885896 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.1.
+251107-02:23:12.342596 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
 
-251106-23:20:38.918527 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.1.
+251107-02:23:12.342828 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
 
-251106-23:20:38.950358 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 11, radioCfg->bandwidth = 0, radioCfg->txpower = 100
+251107-02:23:12.343060 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
 
-251106-23:20:38.950402 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra0
+251107-02:23:12.343453 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
 
-251106-23:20:38.957280 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:ba, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:ba, vapCfg->ssid=NOKIA-0AAF 
+251107-02:23:12.343711 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
 
-251106-23:20:38.958097 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:ba, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
+251107-02:23:12.343947 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
 
-251106-23:20:38.958156 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra4
+251107-02:23:12.344181 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=73207
 
-251106-23:20:38.965833 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:ba, wlanObj->ssid = qyzUzk98 vapCfg->bssid=2a:74:f5:42:0a:ba, vapCfg->ssid=qyzUzk98 
+251107-02:23:12.344414 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
 
-251106-23:20:38.966831 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:ba, vapCfg->ssid = qyzUzk98, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
+251107-02:23:12.344645 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=8353720
 
-251106-23:20:38.966879 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
+251107-02:23:12.344916 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
 
-251106-23:20:38.973542 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is rai0
+251107-02:23:12.345154 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
 
-251106-23:20:38.989049 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface rai0 is not part Domain grouping.
+251107-02:23:12.345384 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
 
-251106-23:20:38.989104 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.5.
+251107-02:23:12.345617 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
 
-251106-23:20:39.024550 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.5.
+251107-02:23:12.345849 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
 
-251106-23:20:39.055871 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 161, radioCfg->bandwidth = 2, radioCfg->txpower = 100
+251107-02:23:12.346331 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
 
-251106-23:20:39.055914 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai0
+251107-02:23:12.346598 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=74854
 
-251106-23:20:39.062417 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:be, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:be, vapCfg->ssid=NOKIA-0AAF 
+251107-02:23:12.346836 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
 
-251106-23:20:39.063194 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:be, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
+251107-02:23:12.346964 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:39.063238 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai4
+251107-02:23:12.347181 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
 
-251106-23:20:39.069909 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:be, wlanObj->ssid = ncjIdZhn vapCfg->bssid=2a:74:f5:42:0a:be, vapCfg->ssid=ncjIdZhn 
+251107-02:23:12.347414 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
 
-251106-23:20:39.070707 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:be, vapCfg->ssid = ncjIdZhn, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
+251107-02:23:12.347652 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
 
-251106-23:20:41.347275 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:23:12.347884 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
 
-251106-23:20:41.347403 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
+251107-02:23:12.348113 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
 
-251106-23:20:41.347472 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
+251107-02:23:12.348345 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
 
-251106-23:20:41.347534 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=5178423
+251107-02:23:12.348555 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
 
-251106-23:20:41.347596 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
+251107-02:23:12.348628 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
 
-251106-23:20:41.347657 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
+251107-02:23:12.348687 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
 
-251106-23:20:41.347718 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
+251107-02:23:12.348747 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
 
-251106-23:20:41.347779 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
+251107-02:23:12.348807 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
 
-251106-23:20:41.347839 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
+251107-02:23:12.348867 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
 
-251106-23:20:41.347962 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
+251107-02:23:12.348927 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
 
-251106-23:20:41.348031 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
+251107-02:23:12.348987 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
 
-251106-23:20:41.348094 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
+251107-02:23:12.349047 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
 
-251106-23:20:41.348155 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
+251107-02:23:12.349107 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
 
-251106-23:20:41.348232 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=61915
+251107-02:23:12.349167 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
 
-251106-23:20:41.348293 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
+251107-02:23:12.349227 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
 
-251106-23:20:41.348353 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=6939921
+251107-02:23:12.349287 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
 
-251106-23:20:41.348415 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
+251107-02:23:12.349347 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
 
-251106-23:20:41.348476 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
+251107-02:23:12.349408 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
 
-251106-23:20:41.348536 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
+251107-02:23:12.349468 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
 
-251106-23:20:41.348596 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
+251107-02:23:12.349527 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
 
-251106-23:20:41.348692 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
+251107-02:23:17.340442 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:41.348755 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
+251107-02:23:17.340605 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
 
-251106-23:20:41.348816 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=63696
+251107-02:23:17.340733 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
 
-251106-23:20:41.348876 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
+251107-02:23:17.340829 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=6267733
 
-251106-23:20:41.348909 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:23:17.340920 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
 
-251106-23:20:41.348970 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
+251107-02:23:17.341010 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
 
-251106-23:20:41.349030 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
+251107-02:23:17.341098 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
 
-251106-23:20:41.349090 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
+251107-02:23:17.341185 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
 
-251106-23:20:41.349152 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
+251107-02:23:17.341272 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
 
-251106-23:20:41.349212 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
+251107-02:23:17.341358 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
 
-251106-23:20:41.349272 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
+251107-02:23:17.341501 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
 
-251106-23:20:41.349331 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
+251107-02:23:17.341594 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
 
-251106-23:20:41.349391 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
+251107-02:23:17.341681 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
 
-251106-23:20:41.349451 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
+251107-02:23:17.341769 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=73214
 
-251106-23:20:41.349511 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
+251107-02:23:17.341857 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
 
-251106-23:20:41.349571 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
+251107-02:23:17.341944 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=8354218
 
-251106-23:20:41.349631 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
+251107-02:23:17.342031 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
 
-251106-23:20:41.349690 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
+251107-02:23:17.342118 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
 
-251106-23:20:41.349773 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
+251107-02:23:17.342207 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
 
-251106-23:20:41.349835 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
+251107-02:23:17.342294 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
 
-251106-23:20:41.349895 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
+251107-02:23:17.342383 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
 
-251106-23:20:41.349955 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
+251107-02:23:17.342519 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
 
-251106-23:20:41.350016 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
+251107-02:23:17.342614 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=74858
 
-251106-23:20:41.350076 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
+251107-02:23:17.342701 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
 
-251106-23:20:41.350136 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
+251107-02:23:17.342749 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
 
-251106-23:20:41.350196 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
+251107-02:23:17.342835 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
 
-251106-23:20:41.350256 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
+251107-02:23:17.342923 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
 
-251106-23:20:41.350329 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
+251107-02:23:17.343009 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
 
-251106-23:20:46.348086 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
+251107-02:23:17.343096 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
 
-251106-23:20:46.348408 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
+251107-02:23:17.343182 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
 
-251106-23:20:46.348656 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
+251107-02:23:17.343268 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
 
-251106-23:20:46.348892 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=5178910
+251107-02:23:17.343355 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
 
-251106-23:20:46.349128 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
+251107-02:23:17.343442 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
 
-251106-23:20:46.349360 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
+251107-02:23:17.343586 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
 
-251106-23:20:46.349596 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
+251107-02:23:17.343678 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
 
-251106-23:20:46.349827 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
+251107-02:23:17.343765 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
 
-251106-23:20:46.350058 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
+251107-02:23:17.343876 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
 
-251106-23:20:46.350289 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
+251107-02:23:17.343938 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
 
-251106-23:20:46.350521 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
+251107-02:23:17.343998 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
 
-251106-23:20:46.350915 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
+251107-02:23:17.344058 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
 
-251106-23:20:46.351174 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
+251107-02:23:17.344117 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
 
-251106-23:20:46.351409 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=61919
+251107-02:23:17.344177 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
 
-251106-23:20:46.351641 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
+251107-02:23:17.344237 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
 
-251106-23:20:46.351874 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=6940508
+251107-02:23:17.344296 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
 
-251106-23:20:46.352045 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
+251107-02:23:17.344355 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
 
-251106-23:20:46.352108 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
+251107-02:23:17.344416 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
 
-251106-23:20:46.352168 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
+251107-02:23:17.344475 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
 
-251106-23:20:46.352230 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
-
-251106-23:20:46.352292 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
-
-251106-23:20:46.352353 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
-
-251106-23:20:46.352414 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=63701
-
-251106-23:20:46.352474 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
-
-251106-23:20:46.352507 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
-
-251106-23:20:46.352567 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
-
-251106-23:20:46.352628 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
-
-251106-23:20:46.352687 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
-
-251106-23:20:46.352749 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
-
-251106-23:20:46.352809 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
-
-251106-23:20:46.352869 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
-
-251106-23:20:46.352929 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
-
-251106-23:20:46.352989 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
-
-251106-23:20:46.353119 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
-
-251106-23:20:46.353186 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
-
-251106-23:20:46.353247 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
-
-251106-23:20:46.353307 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
-
-251106-23:20:46.353366 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
-
-251106-23:20:46.353426 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
-
-251106-23:20:46.353486 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
-
-251106-23:20:46.353546 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
-
-251106-23:20:46.353606 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
-
-251106-23:20:46.353666 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
-
-251106-23:20:46.353726 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
-
-251106-23:20:46.353785 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
-
-251106-23:20:46.353845 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
-
-251106-23:20:46.353904 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
-
-251106-23:20:46.353965 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
-
-251106-23:20:51.346233 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
-
-251106-23:20:51.346354 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/collisions=0
-
-251106-23:20:51.346422 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/multicast=0
-
-251106-23:20:51.346486 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_bytes=5179214
-
-251106-23:20:51.346547 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_compressed=0
-
-251106-23:20:51.346610 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_crc_errors=0
-
-251106-23:20:51.346671 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_dropped=0
-
-251106-23:20:51.346733 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_errors=0
-
-251106-23:20:51.346793 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_fifo_errors=0
-
-251106-23:20:51.346854 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_frame_errors=0
-
-251106-23:20:51.346914 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_length_errors=0
-
-251106-23:20:51.346974 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_missed_errors=0
-
-251106-23:20:51.347035 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_over_errors=0
-
-251106-23:20:51.347096 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/rx_packets=61922
-
-251106-23:20:51.347157 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_aborted_errors=0
-
-251106-23:20:51.347218 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_bytes=6940946
-
-251106-23:20:51.347279 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_carrier_errors=0
-
-251106-23:20:51.347340 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_compressed=0
-
-251106-23:20:51.347400 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_dropped=0
-
-251106-23:20:51.347480 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_errors=0
-
-251106-23:20:51.347543 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_fifo_errors=0
-
-251106-23:20:51.347606 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_heartbeat_errors=0
-
-251106-23:20:51.347693 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_packets=63704
-
-251106-23:20:51.347756 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/ecd0/statistics/tx_window_errors=0
-
-251106-23:20:51.347789 [nva,debug,5938]  - - - nal_getInterfaceStats:1098:DEBUG : nal_getInterfaceStats, 1098
-
-251106-23:20:51.347850 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/collisions=0
-
-251106-23:20:51.347912 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/multicast=0
-
-251106-23:20:51.347972 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_bytes=0
-
-251106-23:20:51.348032 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_compressed=0
-
-251106-23:20:51.348092 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_crc_errors=0
-
-251106-23:20:51.348152 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_dropped=0
-
-251106-23:20:51.348213 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_errors=0
-
-251106-23:20:51.348274 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_fifo_errors=0
-
-251106-23:20:51.348334 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_frame_errors=0
-
-251106-23:20:51.348394 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_length_errors=0
-
-251106-23:20:51.348453 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_missed_errors=0
-
-251106-23:20:51.348513 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_over_errors=0
-
-251106-23:20:51.348573 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/rx_packets=0
-
-251106-23:20:51.348633 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_aborted_errors=0
-
-251106-23:20:51.348693 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_bytes=5750
-
-251106-23:20:51.348754 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_carrier_errors=0
-
-251106-23:20:51.348814 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_compressed=0
-
-251106-23:20:51.348874 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_dropped=0
-
-251106-23:20:51.348934 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_errors=0
-
-251106-23:20:51.348994 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_fifo_errors=0
-
-251106-23:20:51.349054 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_heartbeat_errors=0
-
-251106-23:20:51.349115 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_packets=49
-
-251106-23:20:51.349174 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
-
-251106-23:20:53.861535 [nva,debug,5938]  - - - nal_getRadioFrequencyCfgAbility:3559:DEBUG : nal_getRadioFrequencyCfgAbility, 3559
-
-251106-23:20:53.861588 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
-
-251106-23:20:53.873454 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is ra0
-
-251106-23:20:53.891137 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface ra0 is not part Domain grouping.
-
-251106-23:20:53.891195 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.1.
-
-251106-23:20:53.925651 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.1.
-
-251106-23:20:53.958864 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 11, radioCfg->bandwidth = 0, radioCfg->txpower = 100
-
-251106-23:20:53.958906 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra0
-
-251106-23:20:53.966479 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:ba, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:ba, vapCfg->ssid=NOKIA-0AAF 
-
-251106-23:20:53.967256 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:ba, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
-
-251106-23:20:53.967300 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 ra4
-
-251106-23:20:53.973845 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:ba, wlanObj->ssid = qyzUzk98 vapCfg->bssid=2a:74:f5:42:0a:ba, vapCfg->ssid=qyzUzk98 
-
-251106-23:20:53.974655 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:ba, vapCfg->ssid = qyzUzk98, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
-
-251106-23:20:53.974702 [nva,debug,5938]  - - - nal_getRadioCfg:3268:DEBUG : nal_getRadioCfg, 3268
-
-251106-23:20:53.981509 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3114:DEBUG : WLAN interface is rai0
-
-251106-23:20:53.997316 [nva,debug,5938]  - - - isWlanIntfDomainGrouped:3128:DEBUG : Wan interface rai0 is not part Domain grouping.
-
-251106-23:20:53.997371 [nva,debug,5938]  - - - isWlanPortOrVlanBindToWan:3141:DEBUG : Enter. wlan is WLANConfiguration.5.
-
-251106-23:20:54.032807 [nva,debug,5938]  - - - isWlanIntfUsedForGRE:3184:DEBUG : Enter. wlan is WLANConfiguration.5.
-
-251106-23:20:54.064438 [nva,debug,5938]  - - - nal_getRadioCfg:3370:DEBUG : nal_getRadioCfg, 3370, radioCfg->vapNum = 2, radioCfg->AutoChannelEnable = 1, radioCfg->channel = 161, radioCfg->bandwidth = 2, radioCfg->txpower = 100
-
-251106-23:20:54.064482 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai0
-
-251106-23:20:54.071184 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =28:74:f5:72:0a:be, wlanObj->ssid = NOKIA-0AAF vapCfg->bssid=28:74:f5:72:0a:be, vapCfg->ssid=NOKIA-0AAF 
-
-251106-23:20:54.071949 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =28:74:f5:72:0a:be, vapCfg->ssid = NOKIA-0AAF, vapCfg->authenticationMode = 96, vapCfg->encryptionMode = 8, vapCfg->bssType = 32
-
-251106-23:20:54.071993 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3376:DEBUG : nal_getEnabledVapCfg, 3376 rai4
-
-251106-23:20:54.078423 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3432:DEBUG : nal_getEnabledVapCfg, 3432, wlanObj->bssid =2a:74:f5:42:0a:be, wlanObj->ssid = ncjIdZhn vapCfg->bssid=2a:74:f5:42:0a:be, vapCfg->ssid=ncjIdZhn 
-
-251106-23:20:54.079217 [nva,debug,5938]  - - - nal_getEnabledVapCfg:3553:DEBUG : nal_getEnabledVapCfg, 3553, vapCfg->bssid =2a:74:f5:42:0a:be, vapCfg->ssid = ncjIdZhn, vapCfg->authenticationMode = 32, vapCfg->encryptionMode = 8, vapCfg->bssType = 64
+251107-02:23:17.344566 [nva,debug,5938]  - - - getFileValue:330:DEBUG : /sys/class/net/eth1/statistics/tx_window_errors=0
 

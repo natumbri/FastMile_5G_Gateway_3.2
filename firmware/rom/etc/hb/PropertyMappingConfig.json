@@ -1,0 +1,121 @@
+{
+	"PropertyMappingConfig": {
+	  "ModemManagerInterfaceList" : [
+	  	{
+	  		"Interface" : "org.freedesktop.ModemManager1.Modem",
+	  		"PropertyList" : [
+	  			{
+	  				"Property" : "X_TMOBILE_NetworkScanRequested",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.",
+	  				"SourceParameter" : "X_ALU-COM_NetworkScanRequested"
+	  			},
+	  			{
+	  				"Property" : "RSSI",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.",
+	  				"SourceParameter" : "RSSI"
+	  			},
+	  			{
+	  				"Property" : "X_TMOBILE_TAC",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.",
+	  				"SourceParameter" : "X_ALU-COM_TAC"
+	  			},
+	  			{
+	  				"Property" : "X_TMOBILE_CellularTime",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.Stats.X_ALU-COM_CellularTime.",
+	  				"SourceParameter" : ""
+	  			},
+	  			{
+	  				"Property" : "X_TMOBILE_LifeTimeDataCounter",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_LifeTimeDataCounter.",
+	  				"SourceParameter" : ""
+	  			},
+	  			{
+	  				"Property" : "X_TMOBILE_AttachedLteCellStat",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_AttachedLteCellStat.",
+	  				"SourceParameter" : ""
+	  			},
+	  			{
+	  				"Property" : "X_TMOBILE_Attached5GCellStat",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_Attached5GCellStat.",
+	  				"SourceParameter" : ""
+	  			},
+	  			{
+	  				"Property" : "DLCarrierAggregationNumberOfEntries",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.",
+	  				"SourceParameter" : "X_ALU-COM_DLCarrierAggregationNumberOfEntries"
+	  			},
+	  			{
+	  				"Property" : "ULCarrierAggregationNumberOfEntries",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.",
+	  				"SourceParameter" : "X_ALU-COM_ULCarrierAggregationNumberOfEntries"
+	  			},
+	  			{
+	  				"Property" : "CellTower",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_CellTower.{i}.",
+	  				"SourceDataObjectInstanceNbr" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_CellTowerNumberOfEntries",
+	  				"SourceParameter" : ""
+	  			},
+	  			{
+	  				"Property" : "DLCarrierAggregation",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_DLCarrierAggregation.{i}.",
+	  				"SourceDataObjectInstanceNbr" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_DLCarrierAggregationNumberOfEntries",
+	  				"SourceParameter" : ""
+	  			},
+	  			{
+	  				"Property" : "ULCarrierAggregation",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_ULCarrierAggregation.{i}.",
+	  				"SourceDataObjectInstanceNbr" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.X_ALU-COM_ULCarrierAggregationNumberOfEntries",
+	  				"SourceParameter" : ""
+	  			},
+	  			{
+	  				"Property" : "AccessPoint",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.AccessPoint.{i}.",
+	  				"SourceDataObjectInstanceNbr" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.AccessPointNumberOfEntries",
+	  				"SourceParameter" : ""
+	  			},
+	  			{
+	  				"Property" : "AccessPointStats",
+	  				"DataSource" : "Command",
+	  				"Command" : "AccessPointStats"
+	  			}
+	  		]
+	  	},
+	  	{
+	  		"Interface" : "org.freedesktop.ModemManager1.Sim",
+	  		"PropertyList" : [
+	  			{
+	  				"Property" : "X_TMOBILE_MNC",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.USIM.",
+	  				"SourceParameter" : "X_ALU-COM_MNC"
+	  			},
+	  			{
+	  				"Property" : "X_TMOBILE_MCC",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.USIM.",
+	  				"SourceParameter" : "X_ALU-COM_MCC"
+	  			},
+	  			{
+	  				"Property" : "X_TMOBILE_PLMN",
+	  				"DataSource" : "Database",
+	  				"SourceDataObject" : "InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.USIM.",
+	  				"SourceParameter" : "X_ALU-COM_PLMN"
+	  			}
+	  		]
+	    }
+	  ]
+	}
+}

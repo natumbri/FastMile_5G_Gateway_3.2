@@ -1,0 +1,25 @@
+Port 2222
+ListenAddress 0.0.0.0
+HostKey /etc/ssh/ssh_host_rsa_key
+Protocol 2
+Ciphers aes256-ctr,aes192-ctr,aes128-ctr,aes128-gcm@openssh.com,chacha20-poly1305@openssh.com,aes256-gcm@openssh.com
+KexAlgorithms diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,curve25519-sha256@libssh.org,diffie-hellman-group16-sha512,curve25519-sha256,diffie-hellman-group-exchange-sha256
+macs hmac-sha2-512-etm@openssh.com,hmac-sha2-256-etm@openssh.com,umac-128-etm@openssh.com
+SyslogFacility DAEMON
+LoginGraceTime 60
+PermitRootLogin yes
+StrictModes yes
+PasswordAuthentication yes
+LogLevel INFO
+MaxAuthTries 6
+AllowTcpForwarding yes
+AllowAgentForwarding yes
+GatewayPorts yes
+ClientAliveInterval 300
+ClientAliveCountMax 2
+TCPKeepAlive no
+MaxStartups 10
+AuthorizedKeysFile .ssh/authorized_keys
+PidFile /var/run/sshdmine.pid
+PermitTunnel yes
+

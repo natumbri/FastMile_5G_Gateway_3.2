@@ -1,0 +1,11 @@
+Package: usb_init
+Version: 1
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/usb_init
+SourceName: usb_init
+Section: sys
+SourceDateEpoch: 1649813324
+Maintainer: Jeremy Chou <jeremy.chou@mediatek.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 1351
+Description:  This package for USB configfs settings initialization.

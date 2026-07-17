@@ -1,0 +1,10 @@
+commit a6a3b3976af31823c8671937511906d28946af0e
+Merge: b78a625 b61387c
+Author: Tao Tao <tao.tao@nokia.com>
+Date:   Fri Apr 22 18:01:11 2022 +0000
+
+    Merge branch 'features/BBDNWF-4003' into 'USSA_API'
+    
+    Revert "BBDNWF-4003: [BSGS][B2] Localrrm improvement for starhub customer"
+    
+    See merge request Mesh/localrrm!12

@@ -1,0 +1,10 @@
+Package: lppe_service
+Version: 1
+Depends: libc, libstdcpp6, mipc, sensor
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/connectivity/lppe_service
+SourceName: lppe_service
+Section: MTK Properties
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 65334
+Description:  LPPe service daemon

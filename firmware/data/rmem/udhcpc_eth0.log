@@ -1,0 +1,48 @@
+dhcp.script[2025-11-06 12:32:34 71.30] : ------------------------------------
+dhcp.script[2025-11-06 12:32:34 71.32] : deconfig
+dhcp.script[2025-11-06 12:32:34 71.34] : interface:eth0 ip: netmask: broadcast: gateway: dns: timesvr: mtu: lease:
+Command failed: Invalid argument
+dhcp.script[2025-11-06 12:32:34 71.39] : { "proto": "dhcp", "interface": "eth0", "ip": "", "netmask": "", "dns": "", "gateway": "", "mtu": 1500, "connstate": "Disconnected" }
+dhcp.script[2025-11-06 12:32:34 71.41] : deconfig +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+dhcp.script[2025-11-06 12:32:34 71.82] : ------------------------------------
+dhcp.script[2025-11-06 12:32:34 71.85] : bound
+dhcp.script[2025-11-06 12:32:34 71.93] : interface:eth0 ip:192.168.0.175 netmask:255.255.255.0 broadcast:192.168.0.255 gateway:192.168.0.205 dns:192.168.0.205 timesvr: mtu: lease:43200
+dhcp.script[2025-11-06 12:32:34 71.97] : ip 192.168.0.175
+dhcp.script[2025-11-06 12:32:34 72.02] : netmask 255.255.255.0
+dhcp.script[2025-11-06 12:32:35 72.14] : dns 192.168.0.205
+dhcp.script[2025-11-06 12:32:35 72.21] : gateway 192.168.0.205
+dhcp.script[2025-11-06 12:32:35 72.28] : mtu 
+dhcp.script[2025-11-06 12:32:35 72.31] : connstate Connected
+{
+	"rc": 0
+}
+dhcp.script[2025-11-06 12:32:35 72.37] : { "proto": "dhcp", "interface": "eth0", "ip": "192.168.0.175", "netmask": "255.255.255.0", "dns": "192.168.0.205", "gateway": "192.168.0.205", "mtu": 0, "connstate": "Connected" }
+dhcp.script[2025-11-06 12:32:35 72.41] : bound +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+dhcp.script[2025-11-06 18:32:35 21671.54] : ------------------------------------
+dhcp.script[2025-11-06 18:32:35 21671.55] : renew
+dhcp.script[2025-11-06 18:32:35 21671.55] : interface:eth0 ip:192.168.0.175 netmask:255.255.255.0 broadcast:192.168.0.255 gateway:192.168.0.205 dns:192.168.0.205 timesvr: mtu: lease:43200
+dhcp.script[2025-11-06 18:32:35 21671.56] : ip 192.168.0.175
+dhcp.script[2025-11-06 18:32:35 21671.57] : netmask 255.255.255.0
+dhcp.script[2025-11-06 18:32:35 21671.58] : dns 192.168.0.205
+dhcp.script[2025-11-06 18:32:35 21671.59] : gateway 192.168.0.205
+dhcp.script[2025-11-06 18:32:35 21671.60] : mtu 
+dhcp.script[2025-11-06 18:32:35 21671.61] : connstate Connected
+{
+	"rc": 0
+}
+dhcp.script[2025-11-06 18:32:35 21671.62] : { "proto": "dhcp", "interface": "eth0", "ip": "192.168.0.175", "netmask": "255.255.255.0", "dns": "192.168.0.205", "gateway": "192.168.0.205", "mtu": 0, "connstate": "Connected" }
+dhcp.script[2025-11-06 18:32:35 21671.63] : renew +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+dhcp.script[2025-11-07 00:32:35 43271.76] : ------------------------------------
+dhcp.script[2025-11-07 00:32:35 43271.76] : renew
+dhcp.script[2025-11-07 00:32:35 43271.77] : interface:eth0 ip:192.168.0.175 netmask:255.255.255.0 broadcast:192.168.0.255 gateway:192.168.0.205 dns:192.168.0.205 timesvr: mtu: lease:43200
+dhcp.script[2025-11-07 00:32:35 43271.78] : ip 192.168.0.175
+dhcp.script[2025-11-07 00:32:35 43271.79] : netmask 255.255.255.0
+dhcp.script[2025-11-07 00:32:35 43271.80] : dns 192.168.0.205
+dhcp.script[2025-11-07 00:32:35 43271.81] : gateway 192.168.0.205
+dhcp.script[2025-11-07 00:32:35 43271.81] : mtu 
+dhcp.script[2025-11-07 00:32:35 43271.82] : connstate Connected
+{
+	"rc": 0
+}
+dhcp.script[2025-11-07 00:32:35 43271.84] : { "proto": "dhcp", "interface": "eth0", "ip": "192.168.0.175", "netmask": "255.255.255.0", "dns": "192.168.0.205", "gateway": "192.168.0.205", "mtu": 0, "connstate": "Connected" }
+dhcp.script[2025-11-07 00:32:35 43271.84] : renew +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

@@ -1,0 +1,2 @@
+sysevent daemon error logging started
+killall: syseventd_fork_helper: no process killed

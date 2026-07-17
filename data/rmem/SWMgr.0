@@ -119,3 +119,10 @@
 251106-14:24:46.146281 [SWMgr,info,4612] PIT calculate out the PIT after string to time is 18446744073709551615
 251106-14:24:46.146304 [SWMgr,info,4612] PIT calculate out the valid interval is 39999
 251106-14:24:46.146326 [SWMgr,info,4612] get valid pit! so interval is 39999
+251107-01:31:25.146528 [SWMgr,err,4612] PI timeout!
+251107-01:31:25.146680 [SWMgr,info,4612] pub message topic = /TR069/ACSMethod/Inform/2, data = 
+ { "MessageID": "InformEvent2", "MessageSender": "SWMgr", "MessageSequence": 1, "Content": { "EventList": [ { "EventCode": "2 PERIODIC", "Occurence": 1, "CommandKeyList": [ "" ] } ], "RandomNumber": 1 } } 
+251107-01:31:25.146787 [SWMgr,err,4612] Incorrect UTC time string: 
+251107-01:31:25.146829 [SWMgr,info,4612] PIT calculate out the PIT after string to time is 18446744073709551615
+251107-01:31:25.146853 [SWMgr,info,4612] PIT calculate out the valid interval is 40000
+251107-01:31:25.146875 [SWMgr,info,4612] get valid pit! so interval is 40000

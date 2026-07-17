@@ -812,3 +812,8 @@
 2025-11-06T21:00:44.405044+00:00 [info] CGI 31631 [cgi-app]:Web MobileApp websoc_session analyticsCmdBuf:Session_START{Mobile,timeout=1800}
 2025-11-06T21:00:44.406733+00:00 [info] CGI 31631 [cgi-app]:Web MobileApp websoc_session_app command=Session_START{Mobile} timeout=1800 result=0
 2025-11-06T21:00:50.429838+00:00 [info] CGI 31737 [cgi-app]:Web Mobileapp wan_list idx:0:
+2025-11-06T23:25:00.930415+00:00 [debug] WM_CGI 16432  [service_function]: call entered
+2025-11-06T23:25:00.930490+00:00 [debug] WM_CGI 16432  [service_function]: PostBuf is {"version":1,"csrf_token":null,"id":1,"interface":"Nokia.GenericService","service":"OAM","function":"GetWebConfig","paralist":[]}
+2025-11-06T23:25:00.933917+00:00 [debug] WM_CGI 16432  [service_function]: lookup successs
+2025-11-06T23:25:01.002041+00:00 [debug] WM_CGI 16432  [service_function]: servicefunction_cb entered
+2025-11-06T23:25:01.002209+00:00 [debug] WM_CGI 16432  [service_function]: ubus_invoke return value is 0

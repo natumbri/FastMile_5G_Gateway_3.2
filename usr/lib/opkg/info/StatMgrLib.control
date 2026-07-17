@@ -1,0 +1,10 @@
+Package: StatMgrLib
+Version: 1
+Depends: libc, libsmi, liboamcore, rdkloggers, pcd, dbuswrapper, libdbus, libtimer, libctimer, libcjson, hal-nokia
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/feeds/Services/StatMgrLib
+SourceName: StatMgrLib
+Section: nokia
+SourceDateEpoch: 1641558329
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 55379
+Description:  lib StatMgrLib for DiagMgr

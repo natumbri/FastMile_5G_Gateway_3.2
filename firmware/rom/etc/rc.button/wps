@@ -1,0 +1,44 @@
+#!/bin/sh
+
+fct_start_wps_procedure()
+{
+  type wlancli &>/dev/null
+  if [ $? -ne 0 ];then
+    logger "WPS Button - Failure : wlancli is missing"
+    return
+  fi
+  logger "WPS Button - Info : WPS procedure started"
+  wlancli set5Gwps phypbc  2>/dev/null
+  wlancli set2Gwps phypbc  2>/dev/null
+
+  if [ ! -x /bin/chk_wps.sh ];then
+    logger "WPS Button - Warning : /bin/chk_wps.sh is missing"
+    return
+  fi
+  killall -9 chk_wps.sh &>/dev/null
+  start-stop-daemon -S -b -x /bin/chk_wps.sh
+  logger "WPS Button - Start WPS checking daemon"
+}
+##############main############
+case "$ACTION" in
+pressed)
+        echo "WPS button pressed" > /dev/console
+        return 5
+;;
+timeout)
+;;
+released)
+        flag=$(fw_printenv factory_wpsbutton_flag 2>/dev/null | awk -F= '{print $2}')
+        flag=$(echo $flag)
+        if  [ "R${flag}" = "R" ]||[ "${flag}" != "1" ];then
+                echo "WPS button released" > /dev/console
+                fct_start_wps_procedure
+        else
+                fw_setenv factory_wpsbutton_flag 0
+                echo "WPS button factory test" > /dev/console
+        fi
+;;
+esac
+
+return 0
+

@@ -1,0 +1,12 @@
+Package: cgi-io
+Version: 2021-09-08-98cef9dd-20
+Depends: libc, libubox20210516, libubus20210630
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/net/cgi-io
+SourceName: cgi-io
+License: GPL-2.0-or-later
+Section: net
+SourceDateEpoch: 1649813324
+Maintainer: John Crispin <blogic@openwrt.org>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 10963
+Description:  This package contains an cgi utility that is useful for up/downloading files

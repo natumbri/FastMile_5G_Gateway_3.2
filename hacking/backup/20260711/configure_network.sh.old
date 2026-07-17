@@ -1,0 +1,21 @@
+#!/bin/sh
+
+echo "server=/lan/192.168.0.205" >> /etc/dnsmasq.conf
+echo "server=192.168.0.205" >> /etc/dnsmasq.conf
+
+# Wait for the proprietary MediaTek driver to fully initialize the interfaces
+sleep 10
+
+# Force the SoftAP interfaces to allow transparent Layer 2 bridging
+iwpriv ra0 set ApCliBridge=1
+iwpriv rai0 set ApCliBridge=1
+iwpriv ra0 set NoForwarding=0
+iwpriv rai0 set NoForwarding=0
+
+# Manually force the wireless interfaces into the main LAN bridge
+brctl addif br-lan ra0
+brctl addif br-lan rai0
+
+killall dnsmasq
+/etc/init.d/dnsmasq start
+

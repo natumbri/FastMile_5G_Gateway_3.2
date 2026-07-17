@@ -1,0 +1,5 @@
+/usr/sbin/mtk_ftusim.sh
+/usr/sbin/mtk_usb.sh
+/usr/sbin/mtktest
+/usr/sbin/mtk_qa.sh
+/usr/sbin/mtk_ftgps.sh

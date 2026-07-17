@@ -1,0 +1,10 @@
+/usr/bin/ussa_cli
+/usr/etc/ussa/ReleaseNotes
+/usr/bin/ussa
+/usr/lib/libussa_ubus.so
+/usr/lib/libussa_nil.so
+/usr/bin/nwhed
+/usr/lib/libussa.so
+/usr/lib/libnwal.so
+/usr/bin/run_ussa.sh
+/usr/bin/run_nwhed.sh

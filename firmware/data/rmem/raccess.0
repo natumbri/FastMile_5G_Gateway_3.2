@@ -1,0 +1,16 @@
+251106-12:32:31.716331 [raccess,notice,5920]  - - - raccess_isRootNode:256: :raccess: Workrole found, role = Controller
+
+251106-12:32:31.716441 [raccess,notice,5920]  - - - main:367: :raccess: Starting raccess...
+
+251106-12:32:31.717751 [raccess,notice,5920]  - - - main:381: :raccess: Wait until ubusd is started...
+
+251106-12:32:31.899682 [raccess,notice,5920]  - - - main:386: :raccess: Ubusd is running
+
+251106-12:32:31.899775 [raccess,debug,5920]  - - - ubus_init:307::raccess: Inside ubus_init
+
+251106-12:32:31.900066 [raccess,debug,5920]  - - - ubus_connect_handler:295::raccess: Inside ubus_connect_handler
+
+251106-12:32:31.900336 [raccess,debug,5920]  - - - ubus_connect_handler:302::raccess: ubus_connect_handler: connected to ubus
+
+251106-12:32:31.900430 [raccess,debug,5920]  - - - ubus_init:310::raccess: Outside ubus_init
+

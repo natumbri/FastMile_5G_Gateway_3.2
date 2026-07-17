@@ -1,0 +1,10 @@
+Package: guestdev
+Version: 1
+Depends: libc, liboamcore, libnubus, libndbus, cslib, rdkloggers, useragent
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/feeds/Services/guestdev
+SourceName: guestdev
+Section: nokia
+SourceDateEpoch: 1648601492
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 13183
+Description:  service guestdev for GuestWifi

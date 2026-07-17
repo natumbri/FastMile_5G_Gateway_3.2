@@ -1,0 +1,12 @@
+Package: fwa-sec-encrypt
+Version: 5
+Depends: libc, libopenssl1.1
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/HB_Platform_SecureBoot/feeds/fwa-sec-encrypt
+SourceName: fwa-sec-encrypt
+Section: nokia
+SourceDateEpoch: 1644545406
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 5662
+Description:  Contains support for encryption which is needed
+ for the SecureBoot.
+ This package is hosted on repository with restricted access.

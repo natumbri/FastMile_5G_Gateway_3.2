@@ -1,0 +1,5 @@
+/etc/init.d/vnstat
+/usr/bin/vnstat
+/etc/config/vnstat
+/etc/vnstat.conf
+/usr/sbin/vnstatd

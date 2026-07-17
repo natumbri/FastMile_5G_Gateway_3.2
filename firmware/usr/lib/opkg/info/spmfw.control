@@ -1,0 +1,10 @@
+Package: spmfw
+Version: 1
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/firmware/spmfw
+SourceName: spmfw
+Section: firmware
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 105
+Description:  SPM is the power management module for MTK chipset

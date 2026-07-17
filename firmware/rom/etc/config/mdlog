@@ -1,0 +1,4 @@
+config mdlog 'default_setting'
+    option flush_log_ratio '72340194296137244'
+
+config mdlog 'property'

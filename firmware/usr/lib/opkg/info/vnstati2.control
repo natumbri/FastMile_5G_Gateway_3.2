@@ -1,0 +1,18 @@
+Package: vnstati2
+Version: 2.7-1
+Depends: libc, libsqlite3-0, vnstat2, libgd
+Conflicts: vnstat
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/net/vnstat2
+SourceName: vnstati2
+License: GPL-2.0-only
+LicenseFiles: COPYING
+Section: net
+SourceDateEpoch: 1649813324
+Maintainer: Jan Hoffmann <jan@3e8.eu>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 49891
+Description:  The purpose of vnstati is to provide image output support for statistics
+ collected using vnstat. However, the image file format is limited to
+ png. All basic outputs of vnStat are supported excluding live traffic
+ features. The image can be outputted either to a file or to standard
+ output.

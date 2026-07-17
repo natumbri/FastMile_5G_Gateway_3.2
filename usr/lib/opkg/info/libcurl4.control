@@ -1,0 +1,16 @@
+Package: libcurl4
+Version: 7.79.1-1
+Depends: libc, libopenssl1.1, zlib, libnghttp2-14, ca-bundle
+Provides: libcurl
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/curl-7.79.1/curl
+SourceName: libcurl
+License: MIT
+LicenseFiles: COPYING
+Section: libs
+SourceDateEpoch: 1637111429
+ABIVersion: 4
+CPE-ID: cpe:/a:haxx:libcurl
+Maintainer: Stan Grishin <stangri@melmac.net>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 216569
+Description:  A client-side URL transfer library

@@ -1,0 +1,10 @@
+Package: mrdump_tool
+Version: 1.0-1
+Depends: libc, zlib, libnandapi
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/utils/mrdump/mrdump_tool
+SourceName: mrdump_tool
+Section: MTK Properties
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 25747
+Description:  mrdump tool and host command -utils.

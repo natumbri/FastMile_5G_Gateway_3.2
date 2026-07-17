@@ -1,0 +1,290 @@
+#!/bin/bash
+DM_LIST=(\
+Device.DeviceInfo.X_TMOBILE_GlobalIPAddress,InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.AccessPoint.1.X_ALU-COM_IPAddressV6 \
+Device.X_TMOBILE_Cellular.Roaming,InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.RoamingStatus \
+Device.X_TMOBILE_Cellular.APN,InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.AccessPoint.1.APN \
+Device.DeviceInfo.X_TMOBILE_IMEI,InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.IMEI \
+Device.X_TMOBILE_ISIM.IMSI,InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.USIM.IMSI \
+Device.X_TMOBILE_ISIM.SIMStatus,InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.USIM.Status \
+Device.X_TMOBILE_Voice.MSISDN,InternetGatewayDevice.WANDevice.2.X_ALU-COM_Cellular.Interface.1.USIM.MSISDN)
+
+fct_print_help()
+{
+  echo "\"Device.DeviceInfo.X_TMOBILE_GlobalIPAddress\","
+  echo "\"Device.X_TMOBILE_Cellular.Roaming\","
+  echo "\"Device.X_TMOBILE_Cellular.APN\","
+  echo "\"Device.DeviceInfo.X_TMOBILE_IMEI\","
+  echo "\"Device.X_TMOBILE_ISIM.IMSI\","
+  echo "\"Device.X_TMOBILE_ISIM.SIMStatus\","
+  echo "\"Device.X_TMOBILE_Voice.MSISDN\","
+  echo "\"WiFiClient\","
+  echo "\"LANClient\","
+  echo "\"WiFiClient_Usage\","
+  echo "\"LANClient_Usage\""  
+
+}
+fct_print_imei()
+{
+  #P1: tr181 parameter
+  local imei
+  imei=$(ri_host get IMEI |awk '{print $2}')
+  echo "$imei"
+  
+}
+fct_get_db_parameter()
+{
+  #P1: db data path
+  #P2: Variant
+  local cpid i value
+  pidof cfgmgr &>/dev/null
+  if [ $? -eq 0 ];then
+    echo >/tmp/diag_tmp
+    cfgcli -g $1  2>/dev/null >/tmp/diag_tmp &
+    cpid=$!
+    for (( i = 0; i < 50 ; i ++ ))
+    do
+      ps -p ${cpid} &>/dev/null
+      if [ $? -eq 0 ];then
+      	usleep 100000
+      else
+      	break
+      fi
+    done
+    ps -p ${cpid} &>/dev/null
+    if [ $? -eq 0 ];then
+    	kill -9 ${cpid} &>/dev/null
+    fi
+    value=$(cat /tmp/diag_tmp |awk -F= '{print $2}')
+    eval ${2}=$value
+  else
+    exit 1
+  fi
+}
+fct_get_db()
+{
+  #P1: tr181 parameter
+  local nbr found i tr181 tr098
+  nbr=`echo ${#DM_LIST[@]}`
+  found=0
+  for (( i = 0; i < $nbr ; i ++ ))
+  do
+     tr181=$(echo ${DM_LIST[i]}|awk -F, '{print $1}')
+     tr181=$(echo $tr181)
+     if [ "${tr181}" = "$1" ] ;then
+       tr098=$(echo ${DM_LIST[i]}|awk -F, '{print $2}')
+       tr098=$(echo $tr098)
+       fct_get_db_parameter ${tr098} VALUE
+  	    #echo "$1 : ${VALUE}"
+  	    echo "${VALUE}"
+  	    found=1
+  	    break
+  	  fi
+  done	
+}
+fct_print_wificlient()
+{
+  local list instance key value n line i
+  n=0
+  list=$(cfgcli -G  InternetGatewayDevice.LANDevice.1.Hosts. -f -S|grep "\[Host"|awk -F. '{print $2}')
+  while read instance
+  do
+        fct_get_db_parameter InternetGatewayDevice.LANDevice.1.Hosts.Host.${instance}.InterfaceType ITFTYPE
+        echo $ITFTYPE |grep "Ethernet" &>/dev/null
+        if [ $? -ne 0 ];then
+          if [ $n -ne 0 ];then
+            echo -n ","
+          fi
+          n=$(( $n  + 1 ))
+          
+          echo "{"
+          #value=$(cfgcli -G InternetGatewayDevice.LANDevice.1.Hosts.Host.${instance}. |tail -n +3)
+          cfgcli -G InternetGatewayDevice.LANDevice.1.Hosts.Host.${instance}. |tail -n +3 >/tmp/diag_tmp
+          i=0
+          while read line 
+          do
+            line=$(echo $line)
+            [ "R${line}" = "R" ] && continue
+            if [ $i -ne 0 ];then
+              echo -n ","
+            fi
+            i=$(( $i  + 1 ))
+            key=$(echo "$line" | awk '{print $1}')
+            value=$(echo "$line" | awk '{print $3}')
+            echo '"'${key}'" : "'${value}'"'
+          done </tmp/diag_tmp
+          #echo '"'${value}'"'
+          echo "}"
+        fi
+  done <<<"$list"  
+}
+fct_print_lanclient()
+{
+  local list instance key value n line i
+  n=0
+  list=$(cfgcli -G  InternetGatewayDevice.LANDevice.1.Hosts. -f -S|grep "\[Host"|awk -F. '{print $2}')
+  while read instance
+  do
+        fct_get_db_parameter InternetGatewayDevice.LANDevice.1.Hosts.Host.${instance}.InterfaceType ITFTYPE
+        echo $ITFTYPE |grep "Ethernet" &>/dev/null
+        if [ $? -eq 0 ];then
+          if [ $n -ne 0 ];then
+            echo -n ","
+          fi
+          n=$(( $n  + 1 ))
+
+          echo "{"
+          #value=$(cfgcli -G InternetGatewayDevice.LANDevice.1.Hosts.Host.${instance}. |tail -n +3)
+          cfgcli -G InternetGatewayDevice.LANDevice.1.Hosts.Host.${instance}. |tail -n +3 >/tmp/diag_tmp
+          i=0
+          while read line 
+          do
+            line=$(echo $line)
+            [ "R${line}" = "R" ] && continue
+            if [ $i -ne 0 ];then
+              echo -n ","
+            fi
+            i=$(( $i  + 1 ))
+            key=$(echo "$line" | awk '{print $1}')
+            value=$(echo "$line" | awk '{print $3}')
+            echo '"'${key}'" : "'${value}'"'
+          done </tmp/diag_tmp
+          #echo '"'${value}'"'
+          echo "}"
+        fi
+  done <<<"$list"  
+}
+fct_print_wificlient_usage()
+{
+  local n i key value line
+  local NBR=12
+  for (( n = 1; n <= $NBR ; n ++ ))
+  do
+          fct_get_db_parameter InternetGatewayDevice.LANDevice.1.WLANConfiguration.${n}.SSID SSID
+          echo '{ "WLAN SSID" : "'${SSID}'" ,'
+          cfgcli -G InternetGatewayDevice.LANDevice.1.WLANConfiguration.${n}.Stats. |tail -n +3 >/tmp/diag_tmp
+          i=0
+          while read line 
+          do
+            line=$(echo $line)
+            [ "R${line}" = "R" ] && continue
+            if [ $i -ne 0 ];then
+              echo -n ","
+            fi
+            i=$(( $i  + 1 ))
+            key=$(echo "$line" | awk '{print $1}')
+            value=$(echo "$line" | awk '{print $3}')
+            echo '"'${key}'" : "'${value}'"'
+          done </tmp/diag_tmp
+          #echo '"'${value}'"'
+          echo "}"
+          if [ $n -ne $NBR ];then
+            echo -n ","
+          fi
+
+  done
+
+}
+fct_print_lanclient_usage()
+{
+  local n i key value line
+  local NBR=2
+  for (( n = 1; n <= $NBR ; n ++ ))
+  do
+          echo '{ "Ethernet Port" : "'${n}'" ,'
+          cfgcli -G InternetGatewayDevice.LANDevice.1.LANEthernetInterfaceConfig.${n}.Stats. |tail -n +3 >/tmp/diag_tmp
+          i=0
+          while read line 
+          do
+            line=$(echo $line)
+            [ "R${line}" = "R" ] && continue
+            if [ $i -ne 0 ];then
+              echo -n ","
+            fi
+            i=$(( $i  + 1 ))
+            key=$(echo "$line" | awk '{print $1}')
+            value=$(echo "$line" | awk '{print $3}')
+            echo '"'${key}'" : "'${value}'"'
+          done </tmp/diag_tmp
+          #echo '"'${value}'"'
+          echo "}"
+          if [ $n -ne $NBR ];then
+            echo -n ","
+          fi
+
+  done
+}
+main()
+{
+  if [ "R$1" = "R" ];then
+    help=$(fct_print_help)
+    echo '{ "arg1 value list": ['${help}'] }'
+    exit
+  else
+    INPUT=$1
+  fi
+  case "${INPUT}" in 
+#  "Device.DeviceInfo.X_TMOBILE_IMEI" )
+#    value=$(fct_print_imei $1)
+#    echo '{ "'$1'": "'${value}'" }'
+#  ;;
+  "WiFiClient" )
+    echo -n '{ "'$1'": [ '
+    fct_print_wificlient
+    echo '] }'
+  ;;
+  "LANClient" )
+    echo -n '{ "'$1'": [ '
+    fct_print_lanclient
+    echo '] }'
+  ;;
+  "WiFiClient_Usage" )
+    echo -n '{ "'$1'": [ '
+    fct_print_wificlient_usage
+    echo '] }'
+  ;;
+  "LANClient_Usage" )
+    echo -n '{ "'$1'": [ '
+    fct_print_lanclient_usage
+    echo '] }'
+  ;;
+  * )
+    #echo -n '{ "'$1'": "'
+    #fct_get_db $1
+    #echo '" }'
+    value=$(fct_get_db $1)
+    echo '{ "'$1'": "'${value}'" }'
+  ;;
+  esac  
+}
+##################main###############
+case "$1" in
+	list)
+		echo '{ "get": { "arg1": "str" },"help": { } }'
+	;;
+	call)
+		case "$2" in
+			get)
+				# read the arguments
+				read input;
+				para=$(echo $input | jq .arg1 |sed 's/"//g')
+				main $para
+				#value=$(main $para)
+				#echo '{ "'${para}'": "'${value}'" }'
+
+				# optionally log the call
+				#logger -t "foo" "call" "$2" "$input"
+
+				# return json object or an array
+				#echo $input
+				#echo '{ "hello": "'${input}'" }'
+			;;
+			help)
+				# return json object
+				#fct_print_help
+				help=$(fct_print_help)
+				echo '{ "arg1 value list": ['${help}'] }'
+				#echo "{ [${help}] }"
+			;;
+		esac
+	;;
+esac

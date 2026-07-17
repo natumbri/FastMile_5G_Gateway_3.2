@@ -1,0 +1,10 @@
+Package: useragent
+Version: 1
+Depends: libc, libcurl4, libjson-c5, libblobmsg-json20210516, libubus20210630, libndbus, cslib, libcjson, simplelib, libopenssl1.1
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/Nokia_bin/useragent
+SourceName: useragent
+Section: nokia
+SourceDateEpoch: 1655100725
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 371631
+Description:  The extern package useragent.

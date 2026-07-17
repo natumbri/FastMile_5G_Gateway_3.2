@@ -1,0 +1,11 @@
+Package: kvcedit
+Version: 1
+Depends: libc, libkvcutil
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/libs/datconf
+SourceName: kvcedit
+Section: util
+SourceDateEpoch: 1649813324
+Maintainer: Weijie Gao <weijie.gao@mediatek.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 4354
+Description:  Utility for editing key-value based config files

@@ -1,0 +1,2 @@
+rai0      get_site_survey:No BssInfo
+

@@ -129,3 +129,23 @@
 
 251106-22:23:04.241372 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
 251106-22:23:04.241433 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251106-23:41:50.351243 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251106-23:41:53.507022 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251106-23:41:53.520730 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251106-23:41:53.520804 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251107-00:57:47.632017 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251107-00:57:50.796944 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251107-00:57:50.811062 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251107-00:57:50.811250 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251107-01:31:25.158873 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251107-01:31:28.306646 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251107-01:31:28.320351 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251107-01:31:28.320421 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try
+251107-02:12:14.425411 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:615 => Get ACS ipv4 address:192.168.0.236
+251107-02:12:17.506629 [TrAgent,err,10415] tr_connect()@../source/network.c:207 => TR069: getsockopt error = 113
+
+251107-02:12:17.519228 [TrAgent,err,10415] tr_conn_session()@../source/connection.c:640 => Connect to server(192.168.0.236) failed: Invalid argument
+251107-02:12:17.519300 [TrAgent,err,10415] create_session()@../source/session.c:2177 => tr_conn_session() fail, waiting for re-try

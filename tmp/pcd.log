@@ -1,0 +1,15 @@
+rc.common[2025-11-06 12:31:55 32.25] : Start Service : Starting!
+rc.common[2025-11-06 12:31:55 32.25] : Start Service : Starting!
+RebootCounter=0
+Info: Checking Restart Info!
+1:633.53
+1:3074.97
+1:1809.09
+1:2137.88
+1:1525.61
+1:478.58
+1:333.57
+The total running period (3707) > 700s, return!
+Create Memory Disk ...
+rc.common[2025-11-06 12:31:55 32.82] : Start Service : Done!
+rc.common[2025-11-06 12:31:55 32.82] : Start Service : Done!

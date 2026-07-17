@@ -1,0 +1,2 @@
+/lib/modules/5.4.179/cryptodev.ko
+/etc/modules.d/50-cryptodev

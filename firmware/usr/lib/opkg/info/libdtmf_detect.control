@@ -1,0 +1,10 @@
+Package: libdtmf_detect
+Version: 1
+Depends: libc, alsa-lib, uci, libuci20130104
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/audio/libdtmf_detect
+SourceName: libdtmf_detect
+Section: MTK Properties
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 9379
+Description:  An program to detect DTMF

@@ -1,0 +1,11 @@
+Package: base-files
+Version: 13-r0+177-6368f25f9c
+Depends: libc, netifd, jsonfilter, usign, openwrt-keyring, ubi-utils, fstools, fwtool
+Source: package/base-files
+SourceName: base-files
+License: GPL-2.0
+Section: base
+SourceDateEpoch: 1651899105
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 74181
+Description:  This package contains a base filesystem and system scripts for OpenWrt.

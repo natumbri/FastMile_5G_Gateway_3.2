@@ -2415,3 +2415,564 @@ OK
 251106-23:19:41.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
 251106-23:20:11.469927 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
 251106-23:20:41.469896 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:21:11.469873 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:21:41.469830 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:22:11.469822 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:22:41.469821 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:23:11.469832 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:23:41.469924 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:24:11.469921 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:24:41.469999 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:25:01.060202 [CellularMgr,notice,16460] callback_get_CellularItfAttach5GCellStatObject,Status is DOWN or pure 4G
+251106-23:25:01.061282 [CellularMgr,notice,16461] callback_get_CellularItfAttachCellStatObject,Status is DOWN or pure 5G
+251106-23:25:11.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:25:41.470032 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:26:11.469872 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:26:41.469892 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:27:11.469834 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:27:41.469935 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:28:11.470010 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:28:41.469892 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:29:11.470016 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:29:41.469880 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:30:11.469882 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:30:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:31:11.469944 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:31:41.469886 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:32:11.469837 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:32:41.469805 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:32:41.469871 [CellularMgr,info,7199] PeriodTracePrintTimerCB:start
+251106-23:32:41.469894 [CellularMgr,info,7199] LTE Cell ID = -1, NR5G Cell ID = 18446744073709551615
+251106-23:32:41.469916 [CellularMgr,info,7199] IPV4 = 
+251106-23:32:41.469937 [CellularMgr,info,7199] IPV6 = 
+251106-23:32:41.469957 [CellularMgr,info,7199] RRC state= 0, Updated counter = 0
+251106-23:32:41.469980 [CellularMgr,info,7199] interface_update_records [0], , 
+251106-23:32:41.470022 [CellularMgr,info,7199] interface_update_records [1], , 
+251106-23:32:41.470044 [CellularMgr,info,7199] interface_update_records [2], , 
+251106-23:32:41.470065 [CellularMgr,info,7199] interface_update_records [3], , 
+251106-23:32:41.470086 [CellularMgr,info,7199] interface_update_records [4], , 
+251106-23:32:41.470108 [CellularMgr,info,7199] apn_update_records [0], , apnIndex 0, , Err = , ErrType = 0
+251106-23:32:41.470131 [CellularMgr,info,7199] apn_update_records [1], , apnIndex 0, , Err = , ErrType = 0
+251106-23:32:41.470154 [CellularMgr,info,7199] apn_update_records [2], , apnIndex 0, , Err = , ErrType = 0
+251106-23:32:41.470177 [CellularMgr,info,7199] apn_update_records [3], , apnIndex 0, , Err = , ErrType = 0
+251106-23:32:41.470200 [CellularMgr,info,7199] apn_update_records [4], , apnIndex 0, , Err = , ErrType = 0
+251106-23:32:41.470221 [CellularMgr,info,7199] BandScanLtecell total number=0
+251106-23:33:11.469965 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:33:41.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:34:11.469823 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:34:41.469805 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:35:11.469929 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:35:41.469826 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:36:11.469866 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:36:41.469887 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:37:11.469883 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:37:41.469917 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:38:11.469867 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:38:41.469903 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:39:11.469869 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:39:41.469838 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:39:52.350851 [CellularMgr,info,10753] mipc_nw_get_ps_cnf_get_tach is DETACH
+251106-23:39:52.350911 [CellularMgr,info,10753] EARFCN:0, PCI:-1, ECI:0 SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0, Band:, BW:, TAC:, PLMN:, MCC:, MNC:
+251106-23:39:52.455270 [CellularMgr,info,10753] stat:0, eAct:4096, cell_type:3, isNsaService = 0, isSaService = 0
+251106-23:39:52.455323 [CellularMgr,warning,10753] Attached_Cell is not NR5G, stat:0, eAct:4096, cell_type:3
+251106-23:39:52.455360 [CellularMgr,info,10753] nr5g PCI:65535, SNR:-32768, RSRP:-32768, RSRQ:-32768, RSSI:-32768, CINR:0, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251106-23:39:52.455386 [CellularMgr,info,10753] --------------HAL period statistics info Begin--------------------------
+251106-23:39:52.455409 [CellularMgr,info,10753] CellularCellStat:1, ModemAttachStat:0, ModemRegisterStat:0, ModemEAct:4096, IARat:0
+251106-23:39:52.455434 [CellularMgr,info,10753] LTE Cell Info:: EARFCN:0, PCI:-1, ECI:0 Band:, BW:, PLMN:, MCC:, MNC:, TAC:
+251106-23:39:52.455457 [CellularMgr,info,10753] LTE Cell Info:: SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0
+251106-23:39:52.455486 [CellularMgr,info,10753] NR5G Cell Info:: PCI:65535, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251106-23:39:52.455509 [CellularMgr,info,10753] NR5G Cell Info:: SNR:-32768, RSSI:-32768, RSRP:-32768, RSRQ:-32768, CINR:0
+251106-23:39:52.455531 [CellularMgr,info,10753] LTE CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251106-23:39:52.455554 [CellularMgr,info,10753] NR5G CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251106-23:39:52.455593 [CellularMgr,info,10753] MODEM IND Statistic:: ApnActIndCnt:0, ApnDeactIndCnt:0, LteScellIndSendCnt:0, LteScellIndDiscardCnt:0, NrScellIndSendCnt:0, NrScellIndDiscardCnt:0
+251106-23:39:52.455616 [CellularMgr,info,10753] MODEM IND Statistic:: Lte2EndcCnt:0, Endc2LteCnt:0, LteAddCaCnt:0, LteDelCaCnt:0
+251106-23:39:52.455638 [CellularMgr,info,10753] --------------HAL period statistics info End----------------------------
+251106-23:40:11.469841 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:40:41.469800 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:41:11.469974 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:41:41.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:42:11.469815 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:42:41.469882 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:43:11.469821 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:43:41.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:44:11.469929 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:44:41.469884 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:45:11.469917 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:45:41.469923 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:46:11.469816 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:46:41.469802 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:47:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:47:41.469814 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:48:11.469820 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:48:41.469932 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:49:11.469861 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:49:41.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:50:11.470018 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:50:41.469813 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:51:11.469926 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:51:41.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:52:11.470142 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:52:41.469895 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:53:11.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:53:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:54:11.469821 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:54:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:55:11.469931 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:55:41.469872 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:56:11.469951 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:56:41.469814 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:57:11.469821 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:57:41.469940 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:58:11.469931 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:58:41.469841 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:59:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251106-23:59:41.470016 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:00:11.469830 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:00:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:01:11.470045 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:01:41.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:02:11.470029 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:02:41.469920 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:02:41.470183 [CellularMgr,info,7199] PeriodTracePrintTimerCB:start
+251107-00:02:41.470279 [CellularMgr,info,7199] LTE Cell ID = -1, NR5G Cell ID = 18446744073709551615
+251107-00:02:41.470366 [CellularMgr,info,7199] IPV4 = 
+251107-00:02:41.470447 [CellularMgr,info,7199] IPV6 = 
+251107-00:02:41.470529 [CellularMgr,info,7199] RRC state= 0, Updated counter = 0
+251107-00:02:41.470617 [CellularMgr,info,7199] interface_update_records [0], , 
+251107-00:02:41.470700 [CellularMgr,info,7199] interface_update_records [1], , 
+251107-00:02:41.470783 [CellularMgr,info,7199] interface_update_records [2], , 
+251107-00:02:41.470865 [CellularMgr,info,7199] interface_update_records [3], , 
+251107-00:02:41.470947 [CellularMgr,info,7199] interface_update_records [4], , 
+251107-00:02:41.471036 [CellularMgr,info,7199] apn_update_records [0], , apnIndex 0, , Err = , ErrType = 0
+251107-00:02:41.471240 [CellularMgr,info,7199] apn_update_records [1], , apnIndex 0, , Err = , ErrType = 0
+251107-00:02:41.471342 [CellularMgr,info,7199] apn_update_records [2], , apnIndex 0, , Err = , ErrType = 0
+251107-00:02:41.471437 [CellularMgr,info,7199] apn_update_records [3], , apnIndex 0, , Err = , ErrType = 0
+251107-00:02:41.471530 [CellularMgr,info,7199] apn_update_records [4], , apnIndex 0, , Err = , ErrType = 0
+251107-00:02:41.471616 [CellularMgr,info,7199] BandScanLtecell total number=0
+251107-00:03:11.469869 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:03:41.469880 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:04:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:04:41.469808 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:05:11.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:05:41.470015 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:06:11.469895 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:06:41.469801 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:07:11.469923 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:07:41.469916 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:08:11.469915 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:08:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:09:11.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:09:41.470050 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:10:11.469936 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:10:12.006975 [CellularMgr,info,10753] mipc_nw_get_ps_cnf_get_tach is DETACH
+251107-00:10:12.007033 [CellularMgr,info,10753] EARFCN:0, PCI:-1, ECI:0 SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0, Band:, BW:, TAC:, PLMN:, MCC:, MNC:
+251107-00:10:12.111323 [CellularMgr,info,10753] stat:0, eAct:4096, cell_type:3, isNsaService = 0, isSaService = 0
+251107-00:10:12.111417 [CellularMgr,warning,10753] Attached_Cell is not NR5G, stat:0, eAct:4096, cell_type:3
+251107-00:10:12.111468 [CellularMgr,info,10753] nr5g PCI:65535, SNR:-32768, RSRP:-32768, RSRQ:-32768, RSSI:-32768, CINR:0, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-00:10:12.111503 [CellularMgr,info,10753] --------------HAL period statistics info Begin--------------------------
+251107-00:10:12.111534 [CellularMgr,info,10753] CellularCellStat:1, ModemAttachStat:0, ModemRegisterStat:0, ModemEAct:4096, IARat:0
+251107-00:10:12.111567 [CellularMgr,info,10753] LTE Cell Info:: EARFCN:0, PCI:-1, ECI:0 Band:, BW:, PLMN:, MCC:, MNC:, TAC:
+251107-00:10:12.111598 [CellularMgr,info,10753] LTE Cell Info:: SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0
+251107-00:10:12.111636 [CellularMgr,info,10753] NR5G Cell Info:: PCI:65535, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-00:10:12.111667 [CellularMgr,info,10753] NR5G Cell Info:: SNR:-32768, RSSI:-32768, RSRP:-32768, RSRQ:-32768, CINR:0
+251107-00:10:12.111698 [CellularMgr,info,10753] LTE CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-00:10:12.111728 [CellularMgr,info,10753] NR5G CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-00:10:12.111761 [CellularMgr,info,10753] MODEM IND Statistic:: ApnActIndCnt:0, ApnDeactIndCnt:0, LteScellIndSendCnt:0, LteScellIndDiscardCnt:0, NrScellIndSendCnt:0, NrScellIndDiscardCnt:0
+251107-00:10:12.111791 [CellularMgr,info,10753] MODEM IND Statistic:: Lte2EndcCnt:0, Endc2LteCnt:0, LteAddCaCnt:0, LteDelCaCnt:0
+251107-00:10:12.111819 [CellularMgr,info,10753] --------------HAL period statistics info End----------------------------
+251107-00:10:41.469812 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:11:11.469869 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:11:41.469845 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:12:11.469938 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:12:41.469888 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:13:11.469829 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:13:41.469828 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:14:11.469932 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:14:41.469865 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:15:11.469921 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:15:41.469863 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:16:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:16:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:17:11.469869 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:17:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:18:11.470034 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:18:41.469806 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:19:11.469930 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:19:41.469985 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:20:11.469927 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:20:41.469876 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:21:11.469906 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:21:41.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:22:11.469927 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:22:41.469867 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:23:11.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:23:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:24:11.470019 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:24:41.469809 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:25:11.469832 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:25:41.469827 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:26:11.469920 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:26:41.469887 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:27:11.469918 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:27:41.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:28:11.469923 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:28:41.469804 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:29:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:29:41.469917 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:30:11.469925 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:30:41.469857 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:31:11.470031 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:31:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:31:58.807469 [CellularMgr,err,1939] halPinGetInfoSync:MIPC_SIM_GET_PIN_INFO_REQ fail,mipc_result=3
+251107-00:31:58.808776 [CellularMgr,err,1939] MIPC_SIM_STATUS_REQ failed, result=3
+251107-00:32:11.469869 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:32:41.469829 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:32:41.469897 [CellularMgr,info,7199] PeriodTracePrintTimerCB:start
+251107-00:32:41.469921 [CellularMgr,info,7199] LTE Cell ID = -1, NR5G Cell ID = 18446744073709551615
+251107-00:32:41.469943 [CellularMgr,info,7199] IPV4 = 
+251107-00:32:41.469963 [CellularMgr,info,7199] IPV6 = 
+251107-00:32:41.469984 [CellularMgr,info,7199] RRC state= 0, Updated counter = 0
+251107-00:32:41.470007 [CellularMgr,info,7199] interface_update_records [0], , 
+251107-00:32:41.470028 [CellularMgr,info,7199] interface_update_records [1], , 
+251107-00:32:41.470048 [CellularMgr,info,7199] interface_update_records [2], , 
+251107-00:32:41.470069 [CellularMgr,info,7199] interface_update_records [3], , 
+251107-00:32:41.470090 [CellularMgr,info,7199] interface_update_records [4], , 
+251107-00:32:41.470113 [CellularMgr,info,7199] apn_update_records [0], , apnIndex 0, , Err = , ErrType = 0
+251107-00:32:41.470157 [CellularMgr,info,7199] apn_update_records [1], , apnIndex 0, , Err = , ErrType = 0
+251107-00:32:41.470181 [CellularMgr,info,7199] apn_update_records [2], , apnIndex 0, , Err = , ErrType = 0
+251107-00:32:41.470205 [CellularMgr,info,7199] apn_update_records [3], , apnIndex 0, , Err = , ErrType = 0
+251107-00:32:41.470228 [CellularMgr,info,7199] apn_update_records [4], , apnIndex 0, , Err = , ErrType = 0
+251107-00:32:41.470250 [CellularMgr,info,7199] BandScanLtecell total number=0
+251107-00:33:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:33:41.469876 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:34:11.469859 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:34:41.469863 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:35:11.469826 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:35:41.469927 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:36:11.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:36:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:37:11.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:37:41.469823 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:38:11.469879 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:38:41.469806 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:39:11.469920 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:39:41.469829 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:40:11.469942 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:40:31.639149 [CellularMgr,info,10753] mipc_nw_get_ps_cnf_get_tach is DETACH
+251107-00:40:31.639316 [CellularMgr,info,10753] EARFCN:0, PCI:-1, ECI:0 SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0, Band:, BW:, TAC:, PLMN:, MCC:, MNC:
+251107-00:40:31.744377 [CellularMgr,info,10753] stat:0, eAct:4096, cell_type:3, isNsaService = 0, isSaService = 0
+251107-00:40:31.744525 [CellularMgr,warning,10753] Attached_Cell is not NR5G, stat:0, eAct:4096, cell_type:3
+251107-00:40:31.744669 [CellularMgr,info,10753] nr5g PCI:65535, SNR:-32768, RSRP:-32768, RSRQ:-32768, RSSI:-32768, CINR:0, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-00:40:31.744921 [CellularMgr,info,10753] --------------HAL period statistics info Begin--------------------------
+251107-00:40:31.745031 [CellularMgr,info,10753] CellularCellStat:1, ModemAttachStat:0, ModemRegisterStat:0, ModemEAct:4096, IARat:0
+251107-00:40:31.745131 [CellularMgr,info,10753] LTE Cell Info:: EARFCN:0, PCI:-1, ECI:0 Band:, BW:, PLMN:, MCC:, MNC:, TAC:
+251107-00:40:31.745223 [CellularMgr,info,10753] LTE Cell Info:: SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0
+251107-00:40:31.745336 [CellularMgr,info,10753] NR5G Cell Info:: PCI:65535, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-00:40:31.745429 [CellularMgr,info,10753] NR5G Cell Info:: SNR:-32768, RSSI:-32768, RSRP:-32768, RSRQ:-32768, CINR:0
+251107-00:40:31.745519 [CellularMgr,info,10753] LTE CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-00:40:31.745610 [CellularMgr,info,10753] NR5G CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-00:40:31.745706 [CellularMgr,info,10753] MODEM IND Statistic:: ApnActIndCnt:0, ApnDeactIndCnt:0, LteScellIndSendCnt:0, LteScellIndDiscardCnt:0, NrScellIndSendCnt:0, NrScellIndDiscardCnt:0
+251107-00:40:31.745795 [CellularMgr,info,10753] MODEM IND Statistic:: Lte2EndcCnt:0, Endc2LteCnt:0, LteAddCaCnt:0, LteDelCaCnt:0
+251107-00:40:31.745879 [CellularMgr,info,10753] --------------HAL period statistics info End----------------------------
+251107-00:40:41.469924 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:41:11.470027 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:41:41.470078 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:42:11.469927 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:42:41.469895 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:43:11.469878 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:43:41.469891 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:44:11.469828 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:44:41.469806 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:45:11.469875 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:45:41.469872 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:46:11.470016 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:46:41.469806 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:47:11.470116 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:47:41.469832 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:48:11.470007 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:48:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:49:11.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:49:41.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:50:11.469925 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:50:41.469806 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:51:11.469869 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:51:41.469826 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:52:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:52:41.469810 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:53:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:53:41.469848 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:54:11.469873 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:54:41.469893 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:55:11.469827 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:55:41.469822 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:56:11.469904 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:56:41.469804 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:57:11.469875 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:57:41.469858 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:58:11.469835 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:58:41.469816 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:59:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-00:59:41.469831 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:00:11.469828 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:00:41.469916 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:01:11.469909 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:01:41.469925 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:02:11.469876 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:02:41.469896 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:02:41.470162 [CellularMgr,info,7199] PeriodTracePrintTimerCB:start
+251107-01:02:41.470262 [CellularMgr,info,7199] LTE Cell ID = -1, NR5G Cell ID = 18446744073709551615
+251107-01:02:41.470392 [CellularMgr,info,7199] IPV4 = 
+251107-01:02:41.470476 [CellularMgr,info,7199] IPV6 = 
+251107-01:02:41.470559 [CellularMgr,info,7199] RRC state= 0, Updated counter = 0
+251107-01:02:41.470648 [CellularMgr,info,7199] interface_update_records [0], , 
+251107-01:02:41.470730 [CellularMgr,info,7199] interface_update_records [1], , 
+251107-01:02:41.470814 [CellularMgr,info,7199] interface_update_records [2], , 
+251107-01:02:41.470896 [CellularMgr,info,7199] interface_update_records [3], , 
+251107-01:02:41.470979 [CellularMgr,info,7199] interface_update_records [4], , 
+251107-01:02:41.471068 [CellularMgr,info,7199] apn_update_records [0], , apnIndex 0, , Err = , ErrType = 0
+251107-01:02:41.471280 [CellularMgr,info,7199] apn_update_records [1], , apnIndex 0, , Err = , ErrType = 0
+251107-01:02:41.471378 [CellularMgr,info,7199] apn_update_records [2], , apnIndex 0, , Err = , ErrType = 0
+251107-01:02:41.471471 [CellularMgr,info,7199] apn_update_records [3], , apnIndex 0, , Err = , ErrType = 0
+251107-01:02:41.471564 [CellularMgr,info,7199] apn_update_records [4], , apnIndex 0, , Err = , ErrType = 0
+251107-01:02:41.471649 [CellularMgr,info,7199] BandScanLtecell total number=0
+251107-01:03:11.469890 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:03:41.469821 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:04:11.469828 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:04:41.469856 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:05:11.469872 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:05:41.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:06:11.469961 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:06:41.469810 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:07:11.469920 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:07:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:08:11.469834 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:08:41.469804 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:09:11.469842 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:09:41.469930 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:10:11.469874 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:10:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:10:51.255325 [CellularMgr,info,10753] mipc_nw_get_ps_cnf_get_tach is DETACH
+251107-01:10:51.255389 [CellularMgr,info,10753] EARFCN:0, PCI:-1, ECI:0 SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0, Band:, BW:, TAC:, PLMN:, MCC:, MNC:
+251107-01:10:51.359932 [CellularMgr,info,10753] stat:0, eAct:4096, cell_type:3, isNsaService = 0, isSaService = 0
+251107-01:10:51.359991 [CellularMgr,warning,10753] Attached_Cell is not NR5G, stat:0, eAct:4096, cell_type:3
+251107-01:10:51.360029 [CellularMgr,info,10753] nr5g PCI:65535, SNR:-32768, RSRP:-32768, RSRQ:-32768, RSSI:-32768, CINR:0, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-01:10:51.360055 [CellularMgr,info,10753] --------------HAL period statistics info Begin--------------------------
+251107-01:10:51.360078 [CellularMgr,info,10753] CellularCellStat:1, ModemAttachStat:0, ModemRegisterStat:0, ModemEAct:4096, IARat:0
+251107-01:10:51.360103 [CellularMgr,info,10753] LTE Cell Info:: EARFCN:0, PCI:-1, ECI:0 Band:, BW:, PLMN:, MCC:, MNC:, TAC:
+251107-01:10:51.360126 [CellularMgr,info,10753] LTE Cell Info:: SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0
+251107-01:10:51.360155 [CellularMgr,info,10753] NR5G Cell Info:: PCI:65535, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-01:10:51.360201 [CellularMgr,info,10753] NR5G Cell Info:: SNR:-32768, RSSI:-32768, RSRP:-32768, RSRQ:-32768, CINR:0
+251107-01:10:51.360225 [CellularMgr,info,10753] LTE CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-01:10:51.360248 [CellularMgr,info,10753] NR5G CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-01:10:51.360272 [CellularMgr,info,10753] MODEM IND Statistic:: ApnActIndCnt:0, ApnDeactIndCnt:0, LteScellIndSendCnt:0, LteScellIndDiscardCnt:0, NrScellIndSendCnt:0, NrScellIndDiscardCnt:0
+251107-01:10:51.360295 [CellularMgr,info,10753] MODEM IND Statistic:: Lte2EndcCnt:0, Endc2LteCnt:0, LteAddCaCnt:0, LteDelCaCnt:0
+251107-01:10:51.360316 [CellularMgr,info,10753] --------------HAL period statistics info End----------------------------
+251107-01:11:11.469823 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:11:41.469907 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:12:11.469880 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:12:41.469880 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:13:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:13:41.469874 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:14:11.469958 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:14:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:15:11.469827 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:15:41.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:16:11.469832 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:16:41.469809 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:17:11.469917 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:17:41.470009 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:18:11.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:18:41.469891 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:19:11.469984 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:19:41.469827 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:20:11.469879 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:20:41.469856 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:21:11.470015 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:21:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:22:11.469845 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:22:41.469901 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:23:11.469829 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:23:41.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:24:11.469869 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:24:41.469913 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:25:11.470014 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:25:41.469879 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:26:11.469881 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:26:41.469814 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:27:11.469878 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:27:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:28:11.470021 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:28:41.469805 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:29:11.469878 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:29:41.469821 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:30:11.469828 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:30:41.469814 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:31:11.469922 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:31:41.469839 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:32:11.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:32:41.470003 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:32:41.470161 [CellularMgr,info,7199] PeriodTracePrintTimerCB:start
+251107-01:32:41.470248 [CellularMgr,info,7199] LTE Cell ID = -1, NR5G Cell ID = 18446744073709551615
+251107-01:32:41.470333 [CellularMgr,info,7199] IPV4 = 
+251107-01:32:41.470413 [CellularMgr,info,7199] IPV6 = 
+251107-01:32:41.470494 [CellularMgr,info,7199] RRC state= 0, Updated counter = 0
+251107-01:32:41.470582 [CellularMgr,info,7199] interface_update_records [0], , 
+251107-01:32:41.470665 [CellularMgr,info,7199] interface_update_records [1], , 
+251107-01:32:41.470747 [CellularMgr,info,7199] interface_update_records [2], , 
+251107-01:32:41.470829 [CellularMgr,info,7199] interface_update_records [3], , 
+251107-01:32:41.470911 [CellularMgr,info,7199] interface_update_records [4], , 
+251107-01:32:41.470999 [CellularMgr,info,7199] apn_update_records [0], , apnIndex 0, , Err = , ErrType = 0
+251107-01:32:41.471152 [CellularMgr,info,7199] apn_update_records [1], , apnIndex 0, , Err = , ErrType = 0
+251107-01:32:41.471255 [CellularMgr,info,7199] apn_update_records [2], , apnIndex 0, , Err = , ErrType = 0
+251107-01:32:41.471348 [CellularMgr,info,7199] apn_update_records [3], , apnIndex 0, , Err = , ErrType = 0
+251107-01:32:41.471441 [CellularMgr,info,7199] apn_update_records [4], , apnIndex 0, , Err = , ErrType = 0
+251107-01:32:41.471526 [CellularMgr,info,7199] BandScanLtecell total number=0
+251107-01:33:11.469881 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:33:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:34:11.469829 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:34:41.469808 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:35:11.469827 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:35:41.469920 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:36:11.469877 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:36:41.469810 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:37:11.469918 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:37:41.469935 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:38:11.469826 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:38:41.469857 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:39:11.469838 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:39:41.469875 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:40:11.469935 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:40:41.469808 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:41:10.935877 [CellularMgr,info,10753] mipc_nw_get_ps_cnf_get_tach is DETACH
+251107-01:41:10.936006 [CellularMgr,info,10753] EARFCN:0, PCI:-1, ECI:0 SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0, Band:, BW:, TAC:, PLMN:, MCC:, MNC:
+251107-01:41:11.040718 [CellularMgr,info,10753] stat:0, eAct:4096, cell_type:3, isNsaService = 0, isSaService = 0
+251107-01:41:11.040778 [CellularMgr,warning,10753] Attached_Cell is not NR5G, stat:0, eAct:4096, cell_type:3
+251107-01:41:11.040815 [CellularMgr,info,10753] nr5g PCI:65535, SNR:-32768, RSRP:-32768, RSRQ:-32768, RSSI:-32768, CINR:0, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-01:41:11.040842 [CellularMgr,info,10753] --------------HAL period statistics info Begin--------------------------
+251107-01:41:11.040865 [CellularMgr,info,10753] CellularCellStat:1, ModemAttachStat:0, ModemRegisterStat:0, ModemEAct:4096, IARat:0
+251107-01:41:11.040890 [CellularMgr,info,10753] LTE Cell Info:: EARFCN:0, PCI:-1, ECI:0 Band:, BW:, PLMN:, MCC:, MNC:, TAC:
+251107-01:41:11.040913 [CellularMgr,info,10753] LTE Cell Info:: SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0
+251107-01:41:11.040942 [CellularMgr,info,10753] NR5G Cell Info:: PCI:65535, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-01:41:11.040965 [CellularMgr,info,10753] NR5G Cell Info:: SNR:-32768, RSSI:-32768, RSRP:-32768, RSRQ:-32768, CINR:0
+251107-01:41:11.040988 [CellularMgr,info,10753] LTE CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-01:41:11.041011 [CellularMgr,info,10753] NR5G CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-01:41:11.041036 [CellularMgr,info,10753] MODEM IND Statistic:: ApnActIndCnt:0, ApnDeactIndCnt:0, LteScellIndSendCnt:0, LteScellIndDiscardCnt:0, NrScellIndSendCnt:0, NrScellIndDiscardCnt:0
+251107-01:41:11.041058 [CellularMgr,info,10753] MODEM IND Statistic:: Lte2EndcCnt:0, Endc2LteCnt:0, LteAddCaCnt:0, LteDelCaCnt:0
+251107-01:41:11.041079 [CellularMgr,info,10753] --------------HAL period statistics info End----------------------------
+251107-01:41:11.469836 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:41:41.470010 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:42:11.469921 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:42:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:43:11.469835 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:43:41.470013 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:44:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:44:41.469860 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:45:11.469869 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:45:41.470041 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:46:11.469871 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:46:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:47:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:47:41.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:48:11.469827 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:48:41.469884 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:49:11.469828 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:49:41.470037 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:50:11.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:50:41.469855 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:51:11.469827 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:51:41.470051 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:52:11.470017 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:52:41.469902 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:53:11.469872 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:53:41.469921 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:54:11.470036 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:54:41.469858 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:55:11.470148 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:55:41.469884 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:56:11.470021 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:56:41.469806 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:57:11.469830 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:57:41.469946 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:58:11.469879 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:58:41.469892 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:59:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-01:59:41.469928 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:00:11.469829 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:00:41.469920 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:01:11.469879 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:01:41.470014 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:02:11.469870 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:02:41.469804 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:02:41.469867 [CellularMgr,info,7199] PeriodTracePrintTimerCB:start
+251107-02:02:41.469890 [CellularMgr,info,7199] LTE Cell ID = -1, NR5G Cell ID = 18446744073709551615
+251107-02:02:41.469912 [CellularMgr,info,7199] IPV4 = 
+251107-02:02:41.469933 [CellularMgr,info,7199] IPV6 = 
+251107-02:02:41.469953 [CellularMgr,info,7199] RRC state= 0, Updated counter = 0
+251107-02:02:41.469976 [CellularMgr,info,7199] interface_update_records [0], , 
+251107-02:02:41.469997 [CellularMgr,info,7199] interface_update_records [1], , 
+251107-02:02:41.470018 [CellularMgr,info,7199] interface_update_records [2], , 
+251107-02:02:41.470038 [CellularMgr,info,7199] interface_update_records [3], , 
+251107-02:02:41.470059 [CellularMgr,info,7199] interface_update_records [4], , 
+251107-02:02:41.470082 [CellularMgr,info,7199] apn_update_records [0], , apnIndex 0, , Err = , ErrType = 0
+251107-02:02:41.470105 [CellularMgr,info,7199] apn_update_records [1], , apnIndex 0, , Err = , ErrType = 0
+251107-02:02:41.470128 [CellularMgr,info,7199] apn_update_records [2], , apnIndex 0, , Err = , ErrType = 0
+251107-02:02:41.470152 [CellularMgr,info,7199] apn_update_records [3], , apnIndex 0, , Err = , ErrType = 0
+251107-02:02:41.470175 [CellularMgr,info,7199] apn_update_records [4], , apnIndex 0, , Err = , ErrType = 0
+251107-02:02:41.470197 [CellularMgr,info,7199] BandScanLtecell total number=0
+251107-02:03:11.469923 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:03:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:04:11.469878 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:04:41.469811 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:05:11.469994 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:05:41.469922 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:06:11.469874 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:06:41.469859 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:07:11.469872 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:07:41.469837 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:08:11.469877 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:08:41.469885 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:09:11.469821 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:09:41.469823 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:10:11.469833 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:10:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:11:11.469824 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:11:30.824500 [CellularMgr,info,10753] mipc_nw_get_ps_cnf_get_tach is DETACH
+251107-02:11:30.824662 [CellularMgr,info,10753] EARFCN:0, PCI:-1, ECI:0 SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0, Band:, BW:, TAC:, PLMN:, MCC:, MNC:
+251107-02:11:30.929134 [CellularMgr,info,10753] stat:0, eAct:4096, cell_type:3, isNsaService = 0, isSaService = 0
+251107-02:11:30.929191 [CellularMgr,warning,10753] Attached_Cell is not NR5G, stat:0, eAct:4096, cell_type:3
+251107-02:11:30.929227 [CellularMgr,info,10753] nr5g PCI:65535, SNR:-32768, RSRP:-32768, RSRQ:-32768, RSSI:-32768, CINR:0, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-02:11:30.929253 [CellularMgr,info,10753] --------------HAL period statistics info Begin--------------------------
+251107-02:11:30.929277 [CellularMgr,info,10753] CellularCellStat:1, ModemAttachStat:0, ModemRegisterStat:0, ModemEAct:4096, IARat:0
+251107-02:11:30.929301 [CellularMgr,info,10753] LTE Cell Info:: EARFCN:0, PCI:-1, ECI:0 Band:, BW:, PLMN:, MCC:, MNC:, TAC:
+251107-02:11:30.929324 [CellularMgr,info,10753] LTE Cell Info:: SNR:0, RSSI:0, RSRP:0, RSRQ:0, CINR:0
+251107-02:11:30.929352 [CellularMgr,info,10753] NR5G Cell Info:: PCI:65535, Band:, BW:, nr5g_tac_valid:0, nr5g_tac:{0, 0, 0}, nr5g_arfcn:-1, nr5gCellID:18446744073709551615 ,gNBID:0, cellID:0, sSBIndex:0, cSIRSIndex:0, PLMN:, MCC:, MNC:
+251107-02:11:30.929376 [CellularMgr,info,10753] NR5G Cell Info:: SNR:-32768, RSSI:-32768, RSRP:-32768, RSRQ:-32768, CINR:0
+251107-02:11:30.929398 [CellularMgr,info,10753] LTE CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-02:11:30.929421 [CellularMgr,info,10753] NR5G CA Info:: PCELL pci:0, PCELL band:, DL CA Scell Number:0, UL CA Scell Number:0
+251107-02:11:30.929506 [CellularMgr,info,10753] MODEM IND Statistic:: ApnActIndCnt:0, ApnDeactIndCnt:0, LteScellIndSendCnt:0, LteScellIndDiscardCnt:0, NrScellIndSendCnt:0, NrScellIndDiscardCnt:0
+251107-02:11:30.929530 [CellularMgr,info,10753] MODEM IND Statistic:: Lte2EndcCnt:0, Endc2LteCnt:0, LteAddCaCnt:0, LteDelCaCnt:0
+251107-02:11:30.929551 [CellularMgr,info,10753] --------------HAL period statistics info End----------------------------
+251107-02:11:41.470043 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:12:11.469827 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:12:41.469861 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:13:11.469873 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:13:41.469904 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:14:11.470012 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:14:41.470092 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:15:11.470011 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:15:41.469876 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:16:11.470024 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:16:41.469857 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:17:11.469826 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:17:41.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:18:11.469934 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:18:41.469807 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:19:11.469900 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:19:41.470023 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:20:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:20:41.469810 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:21:11.469830 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:21:41.470014 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:22:11.469825 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:22:41.469803 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection
+251107-02:23:11.469828 [CellularMgr,info,7199] Not In cell attached status, skip the PdnConnection

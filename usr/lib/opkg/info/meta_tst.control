@@ -1,0 +1,10 @@
+Package: meta_tst
+Version: 1
+Depends: libc, libstdcpp6, libccci, mipc, mtk_nvram, libubox20210516
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/meta
+SourceName: meta_tst
+Section: sys
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 75522
+Description:  This package for meta service.

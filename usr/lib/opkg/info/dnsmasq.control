@@ -1,0 +1,14 @@
+Package: dnsmasq
+Version: 2.84-1
+Depends: libc, libubus20210630
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/dnsmasq-2.84/dnsmasq
+SourceName: dnsmasq
+License: GPL-2.0
+LicenseFiles: COPYING
+Section: net
+Require-User: dnsmasq=453:dnsmasq=453
+SourceDateEpoch: 1626430065
+CPE-ID: cpe:/a:thekelleys:dnsmasq
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 156409
+Description:  It is intended to provide coupled DNS and DHCP service to a LAN.

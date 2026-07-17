@@ -1,0 +1,50 @@
+#!/bin/sh
+ #!/bin/sh
+help() {
+	cat <<EOF
+usage:
+	fw_setenv <key> <value>
+EOF
+}
+if [ "$1" == "-h" ]; then
+	help
+	exit 1
+fi
+paramnum=$#
+
+case $paramnum in
+	1)
+		#mapping RebootCounter to RebootTimes in order to keep app unchanged.
+		if [ "$1" = "RebootCounter" ] ;then
+			ipq_upgrade test write "RebootTimes" 2>/dev/null
+			ipq_upgrade test write "$1" 2>/dev/null
+		else
+			ipq_upgrade test write "$1" 2>/dev/null
+		fi
+		if [ $? != 0 ] ;then
+			#echo "fw_setenv failed."
+			exit 4
+		fi
+		;;
+	2)
+		#mapping RebootCounter to RebootTimes in order to keep app unchanged.
+		if [ "$1" = "RebootCounter" ] ;then
+			#ipq_upgrade test write "RebootTimes" "$2" 2>/dev/null
+			env=$(ipq_upgrade test write "RebootTimes" "$2" 2>/dev/null)
+			if [ "R$env" = "R" ] ;then
+				return 0
+			fi
+			echo ${env/'RebootTimes'/'RebootCounter'}
+		else
+			ipq_upgrade test write "$1" "$2" 2>/dev/null
+		fi
+		if [ $? != 0 ] ;then
+			#echo "fw_setenv failed."
+			exit 4
+		fi
+		;;
+	*)
+		help
+		;;
+esac
+return 0

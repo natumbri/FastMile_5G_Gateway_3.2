@@ -1,0 +1,326 @@
+{
+"Version":"0.1",
+"ProductParameters": {
+"Manufacturer":"Nokia",
+"ModelName":"FastMile 5G Gateway 3.2",
+"ModelNumber":"5G15-12W-A",
+"ProductClass":"5GGW3-OMNI-1",
+"1905EnabledInterfaceNames": "ecd0, apclii0, apcli0, eth0, eth1, ra0, ra1, ra2, ra3, ra4, rai0, rai1, rai2, rai3, rai4",
+"MAPProfile":1,
+"NumberOfWifiRadios":2,   
+"NumberOfEthernetPorts": 2,
+"ConfigPath":"/configs",
+"LogPath":"/logs",
+"Ethernet":[ 
+{
+"PhysicalPortNumber":1,
+"InterfaceName":"eth0",
+"MaxBitRate": 1000
+},
+{
+"PhysicalPortNumber":2,
+"InterfaceName":"eth1",
+"MaxBitRate": 1000
+}
+],
+"Wifi":[ 
+{
+"OperatingFrequencyBand":"2.4GHZ",
+"ChipsetVendor":"MTK",
+"MaxSupportedSSIDs":4,
+"InterfaceName":"ra",
+"SupportedOperatingChannelBandwidths":"20MHz,40MHz",
+"SupportedStandards": "b,g,n,ax",
+"SupportedAuthenticationMode": "WPA,WPA2,WPA3",
+"HTShortGI20MHz":"Supported",
+"HTShortGI40MHz":"Supported",
+"HT40MHz":"Supported",
+"HTNumberOfTxStreams": 2,
+"HTNumberOfRxStreams": 2,
+"VHTShortGI80MHz":"Not Supported",
+"VHTShortGI160And80+80MHz":"Not Supported",
+"VHTNumberOfTxStreams": 0,
+"VHTNumberOfRxStreams": 0,
+"VHT80+80MHz":"Not Supported",
+"VHT160MHz":"Not Supported",
+"VHTSUBeamFormer":"Not Supported", 
+"VHTMUBeamFormer":"Not Supported",
+"VHTTxMCS": 65535,
+"VHTRxMCS": 65535,
+"HEULMUMIMO":"Supported",
+"HEULMUMIMOOFDMA":"Supported",
+"HEDLMUMIMOOFDMA":"Supported",
+"HEULOFDMA":"Supported",
+"HEDLOFDMA":"Supported",
+"HENumberOfTxStreams": 2,
+"HENumberOfRxStreams": 2,
+"HE80+80MHz":"Not Supported",
+"HE160MHz":"Not Supported",
+"HESUBeamFormer":"Not Supported",
+"HEMUBeamFormer":"Not Supported",
+"HEMCS":{
+"RxMapLE80MHz":0,
+"TxMapLE80MHz":0,
+"RxMap160MHz":0,
+"TxMap160MHz":0,
+"RxMap80+80MHz":0,
+"TxMap80+80MHz":0
+},
+"Vap": [
+{
+  "InterfaceName": "ra0",
+  "Mode":"ap",
+  "DataModelIndex":1
+},
+{
+  "InterfaceName": "ra1",
+  "Mode":"ap",
+  "DataModelIndex":2
+},
+{
+  "InterfaceName": "ra2",
+  "Mode":"ap",
+  "DataModelIndex":3
+},
+{
+  "InterfaceName": "ra3",
+  "Mode":"ap",
+  "DataModelIndex":4
+},
+{
+  "InterfaceName": "ra4",
+  "Mode":"ap",
+  "DataModelIndex":9
+},
+{
+  "InterfaceName": "apcli0",
+  "Mode":"sta",
+  "DataModelIndex":0
+}
+],
+"NoiseBias": [
+{
+ "ChannelBandwidth": "20MHz",
+ "NoiseBiasIndBm": 0
+},
+{
+ "ChannelBandwidth": "40MHz",
+ "NoiseBiasIndBm": 0
+},
+{
+ "ChannelBandwidth": "80MHz",
+ "NoiseBiasIndBm": 0
+}
+],
+"RssiBias": [  
+{
+ "ChannelBandwidth": "20MHz",
+ "RssiBiasIndBm": 0
+},
+{
+ "ChannelBandwidth": "40MHz",
+ "RssiBiasIndBm": 0
+},
+{
+ "ChannelBandwidth": "80MHz",
+ "RssiBiasIndBm": 0
+}
+],
+"NoCATBias": 0
+},
+{
+"OperatingFrequencyBand":"5GHZ",
+"ChipsetVendor":"MTK",
+"MaxSupportedSSIDs":4,
+"InterfaceName":"rai",
+"SupportedOperatingChannelBandwidths":"20MHz,40MHz,80MHz",
+"SupportedStandards": "a,n,ac,ax",
+"SupportedAuthenticationMode": "WPA,WPA2,WPA3",
+"HTShortGI20MHz":"Supported",
+"HTShortGI40MHz":"Supported",
+"HT40MHz":"Supported",
+"HTNumberOfTxStreams": 2,
+"HTNumberOfRxStreams": 2,
+"VHTShortGI80MHz":"Supported",
+"VHTShortGI160And80+80MHz":"Not Supported",
+"VHTNumberOfTxStreams": 2,
+"VHTNumberOfRxStreams": 2,
+"VHT80+80MHz":"Not Supported",
+"VHT160MHz":"Not Supported",
+"VHTSUBeamFormer":"Supported", 
+"VHTMUBeamFormer":"Supported",
+"VHTTxMCS": 65530,
+"VHTRxMCS": 65530,
+"HEULMUMIMO":"Supported",
+"HEULMUMIMOOFDMA":"Supported",
+"HEDLMUMIMOOFDMA":"Supported",
+"HEULOFDMA":"Supported",
+"HEDLOFDMA":"Supported",
+"HENumberOfTxStreams": 2,
+"HENumberOfRxStreams": 2,
+"HE80+80MHz":"Not Supported",
+"HE160MHz":"Not Supported",
+"HESUBeamFormer":"Not Supported",
+"HEMUBeamFormer":"Not Supported",
+"HEMCS":{
+"RxMapLE80MHz":0,
+"TxMapLE80MHz":0,
+"RxMap160MHz":0,
+"TxMap160MHz":0,
+"RxMap80+80MHz":0,
+"TxMap80+80MHz":0
+},
+"Vap": [
+{
+  "InterfaceName": "rai0",
+  "Mode":"ap",
+  "DataModelIndex":5
+},
+{
+  "InterfaceName": "rai1",
+  "Mode":"ap",
+  "DataModelIndex":6
+},
+{
+  "InterfaceName": "rai2",
+  "Mode":"ap",
+  "DataModelIndex":7
+},
+{
+  "InterfaceName": "rai3",
+  "Mode":"ap",
+  "DataModelIndex":8
+},
+{
+  "InterfaceName": "rai4",
+  "Mode":"ap",
+  "DataModelIndex":10
+},
+{
+  "InterfaceName": "apclii0",
+  "Mode":"sta",
+  "DataModelIndex":0
+}
+],
+"NoiseBias": [
+{
+ "ChannelBandwidth": "20MHz",
+ "NoiseBiasIndBm": 0
+},
+{
+ "ChannelBandwidth": "40MHz",
+ "NoiseBiasIndBm": 0
+},
+{
+ "ChannelBandwidth": "80MHz",
+ "NoiseBiasIndBm": 0
+}
+],
+"RssiBias": [  
+{
+ "ChannelBandwidth": "20MHz",
+ "RssiBiasIndBm": 0
+},
+{
+ "ChannelBandwidth": "40MHz",
+ "RssiBiasIndBm": 0
+},
+{
+ "ChannelBandwidth": "80MHz",
+ "RssiBiasIndBm": 0
+}
+],
+"NoCATBias": 0
+}
+],
+"NWApplicationList": {
+"EasyMesh":"yes", 
+"UserAgent":"yes",
+"HomeAgent":"yes", 
+"OTA":"yes",
+"BoENG":"yes",
+"AIEngine":"yes",
+"LocalRRMEnabled":"no"
+},
+"HomeAgentAppList":{
+"L1Agent":"yes",
+"L2Agent":"yes"
+}
+},
+"Description": {
+"Version": "Version number of this file, must be modified only by Nokia WiFi Team, others please do not modify it",
+"ProductParameters": {
+	"Manufacturer": "Manufacturer is a string field, same as Device.DeviceInfo.Manufacturer in TR-181",
+	"ManufacturerOUI": "ManufacturerOUI is a string field,same as Device.DeviceInfo.ManufacturerOUI in TR-181",
+	"ModelName": "ModelName is a string field,same as Device.DeviceInfo.ModelName in TR-181",
+	"ModelNumber": "ModelNumber is a string field,same as Device.DeviceInfo.ModelNumber in TR-181",
+	"ProductClass": "ProductClass is a string field,same as Device.DeviceInfo.ModelNumber in TR-181",
+	"1905EnabledInterfaceNames": "1905EnabledInterfaceNames is a string field, mention the interface names (Ethernet, Vap, Radio), comma separated, that needs to be considered as 1905 interfaces",
+	"NumberOfWifiRadios": "NumberOfWifiRadios is an integer field, 3 for Tri band support, 2 for dual band support",
+	"NumberOfEthernetPorts": "NmberOfEthernetPorts is an integer field, mention total number of Ethernet ports available in the system",
+	"ConfigPath": "ConfigPath is a string field, this path is used by Nokia WiFi Applications to store non-volatile data",
+	"LogPath": "LogPath is a string field, this path is used by Nokia WiFi Applications to store private log files and these files need to be retained across reboot",
+"Ethernet":[ 
+{
+	"PhysicalPortNumber": "PhysicalPortNumber is an integer field, port number that end user can understand",
+	"InterfaceName": "InterfaceName is a string field, name of the physical port in the Operating System",
+	"MaxBitRate": "MaxBitRate is an integer field, same as Device.Ethernet.Interface.{i}.MaxBitRate in TR-181"
+}
+],
+"Wifi":[ 
+{
+"OperatingFrequencyBand": "OperatingFrequencyBand is a string field, value is same as Device.WiFi.Radio.{i}.OperatingFrequencyBand in TR-181.For tiband use 5GHz-Low and 5GHz-High", 
+"ChipsetVendor": "ChipsetVendor is a string field, vendor name of the wifi chipset correspond to this radio",
+"MaxSupportedSSIDs": "MaxSupportedSSIDs is an integer field, value is same as Device.WiFi.Radio.{i}.MaxSupportedSSIDs  in TR-181",
+"InterfaceName": "InterfaceName is a string field, name of the physical port in the Operating System",
+"SupportedOperatingChannelBandwidths": "SupportedOperatingChannelBandwidths is a string field, value is same as Device.WiFi.Radio.{i}.SupportedOperatingChannelBandwidths in TR-181",
+"SupportedStandards": "SupportedStandards is a string field, value is same as Device.WiFi.Radio.{i}.SupportedStandards in TR-181",
+"HTShortGI20MHz": "HTShortGI20MHz is a string field, represents Short GI Support for 20 MHz, valid values <Supported, NotSupported>",
+"HTShortGI40MHz": "HTShortGI40MHz is a string field, represents Short GI Support for 40 MHz, valid values <Supported, NotSupported>",
+"HT40MHz": "HT40MHz is a string field, represents HT Support for 40 MHz, valid values <Supported, NotSupported>",
+"HTNumberOfTxStreams": "HTNumberOfTxStreams is an integer field, represents Maximum number of supported Tx spatial streams",
+"HTNumberOfRxStreams": "HTNumberOfRxStreams is an integer field, represents Maximum number of supported Rx spatial streams",
+"VHTShortGI80MHz": "VHTShortGI80MHz is a string field, represents Short GI support for 80 MHz, valid values <Supported, NotSupported>",
+"VHTShortGI160And80+80MHz": "VHTShortGI160And80+80MHz is a string field, represents Short GI support for 160 MHz and 80+80 MHz, valid values <Supported, NotSupported>",
+"VHTNumberOfTxStreams": "VHTNumberOfTxStreams is an integer field, represents Maximum number of supported Tx spatial streams",
+"VHTNumberOfRxStreams": "VHTNumberOfRxStreams is an integer field, represents Maximum number of supported Rx spatial streams",
+"VHT80+80MHz": "VHT80+80MHz is a string field, represents VHT support for 80+80 MHz, valid values <Supported, NotSupported>",
+"VHT160MHz": "VHT160MHz is a string field, represents VHT support for 160 MHz, valid values <Supported, NotSupported>",
+"VHTSUBeamFormer": "VHTSUBeamFormer is a string field, represents SU beamformer capable, valid values <Supported, NotSupported>",
+"VHTMUBeamFormer": "VHTMUBeamFormer is a string field, represents MU beamformer capable, valid values <Supported, NotSupported>",
+"VHTTxMCS": "VHTTxMCS is an integer field, represents Supported VHT Tx MCS, refer Figure 9-562 in 80211-2016",
+"VHTRxMCS": "VHTRxMCS is an integer field, represents Supported VHT Tx MCS, refer Figure 9-562 in 80211-2016",
+"HEULMUMIMO": "HEULMUMIMO is a string field, represents UL MU-MIMO capable, valid values <Supported, NotSupported>",
+"HEULMUMIMOOFDMA": "HEULMUMIMOOFDMA is a string field, represents UL MU-MIMO + OFDMA capable, valid values <Supported, NotSupported>",
+"HEDLMUMIMOOFDMA": "HEDLMUMIMOOFDMA is a string field, represents DL MU-MIMO + OFDMA capable, valid values <Supported, NotSupported>",
+"HEULOFDMA": "HEULOFDMA is a string field, represents UL OFDMA capable, valid values <Supported, NotSupported>",
+"HEDLOFDMA": "HEDLOFDMA is a string field, represents DL OFDMA capable, valid values <Supported, NotSupported>",
+"HENumberOfTxStreams": "HENumberOfTxStreams is an integer field, represents Maximum number of supported Tx spatial streams",
+"HENumberOfRxStreams": "HENumberOfRxStreams is an integer field, represents Maximum number of supported Rx spatial streams",
+"HE80+80MHz": "HE80+80MHz is a string field, represents HE support for 80+80 MHz, valid values <Supported, NotSupported>",
+"HE160MHz": "HE160MHz is a string field, represents HE support for 160 MHz, valid values <Supported, NotSupported>",
+"HESUBeamFormer": "HESUBeamFormer is a string field, represents SU beamformer capable, valid values <Supported, NotSupported>",
+"HEMUBeamFormer": "HEMUBeamFormer is a string field, represents MU beamformer capable, valid values <Supported, NotSupported>",
+"RxMapLE80MHz":"RxMapLE80MHz is an integer field, represents RX HE MCS value for Less than or equal to 80 MHz as in Figure 9772e in 802.11ax spec",
+"TxMapLE80MHz":"TxMapLE80MHz is an integer field, represents TX HE MCS value for Less than or equal to 80 MHz as in Figure 9772e in 802.11ax spec",
+"RxMap160MHz":"RxMap160MHz is an integer field, represents RX HE MCS value for 160 MHz as in Figure 9772e in 802.11ax spec",
+"TxMap160MHz":"TxMap160MHz is an integer field, represents TX HE MCS value for 160 MHz as in Figure 9772e in 802.11ax spec",
+"RxMap80+80MHz":"RxMap80+80MHz is an integer field, represents RX HE MCS value for 80+80 MHz as in Figure 9772e in 802.11ax spec",
+"TxMap80+80MHz":"TxMap80+80MHz is an integer field, represents TX HE MCS value for 80+80 MHz as in Figure 9772e in 802.11ax spec",
+"Vap": [
+{
+  "InterfaceName": "InterfaceName is a string field, name of the this VAP in the Operating System",
+  "Mode":"Mode is a string field, valid values <ap, sta and monitor>",
+  "DataModelIndex":"DataModelIndex is an Integer field, represents the data model index for this VAP"
+}
+],
+"NoiseBias": "NoiseBias is an array, captures Noise bias values (shared by chipset vendor) for all supported channel bandwidth on the radio",
+"RssiBias": "RssiBias is an array, captures RSSI bias values (shared by chipset vendor)for all supported channel bandwidth on the radio",
+"NoCATBias": "NoCATBias is an Integer field, Applicable only for BCM chipsets, value is in percentage"
+}
+],
+"NWApplicationList": "NWApplicationList is an array, represents the Nokia Wifi Application status, Is Application to be started or not, possible values yes and no"
+}
+}
+}
+

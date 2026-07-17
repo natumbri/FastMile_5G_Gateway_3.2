@@ -1,0 +1,28 @@
+#
+# reserved values
+#
+128	prelocal
+255	local
+254	main
+253	default
+0	unspec
+#
+# local
+#
+#1	inr.ruhep
+289 bridge1_mtkbr
+290 bridge2_mtkbr
+291 bridge3_mtkbr
+292 bridge4_mtkbr
+293 bridge5_mtkbr
+294 bridge6_mtkbr
+295 bridge7_mtkbr
+296 bridge8_mtkbr
+297 bridge9_mtkbr
+298 bridge10_mtkbr
+299 bridge11_mtkbr
+300 bridge12_mtkbr
+301 bridge13_mtkbr
+302 bridge14_mtkbr
+303 bridge15_mtkbr
+304 bridge16_mtkbr

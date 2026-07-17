@@ -1,0 +1,6 @@
+/lib/modules/5.4.179/ebt_dnat.ko
+/lib/modules/5.4.179/ebt_arpreply.ko
+/lib/modules/5.4.179/ebt_arp.ko
+/lib/modules/5.4.179/ebt_ip.ko
+/etc/modules.d/ebtables-ipv4
+/lib/modules/5.4.179/ebt_snat.ko

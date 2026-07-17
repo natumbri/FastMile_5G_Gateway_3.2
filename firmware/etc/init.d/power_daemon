@@ -1,0 +1,13 @@
+#!/bin/sh /etc/rc.common
+START=99
+
+USE_PROCD=1
+NAME=z_auto_sleep
+PROG=/usr/bin/power_deamon
+
+start_service() {
+	echo "Power deamon start"
+	echo off > /sys/power/autosleep
+	/usr/bin/power_deamon
+}
+

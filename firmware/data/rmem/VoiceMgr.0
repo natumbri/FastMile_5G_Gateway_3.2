@@ -1,0 +1,40 @@
+251106-12:32:30.135543 [VoiceMgr,debug,3232] VoiceMgr.cpp:244:initVoiceMgrService(): <ENTER>
+251106-12:32:30.152166 [VoiceMgr,debug,3232] HAServicesFactory.cpp:28:HAServicesFactory(): <CONSTRUCTOR>
+251106-12:32:30.152337 [VoiceMgr,debug,3232] VoiceMgr_utility.cpp:163:getVoIPflagFromConfig(): <ENTER>
+251106-12:32:30.158434 [VoiceMgr,info,3232] VoiceMgr_utility.cpp:177:getVoIPflagFromConfig(): CPE doesn't support VoIP
+251106-12:32:30.158473 [VoiceMgr,debug,3232] VoiceMgr_utility.cpp:163:getVoIPflagFromConfig(): <EXIT>
+251106-12:32:30.158504 [VoiceMgr,debug,3232] HAServicesFactory.cpp:38:createVolteServices(): <ENTER>
+251106-12:32:30.158559 [VoiceMgr,debug,3232] VoiceMgrSMIHandler_Volte.cpp:22:VoiceMgrSMIHandler_Volte(): <CONSTRUCTOR>
+251106-12:32:30.158583 [VoiceMgr,debug,3232] HAServicesFactory.cpp:38:createVolteServices(): <EXIT>
+251106-12:32:30.158605 [VoiceMgr,debug,3232] VoiceMgr.cpp:244:initVoiceMgrService(): <EXIT>
+251106-12:32:30.160754 [VoiceMgr,debug,3232] ==============================sys config=========================
+251106-12:32:30.160803 [VoiceMgr,debug,3232] DBUSListeningPort = 5001
+251106-12:32:30.160822 [VoiceMgr,debug,3232] MQTTListeningIPAddress = 127.0.0.1
+251106-12:32:30.160841 [VoiceMgr,debug,3232] MQTTListeningPort = 1883
+251106-12:32:30.160859 [VoiceMgr,debug,3232] DBUSUPDATED = 0
+251106-12:32:30.160877 [VoiceMgr,debug,3232] X_ALU_COM_XML_Applied = 
+251106-12:32:30.160895 [VoiceMgr,debug,3232] ==================================================================
+251106-12:32:30.181392 [VoiceMgr,info,3232] MQTT: init start,host is 127.0.0.1,port is 1883
+251106-12:32:30.182530 [VoiceMgr,err,3232] wait for connecting to mqtt broker
+251106-12:32:30.194160 [VoiceMgr,info,4781] MQTT: succeed to connect
+251106-12:32:30.815738 [VoiceMgr,info,4781] Link Status is up,ip is 127.0.0.1,ipver is 4
+251106-12:32:30.815775 [VoiceMgr,info,4781] trying to call command /bin/voicexml.sh 
+251106-12:32:30.975821 [VoiceMgr,info,5488] begin to connect to dbus-daemon,address is tcp:host=127.0.0.1,port=5001,family=ipv4
+251106-12:32:30.980845 [VoiceMgr,info,5488] dbus init ok
+251106-12:32:31.182680 [VoiceMgr,info,3232] Succeed to connect to mqtt deamon
+251106-12:32:31.183868 [VoiceMgr,info,3232] Succeed to register to cfgmgr
+251106-12:32:31.207963 [VoiceMgr,info,3232] Succeed to read the node of InternetGatewayDevice.Services.VoiceService.{1}.
+251106-12:32:31.241400 [VoiceMgr,info,3232] Succeed to read the node of InternetGatewayDevice.Services.VoiceService.{1}.VoiceProfile.{1}.
+251106-12:32:31.266231 [VoiceMgr,info,3232] Succeed to read the node of InternetGatewayDevice.Services.VoiceService.{1}.VoiceProfile.{1}.SIP.
+251106-12:32:31.287119 [VoiceMgr,info,3232] Succeed to read the node of InternetGatewayDevice.Services.VoiceService.{1}.VoiceProfile.{1}.RTP.
+251106-12:32:31.309831 [VoiceMgr,info,3232] Succeed to read the node of InternetGatewayDevice.Services.VoiceService.{1}.VoiceProfile.{1}.Line.{1}.
+251106-12:32:31.769441 [VoiceMgr,debug,6177] VoiceMgrSMIHandler_Volte.cpp:901:getVoicePhyIntfObj(): <ENTER>
+251106-12:32:31.769486 [VoiceMgr,debug,6177] VoiceMgrSMIHandler_Volte.cpp:901:getVoicePhyIntfObj(): <EXIT>
+251106-12:32:31.772453 [VoiceMgr,info,3232] Succeed to read the node of InternetGatewayDevice.Services.VoiceService.{1}.PhyInterface.{1}.
+251106-12:32:31.774330 [VoiceMgr,info,3232] Succeed to read the node of InternetGatewayDevice.Services.VoiceService.{1}.PhyInterface.{1}.Tests.
+251106-12:32:31.858397 [VoiceMgr,debug,3232] VoiceMgr.cpp:257:runMainLoop(): <ENTER>
+251106-12:32:31.858448 [VoiceMgr,info,3232] VoiceMgr.cpp:268:runMainLoop(): Enter VoiceLte loop...
+251106-12:47:20.347481 [VoiceMgr,err,29727] Failed to get the value of node InternetGatewayDevice.Services.VoiceService.{1}.VoiceProfile.{1}.Line.{1}.
+251106-12:53:57.957288 [VoiceMgr,err,6857] Failed to get the value of node InternetGatewayDevice.Services.VoiceService.{1}.VoiceProfile.{1}.Line.{1}.
+251106-13:45:59.781933 [VoiceMgr,err,8009] Failed to get the value of node InternetGatewayDevice.Services.VoiceService.{1}.VoiceProfile.{1}.Line.{1}.
+251106-13:46:05.063637 [VoiceMgr,err,8128] Failed to get the value of node InternetGatewayDevice.Services.VoiceService.{1}.VoiceProfile.{1}.Line.{1}.

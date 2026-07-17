@@ -1,0 +1,2 @@
+1,24,0,0,11 20 2,1,Initial channel setup @ Thu Nov  6 13:34:13
+1,5,0,0,161 80 2,1,Initial channel setup @ Thu Nov  6 13:34:13

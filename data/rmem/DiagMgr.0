@@ -50,3 +50,9 @@
 251106-15:26:02.901766 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 42
 251106-23:14:38.551558 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 46
 251106-23:14:49.587783 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 42
+251106-23:21:24.138291 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 47
+251106-23:21:35.279778 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 41
+251106-23:43:52.915988 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 44
+251106-23:44:03.888417 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 41
+251107-01:33:52.936750 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 44
+251107-01:34:03.891247 [DiagMgr,debug,10788] diagmgr hwinfo thread_resourceCheck_204: pub HighestTemperature: 41

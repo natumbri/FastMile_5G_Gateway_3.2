@@ -1,0 +1,128 @@
+251106-12:32:29.962073 [SWMgr,info,3235] enter InitStartup state!
+251106-12:32:29.965612 [SWMgr,info,3235] SwMgr create thread
+251106-12:32:30.972286 [SWMgr,info,3235]  SWUpgradeMethod is ParallelImageProcessingActions
+251106-12:32:30.974501 [SWMgr,info,3235] SWMconfig_DecompressedDirectory=/swr/tmp
+251106-12:32:30.976783 [SWMgr,info,3235]  RI Mnemonic is 5G15-12W-A
+251106-12:32:30.976985 [SWMgr,info,3235] now we get the HW Mnemonic: 5G15-12W-A
+251106-12:32:30.983325 [SWMgr,info,3235]  RI ProductClass is 3TG01797
+251106-12:32:30.983548 [SWMgr,info,3235] now we get the HW ProductClass: 3TG01797
+251106-12:32:30.986128 [SWMgr,info,3235]  RI Product is 5GGW3-OMNI-1
+251106-12:32:30.986228 [SWMgr,info,3235] now we get the HW Product: 5GGW3-OMNI-1
+251106-12:32:30.986339 [SWMgr,err,3235] Mqtt initialization has not been finished!
+251106-12:32:30.986366 [SWMgr,info,4613] Enter HandleMessage Initialize function
+251106-12:32:30.989968 [SWMgr,info,4613] start pub boot msg!
+251106-12:32:30.992924 [SWMgr,info,5501] connect success
+251106-12:32:30.993406 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.996709 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.996881 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.997094 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.997175 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.997236 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.997293 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.997348 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.997441 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.997503 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.997572 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.998035 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.998141 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.998335 [SWMgr,info,5501] subscribe_callback thread pid 5501
+251106-12:32:30.998469 [SWMgr,info,5501]  receive topic /Device/Modem/State/SWM message payload is 
+ { "MessageID": "ModemSWMState", "MessageSender": "SWMAgent", "MessageSequeuce": 0, "Content": { "ActiveModemPartitionGroup": "A", "PartitionGroupAModemImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "PartitionGroupBModemImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "SWMAgentState": "Committed", "OngoingOperation": "None", "ModemSDKVersion": "MOLY.NR15.R3.MD700.MP.V59.3.P8" } }
+251106-12:32:31.018480 [SWMgr,err,4613] Read permanent info Commandkey failed, return NULL!
+251106-12:32:31.019485 [SWMgr,info,4613] SWMgr get the bootstrap flag is: 1 
+251106-12:32:31.033768 [SWMgr,err,4613] Read permanent info TriggerByRebootRPC success, value is=False!
+251106-12:32:31.034083 [SWMgr,info,4613] Do not warry if read TriggerByRebootRPC fail, it will not impact upgrade!!!
+251106-12:32:31.034951 [SWMgr,info,4613] SWMgr get ResetWithCause flag is: 0 
+251106-12:32:31.035193 [SWMgr,info,4613] pub message topic = /TR069/ACSMethod/Inform/1, data = 
+ { "MessageID": "InformEvent1", "MessageSender": "SWMgr", "MessageSequence": 0, "Content": { "EventList": [ { "EventCode": "1 BOOT", "Occurence": 1, "CommandKeyList": [ "" ] } ], "RandomNumber": 1 } } 
+251106-12:32:31.055564 [SWMgr,err,4613] Read permanent info PartitionGroupAImageVersion success, value is=5GGW3-OMNI-1_R220200BhgT0301E0287!
+251106-12:32:31.063858 [SWMgr,err,4613] Read permanent info PartitionGroupBImageVersion success, value is=5GGW3-OMNI-1_R220200BhgT0301E0287!
+251106-12:32:31.081238 [SWMgr,err,4613] Read permanent info SWMState success, value is=Committed!
+251106-12:32:31.100572 [SWMgr,err,4613] Read permanent info DownloadImage success, value is=5GGW3-OMNI-1_R220200BhgT0301E0287!
+251106-12:32:31.124661 [SWMgr,err,4613] Read permanent info DownloadImagePartition success, value is=A!
+251106-12:32:31.134454 [SWMgr,err,4613] Read permanent info DownloadImageModemPartition success, value is=A!
+251106-12:32:31.145489 [SWMgr,err,4613] Read permanent info ForceUpgradeModemImage success, value is=False!
+251106-12:32:31.161520 [SWMgr,err,4613] Read permanent info TR069Ack success, value is=Disable!
+251106-12:32:31.166519 [SWMgr,err,4613] Read permanent info SWMFailureCause success, value is=NULL!
+251106-12:32:31.195393 [SWMgr,err,4613] Read permanent info ActivateNewLicenseFile failed, return NULL!
+251106-12:32:31.197325 [SWMgr,err,4613] Read permanent info ActivatingAlternativePartition success, value is=false!
+251106-12:32:31.213267 [SWMgr,err,4613] Read permanent info CleanFlag success, value is=True!
+251106-12:32:31.248034 [SWMgr,err,4613] Read permanent info OTATrigger success, value is=NULL!
+251106-12:32:31.258625 [SWMgr,err,4613] Read permanent info CheckingFirmwareVersionInServer success, value is=False!
+251106-12:32:31.274307 [SWMgr,err,4613] Read permanent info LatestFirmwareVersionInServer success, value is=NULL!
+251106-12:32:31.296804 [SWMgr,err,4613] Read permanent info DelayActivation success, value is=False!
+251106-12:32:31.308971 [SWMgr,err,4613] Read permanent info ActivationInAssignedTimeSlot success, value is=False!
+251106-12:32:31.325580 [SWMgr,err,4613] Read permanent info DownloadImageState success, value is=NULL!
+251106-12:32:31.357330 [SWMgr,err,4613] Read permanent info LastUpdateFWTime success, value is=2022-11-01T00:10:14+01:00!
+251106-12:32:31.428743 [SWMgr,err,4613] Read permanent info Commandkey failed, return NULL!
+251106-12:32:31.527633 [SWMgr,err,4613] Read permanent info StartTime failed, return NULL!
+251106-12:32:31.570065 [SWMgr,err,4613] Read permanent info TriggerByRebootRPC success, value is=False!
+251106-12:32:31.607724 [SWMgr,err,4613] Read permanent info LastState success, value is=S01!
+251106-12:32:31.690333 [SWMgr,err,4613] Read permanent info UploadFileCommandKey failed, return NULL!
+251106-12:32:31.786675 [SWMgr,err,4613] Read permanent info UploadFileStartTime failed, return NULL!
+251106-12:32:31.832142 [SWMgr,err,4613] Read permanent info SWUpgradeResult success, value is=NULL!
+251106-12:32:31.895400 [SWMgr,err,4613] Read permanent info Originator success, value is=NULL!
+251106-12:32:31.896025 [SWMgr,info,4613] Read SWVersion info from file is = 5GGW3-OMNI-1_R220200BhgT0301E0287
+251106-12:32:31.896263 [SWMgr,info,4613] Current Active controllerpartition is = A
+251106-12:32:31.896787 [SWMgr,info,4613] Init Start up, SWMState read from env is =Committed 
+251106-12:32:31.986588 [SWMgr,info,3235] Mqtt initialization has finished, start upload Mgr and Traffic Mgr!
+251106-12:32:31.990953 [SWMgr,info,4613] get mount path is /swr.
+251106-12:32:31.991049 [SWMgr,info,4613] the found fs is /dev/block/swr
+251106-12:32:31.991129 [SWMgr,info,4613] get mount point from API for Extraced is /dev/block/swr, ret value 1.
+251106-12:32:31.991957 [SWMgr,info,4613] get mount path is /swr.
+251106-12:32:31.992243 [SWMgr,info,4613] the found fs is /dev/block/swr
+251106-12:32:31.992601 [SWMgr,info,4613] get mount point from API for Decompressed is is /dev/block/swr, ret value 1.
+251106-12:32:31.992683 [SWMgr,info,4613] need check space is 0.
+251106-12:32:31.992730 [SWMgr,info,4613] handle ModemStateEvent!
+251106-12:32:31.992772 [SWMgr,info,4613] first time receive ModemStateEvent
+251106-12:32:31.992809 [SWMgr,err,4613] INFO->ERR(not real err) SWM_old=0, SWMA_old=0
+251106-12:32:31.992941 [SWMgr,info,4613] pub message topic = /SWM/State, data = 
+ { "MessageID": "SWMState", "MessageSender": "SWMgr", "MessageSequence": 0, "Content": { "ActivePartitionGroup": "A", "PartitionGroupAImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "PartitionGroupBImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "SWMState": "Committed", "DownloadImage": "5GGW3-OMNI-1_R220200BhgT0301E0287", "DownloadImagePartition": "A", "DownloadImageModemPartition": "A", "DownloadImageState": "NULL", "ForceUpgradeModemImage": "False", "TR069Ack": "Disable", "SWMFailureCause": "NULL", "DelayActivation": "False", "ActivationInAssignedTimeSlot": "False", "CheckingFirmwareVersionInServer": "NULL", "LatestFirmwareVersionInServer": "NULL", "OTATrigger": "NULL", "CleanFlag": "True" } } 
+251106-12:32:31.993017 [SWMgr,info,4613] SWMState=Committed, SWMAgentState=Committed
+251106-12:32:31.993062 [SWMgr,info,4613] ActiveControllerImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287, ActiveModemImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287
+251106-12:32:31.993100 [SWMgr,info,4613] controllerand modem SWVersion matched.
+251106-12:32:31.993144 [SWMgr,info,4613] ServiceAdapter::ActivateNewFW = 0
+251106-12:32:31.993181 [SWMgr,info,4613] leave InitStartup state
+251106-12:32:31.993218 [SWMgr,info,4613] SWM enter committed state!
+251106-12:32:31.996056 [SWMgr,err,4613] Store SWMState=Committed into database success!
+251106-12:32:31.996229 [SWMgr,info,4613] SWMState content is ActivePartitionGroup=A;PartitionGroupAImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287;PartitionGroupBImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287;SWMState=Committed;DownloadImage=5GGW3-OMNI-1_R220200BhgT0301E0287;DownloadImagePartition=A;DownloadImageModemPartition=A;DownloadImageState=NULL;ForceUpgradeModemImage=False;TR069Ack=Disable;SWMFailureCause=NULL;ActivateNewLicenseFile=NULL;DelayActivation=False;ActivationInAssignedTimeSlot=False;CheckingFirmwareVersionInServer=False;LatestFirmwareVersionInServer=NULL;OTATrigger=NULL;CleanFlag=True;DownloadImageState=NULL;LastUpdateFWTime=2022-11-01T00:10:14+01:00;Commandkey=NULL;StartTime=NULL;TriggerByRebootRPC=False;LastState=S01;UploadFileCommandKey=NULL;UploadFileStartTime=NULL;SWUpgradeResult=NULL;Originator=Web; 
+251106-12:32:32.003036 [SWMgr,err,4613] Store SWMgrState=ActivePartitionGroup=A;PartitionGroupAImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287;PartitionGroupBImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287;SWMState=Committed;DownloadImage=5GGW3-OMNI-1_R220200BhgT0301E0287;DownloadImagePartition=A;DownloadImageModemPartition=A;DownloadImageState=NULL;ForceUpgradeModemImage=False;TR069Ack=Disable;SWMFailureCause=NULL;ActivateNewLicenseFile=NULL;DelayActivation=False;ActivationInAssignedTimeSlot=False;CheckingFirmwareVersionInServer=False;LatestFirmwareVersionInServer=NULL;OTATrigger=NULL;CleanFlag=True;DownloadImageState=NULL;LastUpdateFWTime=2022-11-01T00:10:14+01:00;Commandkey=NULL;StartTime=NULL;TriggerByRebootRPC=False;LastState=S01;UploadFileCommandKey=NULL;UploadFileStartTime=NULL;SWUpgradeResult=NULL;Originator=Web; into database success!
+251106-12:32:32.069817 [SWMgr,info,4613] pub message topic = /SWM/State, data = 
+ { "MessageID": "SWMState", "MessageSender": "SWMgr", "MessageSequence": 1, "Content": { "ActivePartitionGroup": "A", "PartitionGroupAImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "PartitionGroupBImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "SWMState": "Committed", "DownloadImage": "5GGW3-OMNI-1_R220200BhgT0301E0287", "DownloadImagePartition": "A", "DownloadImageModemPartition": "A", "DownloadImageState": "NULL", "ForceUpgradeModemImage": "False", "TR069Ack": "Disable", "SWMFailureCause": "NULL", "DelayActivation": "False", "ActivationInAssignedTimeSlot": "False", "CheckingFirmwareVersionInServer": "NULL", "LatestFirmwareVersionInServer": "NULL", "OTATrigger": "NULL", "CleanFlag": "True" } } 
+251106-12:32:32.071567 [SWMgr,err,4613] Store LastState=S01 into database success!
+251106-12:32:32.074778 [SWMgr,info,4613] SWMState content is ActivePartitionGroup=A;PartitionGroupAImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287;PartitionGroupBImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287;SWMState=Committed;DownloadImage=5GGW3-OMNI-1_R220200BhgT0301E0287;DownloadImagePartition=A;DownloadImageModemPartition=A;DownloadImageState=NULL;ForceUpgradeModemImage=False;TR069Ack=Disable;SWMFailureCause=NULL;ActivateNewLicenseFile=NULL;DelayActivation=False;ActivationInAssignedTimeSlot=False;CheckingFirmwareVersionInServer=False;LatestFirmwareVersionInServer=NULL;OTATrigger=NULL;CleanFlag=True;DownloadImageState=NULL;LastUpdateFWTime=2022-11-01T00:10:14+01:00;Commandkey=NULL;StartTime=NULL;TriggerByRebootRPC=False;LastState=S01;UploadFileCommandKey=NULL;UploadFileStartTime=NULL;SWUpgradeResult=NULL;Originator=Web; 
+251106-12:32:32.075606 [SWMgr,err,4613] Store SWMgrState=ActivePartitionGroup=A;PartitionGroupAImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287;PartitionGroupBImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287;SWMState=Committed;DownloadImage=5GGW3-OMNI-1_R220200BhgT0301E0287;DownloadImagePartition=A;DownloadImageModemPartition=A;DownloadImageState=NULL;ForceUpgradeModemImage=False;TR069Ack=Disable;SWMFailureCause=NULL;ActivateNewLicenseFile=NULL;DelayActivation=False;ActivationInAssignedTimeSlot=False;CheckingFirmwareVersionInServer=False;LatestFirmwareVersionInServer=NULL;OTATrigger=NULL;CleanFlag=True;DownloadImageState=NULL;LastUpdateFWTime=2022-11-01T00:10:14+01:00;Commandkey=NULL;StartTime=NULL;TriggerByRebootRPC=False;LastState=S01;UploadFileCommandKey=NULL;UploadFileStartTime=NULL;SWUpgradeResult=NULL;Originator=Web; into database success!
+251106-12:32:32.123068 [SWMgr,info,4613] pub message topic = /SWM/State, data = 
+ { "MessageID": "SWMState", "MessageSender": "SWMgr", "MessageSequence": 2, "Content": { "ActivePartitionGroup": "A", "PartitionGroupAImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "PartitionGroupBImageVersion": "5GGW3-OMNI-1_R220200BhgT0301E0287", "SWMState": "Committed", "DownloadImage": "5GGW3-OMNI-1_R220200BhgT0301E0287", "DownloadImagePartition": "A", "DownloadImageModemPartition": "A", "DownloadImageState": "NULL", "ForceUpgradeModemImage": "False", "TR069Ack": "Disable", "SWMFailureCause": "NULL", "DelayActivation": "False", "ActivationInAssignedTimeSlot": "False", "CheckingFirmwareVersionInServer": "NULL", "LatestFirmwareVersionInServer": "NULL", "OTATrigger": "NULL", "CleanFlag": "True" } } 
+251106-12:32:32.123180 [SWMgr,info,4613] Read ActivateNewLicenseFile should fail, it is expected in upgrade!!!
+251106-12:32:32.989734 [SWMgr,info,6331] On OnStartupEvent
+251106-12:32:33.989655 [SWMgr,info,3235] use external OTA Agent mode.
+251106-12:32:33.989815 [SWMgr,info,7068] On OnStartupEvent
+251106-12:32:44.865634 [SWMgr,info,5501] receive topic /Device/Service/Event/TR069Agent message payload is 
+ { "MessageID": "ServiceTR069AgentEvent", "MessageSender": "TR069Agent", "MessageSequence": 1, "Content": { "EventType": 1 } }
+251106-12:32:45.220601 [SWMgr,info,5501] receive topic /Device/Controller/State/ACSConnection message payload is 
+ { "MessageID": "ControllerACSConnectionState", "MessageSender": "TR069Agent", "MessageSequence": 1, "Content": { "ACSConnectionState": "Connected" } }
+251106-12:32:45.221401 [SWMgr,info,5501] Successed to start a thread for PI task 
+251106-12:32:45.222717 [SWMgr,info,11685] SWMgr get PIE and PII is: 1 --->40000----->
+251106-12:32:45.223140 [SWMgr,info,11685] GetPIinforOnlinechange
+251106-12:32:45.226721 [SWMgr,info,11685] GetPIinforOnlinechange register online change 0 ...
+251106-12:32:45.226814 [SWMgr,info,11685] PIT random is 39085
+251106-12:32:45.226858 [SWMgr,info,11685] when received 1st ACS connection, start PI timer!
+251106-12:32:45.226900 [SWMgr,err,11685] Incorrect UTC time string: 
+251106-12:32:45.226999 [SWMgr,info,11685] PIT calculate out the PIT after string to time is 18446744073709551615
+251106-12:32:45.227049 [SWMgr,info,11685] PIT calculate out the valid interval is 6720
+251106-12:32:45.227072 [SWMgr,info,11685] get valid pit! so interval is 6720
+251106-14:24:46.145950 [SWMgr,err,4612] PI timeout!
+251106-14:24:46.146134 [SWMgr,info,4612] pub message topic = /TR069/ACSMethod/Inform/2, data = 
+ { "MessageID": "InformEvent2", "MessageSender": "SWMgr", "MessageSequence": 0, "Content": { "EventList": [ { "EventCode": "2 PERIODIC", "Occurence": 1, "CommandKeyList": [ "" ] } ], "RandomNumber": 1 } } 
+251106-14:24:46.146239 [SWMgr,err,4612] Incorrect UTC time string: 
+251106-14:24:46.146281 [SWMgr,info,4612] PIT calculate out the PIT after string to time is 18446744073709551615
+251106-14:24:46.146304 [SWMgr,info,4612] PIT calculate out the valid interval is 39999
+251106-14:24:46.146326 [SWMgr,info,4612] get valid pit! so interval is 39999
+251107-01:31:25.146528 [SWMgr,err,4612] PI timeout!
+251107-01:31:25.146680 [SWMgr,info,4612] pub message topic = /TR069/ACSMethod/Inform/2, data = 
+ { "MessageID": "InformEvent2", "MessageSender": "SWMgr", "MessageSequence": 1, "Content": { "EventList": [ { "EventCode": "2 PERIODIC", "Occurence": 1, "CommandKeyList": [ "" ] } ], "RandomNumber": 1 } } 
+251107-01:31:25.146787 [SWMgr,err,4612] Incorrect UTC time string: 
+251107-01:31:25.146829 [SWMgr,info,4612] PIT calculate out the PIT after string to time is 18446744073709551615
+251107-01:31:25.146853 [SWMgr,info,4612] PIT calculate out the valid interval is 40000
+251107-01:31:25.146875 [SWMgr,info,4612] get valid pit! so interval is 40000

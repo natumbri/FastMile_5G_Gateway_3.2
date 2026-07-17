@@ -1,0 +1,5 @@
+PartitionGroupBModemImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287
+PartitionGroupAModemImageVersion=5GGW3-OMNI-1_R220200BhgT0301E0287
+ActivePartitionGroup=0
+SWMAgentState=Committed
+OngoingOperation=None

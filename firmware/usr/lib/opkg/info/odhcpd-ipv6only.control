@@ -1,0 +1,12 @@
+Package: odhcpd-ipv6only
+Version: 2020-02-16-a90cc2e147b0f6e429c4e5e3e4e42e00b01ec32c
+Depends: libc, libubox20210516, libuci20130104, libubus20210630, libnl-tiny1
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/odhcpd-2020-02-16/odhcpd
+SourceName: odhcpd-ipv6only
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1635388447
+Maintainer: Hans Dedecker <dedeckeh@gmail.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 51657
+Description:  OpenWrt DHCPv6(-PD)/RA Server & Relay

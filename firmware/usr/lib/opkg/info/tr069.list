@@ -1,0 +1,11 @@
+/usr/etc/tr069_conf_analytics/tr.conf
+/usr/etc/tr069_conf/CA/VCSA.pem
+/usr/etc/tr069_conf/SysLogUploadCert.pem
+/usr/bin/sendtocli
+/usr/bin/tr_saas
+/usr/etc/tr069_conf_analytics/tr181.conf
+/usr/bin/tr_agent
+/usr/etc/tr069_conf/tr181.conf
+/usr/etc/tr069_conf/CA/BTGF.pem
+/usr/etc/tr069_conf/tr.conf
+/usr/etc/tr069_conf/CA/TLSF.pem

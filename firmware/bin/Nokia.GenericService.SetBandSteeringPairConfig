@@ -1,0 +1,219 @@
+#!/bin/bash
+TMPFILE=/tmp/glhi_tmp
+WAITTIMER=100
+
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+  exit 
+}
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": {
+      $3
+	}
+}
+"
+	echo $output
+  exit 
+}
+
+fct_check_process()
+{ 
+  #P1: process name
+  pidof $1 &>/dev/null
+  if [ $? -ne 0 ];then
+  	if [ "$1" = "cfgmgr" ];then
+      fct_exit 1 "Database is not ready"
+    elif [ "$1" = "tr_agent" ];then
+      fct_exit 1 "tr_agent is not started, try again after successful WAN connection"
+    else
+      fct_exit 1 "Database is not ready"
+    fi
+  fi
+
+}
+fct_check_input_vlaue()
+{
+	#P1: Input value to be checked
+	#P2: parameter name
+  	[ "R$1" = "R" ] && fct_exit 1 "No $2 value assigned in input parameters"
+	echo "$1" |grep  -F '$(' &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+
+#	echo "$1" |grep -F " " &>/dev/null
+#	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+	echo "$1" |grep  "[*?&|/\`\<>]" &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+}	
+
+fct_check_input_parameter()
+{
+	#P1: json
+	#P2: Key
+	#P3: optional, nocheck
+	local value
+	value=$(echo "$1" |jq ".paralist[0].$2"|sed 's/"//g')
+	if [ "$value" = "null" ];then
+		fct_exit 1 "Invalid input parameter- $2"
+	fi
+	if [ $# -eq 2 ] && [ "R$value" = "R" ] ;then
+		fct_exit 1 "Invalid input parameter- $2"
+	fi
+	value=$(echo $value)
+	[ $# -eq 2 ] && fct_check_input_vlaue "${value}" $2
+#	export ${2}=${value}
+#	eval ${2}=\'${value}\'
+	INPUT="${value}"
+}	
+main()
+{
+	#P1: originator
+	#P2: input json
+	local nbr  i instance first dboutput
+	if [ "$1" = "MobileApp" ] || [ "$1" = "MAPP_CGI" ] || [ "$1" = "MAPP_WS" ] || [ "$1" = "OpenMobileApp" ];then
+		fct_exit 1 "No access to this method"
+	fi
+	
+	INPUT= && fct_check_input_parameter "$2" InstanceID
+	InstanceID="${INPUT}"
+	if [ "${InstanceID}" != "1" ]&&[ "${InstanceID}" != "2" ]&&[ "${InstanceID}" != "3" ]&&[ "${InstanceID}" != "4" ];then
+		fct_exit 1 "Wrong input parameter value - InstanceID"
+	else
+		PAIR=$(( ${InstanceID} + 4 ))
+	fi
+	
+	INPUT= && fct_check_input_parameter "$2" SSID
+	SSID="${INPUT}"
+	INPUT= && fct_check_input_parameter "$2" WPAEncryptionModes
+	WPAEncryptionModes="${INPUT}"
+	INPUT= && fct_check_input_parameter "$2" WPAAuthenticationMode
+	WPAAuthenticationMode="${INPUT}"
+	
+	INPUT= && fct_check_input_parameter "$2" Enable
+	Enable="${INPUT}"
+	if [ "${Enable}" != "true" ]&&[ "${Enable}" != "false" ];then
+		fct_exit 1 "Wrong input parameter value - Enable"
+	fi
+
+	INPUT= && fct_check_input_parameter "$2" BeaconType
+	BeaconType="${INPUT}"
+	INPUT= && fct_check_input_parameter "$2" IEEE11iEncryptionModes
+	IEEE11iEncryptionModes="${INPUT}"
+	INPUT= && fct_check_input_parameter "$2" IEEE11iAuthenticationMode
+	IEEE11iAuthenticationMode="${INPUT}"
+	INPUT= && fct_check_input_parameter "$2" KeyPassphrase nocheck
+	KeyPassphrase="${INPUT}"
+#	INPUT= && fct_check_input_parameter "$2" WEPEncryptionLevel
+#	WEPEncryptionLevel="${INPUT}"
+	
+
+	INPUT= && fct_check_input_parameter "$2" PreSharedKey nocheck
+	PreSharedKey="${INPUT}"
+
+	fct_check_process cfgmgr
+
+	local PAIR_VirtualIfCfg_MaxAssoc=$(cfgcli -g InternetGatewayDevice.LANDevice.1.WLANConfiguration.${PAIR}.X_ASB_COM_VirtualIfCfg_MaxAssoc --no-stl --no-sec 2>/dev/null |grep "X_ASB_COM_VirtualIfCfg_MaxAssoc=" | awk -F = '{print $NF}')
+	[ "R${PAIR_VirtualIfCfg_MaxAssoc}" = "R" ] &&	fct_exit 1 "Failed to get X_ASB_COM_VirtualIfCfg_MaxAssoc of instance - ${PAIR}"		
+	local PAIR_BaseCfg_GlobalMaxAssoc=$(cfgcli -g InternetGatewayDevice.LANDevice.1.WLANConfiguration.${PAIR}.X_ASB_COM_BaseCfg_GlobalMaxAssoc --no-stl --no-sec 2>/dev/null |grep "X_ASB_COM_BaseCfg_GlobalMaxAssoc=" | awk -F = '{print $NF}')
+	[ "R${PAIR_BaseCfg_GlobalMaxAssoc}" = "R" ] &&	fct_exit 1 "Failed to get X_ASB_COM_BaseCfg_GlobalMaxAssoc of instance - ${PAIR}"		
+	if [ ${PAIR_BaseCfg_GlobalMaxAssoc} -lt ${PAIR_VirtualIfCfg_MaxAssoc} ];then
+		PAIR_VirtualIfCfg_MaxAssoc=${PAIR_BaseCfg_GlobalMaxAssoc}
+	fi
+	
+	local VirtualIfCfg_MaxAssoc=$(cfgcli -g InternetGatewayDevice.LANDevice.1.WLANConfiguration.${InstanceID}.X_ASB_COM_VirtualIfCfg_MaxAssoc --no-stl --no-sec 2>/dev/null |grep "X_ASB_COM_VirtualIfCfg_MaxAssoc=" | awk -F = '{print $NF}')
+	[ "R${VirtualIfCfg_MaxAssoc}" = "R" ] && fct_exit 1 "Failed to get X_ASB_COM_VirtualIfCfg_MaxAssoc of instance - ${InstanceID}"		
+	local BaseCfg_GlobalMaxAssoc=$(cfgcli -g InternetGatewayDevice.LANDevice.1.WLANConfiguration.${InstanceID}.X_ASB_COM_BaseCfg_GlobalMaxAssoc --no-stl --no-sec 2>/dev/null |grep "X_ASB_COM_BaseCfg_GlobalMaxAssoc=" | awk -F = '{print $NF}')
+	[ "R${BaseCfg_GlobalMaxAssoc}" = "R" ] && fct_exit 1 "Failed to get X_ASB_COM_VirtualIfCfg_MaxAssoc of instance - ${InstanceID}"		
+	if [ ${BaseCfg_GlobalMaxAssoc} -lt ${VirtualIfCfg_MaxAssoc} ];then
+		VirtualIfCfg_MaxAssoc=${BaseCfg_GlobalMaxAssoc}
+	fi
+
+	
+  	cat >/tmp/dm$$ <<EOF
+{
+    "DataObjectOperationList": [
+      {
+        "SequenceNbr": 1,
+        "DataModel": "TR098",
+        "DataObjectOperation": "Update",
+        "DataObjectPath": "InternetGatewayDevice.LANDevice.1.WLANConfiguration.${InstanceID}.",
+        "DataObject" : {
+        	"SSID" : "${SSID}",
+        	"WPAEncryptionModes" : "${WPAEncryptionModes}",
+        	"WPAAuthenticationMode" : "${WPAAuthenticationMode}",
+        	"Enable" : "${Enable}",
+        	"BeaconType" : "${BeaconType}",
+        	"IEEE11iEncryptionModes" : "${IEEE11iEncryptionModes}",
+        	"IEEE11iAuthenticationMode" : "${IEEE11iAuthenticationMode}",
+        	"KeyPassphrase" : "${KeyPassphrase}",
+        	"X_ASB_COM_VirtualIfCfg_MaxAssoc" : "${VirtualIfCfg_MaxAssoc}"
+        }
+      },
+      {
+        "SequenceNbr": 2,
+        "DataModel": "TR098",
+        "DataObjectOperation": "Update",
+        "DataObjectPath": "InternetGatewayDevice.LANDevice.1.WLANConfiguration.${InstanceID}.PreSharedKey.1.",
+        "DataObject" : {
+        	"PreSharedKey" : "${PreSharedKey}"
+        }
+      },
+      {
+        "SequenceNbr": 3,
+        "DataModel": "TR098",
+        "DataObjectOperation": "Update",
+        "DataObjectPath": "InternetGatewayDevice.LANDevice.1.WLANConfiguration.${PAIR}.",
+        "DataObject" : {
+        	"SSID" : "${SSID}",
+        	"WPAEncryptionModes" : "${WPAEncryptionModes}",
+        	"WPAAuthenticationMode" : "${WPAAuthenticationMode}",
+        	"Enable" : "${Enable}",
+        	"BeaconType" : "${BeaconType}",
+        	"IEEE11iEncryptionModes" : "${IEEE11iEncryptionModes}",
+        	"IEEE11iAuthenticationMode" : "${IEEE11iAuthenticationMode}",
+        	"KeyPassphrase" : "${KeyPassphrase}",
+        	"X_ASB_COM_VirtualIfCfg_MaxAssoc" : "${PAIR_VirtualIfCfg_MaxAssoc}"
+        }
+      },
+      {
+        "SequenceNbr": 4,
+        "DataModel": "TR098",
+        "DataObjectOperation": "Update",
+        "DataObjectPath": "InternetGatewayDevice.LANDevice.1.WLANConfiguration.${PAIR}.PreSharedKey.1.",
+        "DataObject" : {
+        	"PreSharedKey" : "${PreSharedKey}"
+        }
+      }
+     ]
+}
+EOF
+
+   dmcli dm /tmp/dm$$ &>/dev/null
+   if [ $? -eq 0 ];then 
+   	 rm -f /tmp/dm$$
+     fct_exit 0 "" 
+   else
+     rm -f /tmp/dm$$
+     fct_exit 1 "Fail to update database" 
+   fi
+}
+###################
+set -o noglob
+main "$1" "$2"

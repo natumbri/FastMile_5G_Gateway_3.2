@@ -1,0 +1,10 @@
+Package: cfgmgr
+Version: 1
+Depends: libc, zlib, pcd, libuci20130104, libunwind8, liboamcore, libtimer, sysevent, libcjson, ubuswrapper, libnal, libndkimpl, rgwjson, rgw-sal, pc-sal, libwldrv, homeagent, libnubus, libndbus
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/feeds/OAM/oam-core
+SourceName: cfgmgr
+Section: Nokia
+SourceDateEpoch: 1649898183
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 2613452
+Description:  The cfgmgr is main handler of the database.

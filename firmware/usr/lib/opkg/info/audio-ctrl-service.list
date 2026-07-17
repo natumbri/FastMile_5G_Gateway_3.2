@@ -1,0 +1,3 @@
+/usr/bin/audio-ctrl-service
+/etc/init.d/audio-ctrl-service
+/usr/lib/libaudio-ctrl-service-interface.so

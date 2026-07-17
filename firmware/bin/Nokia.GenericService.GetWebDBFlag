@@ -1,0 +1,118 @@
+#!/bin/bash
+TMPFILE=/tmp/gpv_tmp
+WAITTIMER=50
+
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+  exit 
+}
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": {
+      $3
+	}
+}
+"
+	echo $output
+  exit 
+}
+
+fct_get_one_parameter()
+{
+	#P1: Object path
+	#P2: Output key
+	local i line key value dboutput cpid
+	echo >${TMPFILE}$$
+	chmod 600 ${TMPFILE}$$
+	if [ "${DataModel}" = "TR181" ];then
+	  ${CMD} -g $1 --from-tr069 2>/dev/null  >${TMPFILE}$$ &
+	  cpid=$!
+	else
+	  ${CMD} -g $1 2>/dev/null   >${TMPFILE}$$ &
+	  cpid=$!
+	fi
+	for (( i = 0; i < ${WAITTIMER} ; i ++ ))
+	do
+	  ps -p ${cpid} &>/dev/null
+	  if [ $? -eq 0 ];then
+	  	usleep 100000
+	  else
+	  	break
+	  fi
+	done
+	ps -p ${cpid} &>/dev/null
+	if [ $? -eq 0 ];then
+		kill -9 ${cpid} &>/dev/null
+		wait ${cpid} 2>/dev/null
+	fi
+	#dboutput=$(cat ${TMPFILE}$$)
+  	cat ${TMPFILE}$$ |grep " failed" &>/dev/null
+  	if [ $? -eq 0 ];then
+  		ERROR=1
+  		rm -rf ${TMPFILE}$$
+  		return
+  	fi
+
+	dboutput=$(cat ${TMPFILE}$$ |grep -v " failed" |grep -v " faild" |tail -n 1 | awk -F = '{print $NF}')
+	rm -rf ${TMPFILE}$$
+	OUTPUT="${OUTPUT} \"$2\": ${dboutput}"
+}
+fct_check_process()
+{ 
+  #P1: process name
+  pidof $1 &>/dev/null
+  if [ $? -ne 0 ];then
+  	if [ "$1" = "cfgmgr" ];then
+      fct_exit 1 "Database is not ready"
+    elif [ "$1" = "tr_agent" ];then
+      fct_exit 1 "tr_agent is not started, try again after successful WAN connection"
+    else
+      fct_exit 1 "Database is not ready"
+    fi
+  fi
+}
+
+main()
+{
+	#P1: originator
+	#P2: input json
+	local nbr ParameterNamesNbr i ParameterNames
+	set -o noglob
+	
+	fct_check_process cfgmgr
+	DataModel=TR098
+    CMD=cfgcli
+  	fct_get_one_parameter "InternetGatewayDevice.X_Authentication.Account.EnableAdminSWUpgrade" "AdminSWU"
+  	if [ "${ERROR}" = "1" ];then
+  		fct_exit 1 "Fail to get database parameter"
+  	fi
+  	type get_intsetting &>/dev/null
+  	if [ $? -ne 0 ];then
+  		fct_output 0 "" "$OUTPUT"	
+  		#fct_exit 1 "No utility found to get VoiceSolution"
+  	else
+  		local voice=$(get_intsetting VoiceSolution)
+  		OUTPUT="${OUTPUT}, \"VoiceSolution\": \"${voice}\""
+  		fct_output 0 "" "${OUTPUT}"	
+	fi
+	
+}
+###################
+main "$1" "$2"

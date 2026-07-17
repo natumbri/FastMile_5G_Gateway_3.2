@@ -1,0 +1,14 @@
+Package: openvpn-openssl
+Version: 2.5.3-3
+Depends: libc, kmod-tun, liblzo2, libopenssl1.1
+Provides: openvpn, openvpn-crypto
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/net/openvpn
+SourceName: openvpn-openssl
+License: GPL-2.0
+Section: net
+SourceDateEpoch: 1649813324
+CPE-ID: cpe:/a:openvpn:openvpn
+Maintainer: Magnus Kroken <mkroken@gmail.com>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 307770
+Description:  Open source VPN solution using OpenSSL

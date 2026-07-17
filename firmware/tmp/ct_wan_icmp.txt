@@ -1,0 +1,1 @@
+ipv4     2 icmp     1 23 src=192.168.0.236 dst=192.168.0.175 type=8 code=0 id=6 packets=3 bytes=252 src=192.168.0.175 dst=192.168.0.236 type=0 code=0 id=6 packets=3 bytes=252 mark=0 zone=0 use=2

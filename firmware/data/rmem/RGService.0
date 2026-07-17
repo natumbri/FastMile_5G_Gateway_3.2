@@ -1,0 +1,1358 @@
+251106-12:32:01.800024 [RGService,debug,20215]  - - - preWanInit:220:preWanInit
+
+251106-12:32:01.803400 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan1
+251106-12:32:01.844117 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan2
+251106-12:32:01.881910 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan3
+251106-12:32:01.933383 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan4
+251106-12:32:01.978872 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan5
+251106-12:32:02.010783 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan6
+251106-12:32:02.049039 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan7
+251106-12:32:02.091027 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan8
+251106-12:32:02.130782 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan9
+251106-12:32:02.149167 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan10
+251106-12:32:02.162962 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan11
+251106-12:32:02.169145 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan12
+251106-12:32:02.176431 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan13
+251106-12:32:02.185035 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan14
+251106-12:32:02.191868 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan15
+251106-12:32:02.196814 [RGService,info,20215]  - - - message_call_dbus:234:uci del network.wan16
+251106-12:32:05.203303 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:05.223844 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:05.257186 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:769:msg:{
+	"mode":	"disabled",
+	"minAddress":	"192.168.1.2",
+	"limit":	"253",
+	"subnetMask":	"255.255.255.0",
+	"dnsServers":	"0.0.0.0,0.0.0.0,0.0.0.0",
+	"domainName":	"",
+	"ipRouters":	"",
+	"dhcpLeaseTime":	"86400s"
+}
+
+251106-12:32:05.257534 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:786:uci_lookup_ptr ok: dhcp.lan.dhcpv4 value:(null)
+
+251106-12:32:05.257569 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[0].key:mode value:disabled
+
+251106-12:32:05.257598 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:0 uci_set option:dhcpv4 value:disabled
+
+251106-12:32:05.257623 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[1].key:minAddress value:192.168.1.2
+
+251106-12:32:05.257650 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:1 uci_set option:start value:192.168.1.2
+
+251106-12:32:05.257675 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[2].key:limit value:253
+
+251106-12:32:05.257701 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:2 uci_set option:limit value:253
+
+251106-12:32:05.257726 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[3].key:subnetMask value:255.255.255.0
+
+251106-12:32:05.257752 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:3 uci_set option:netmask value:255.255.255.0
+
+251106-12:32:05.257777 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[4].key:dhcpLeaseTime value:86400s
+
+251106-12:32:05.257804 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:4 uci_set option:leasetime value:86400s
+
+251106-12:32:05.258492 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpv4Pool -> /etc/init.d/dnsmasq restart
+
+251106-12:32:05.830577 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1648:be ready to run the Func:[rgw_setLanIpIntfObject]
+251106-12:32:05.830616 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1663:buffer:{
+	"ifname":	"",
+	"ipaddr":	"192.168.1.1",
+	"netmask":	"255.255.255.0"
+}
+
+251106-12:32:05.830837 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1683:uci_lookup_ptr ok: network.lan.ifname
+
+251106-12:32:05.830866 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1687:jsonRaAttrs[0].key:ifname
+
+251106-12:32:05.830908 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1690:json_ra_attrs[0].key:ifname value:
+
+251106-12:32:05.830934 [RGService,warning,20215]  - - - rgw_setLanIpIntfObject:1696:i:0 uci_set option:ifname value:, skip empty
+
+251106-12:32:05.830958 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1687:jsonRaAttrs[1].key:ipaddr
+
+251106-12:32:05.830982 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1690:json_ra_attrs[1].key:ipaddr value:192.168.1.1
+
+251106-12:32:05.831010 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1706:i:1 uci_set option:ipaddr value:192.168.1.1
+
+251106-12:32:05.831033 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1687:jsonRaAttrs[2].key:netmask
+
+251106-12:32:05.831057 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1690:json_ra_attrs[2].key:netmask value:255.255.255.0
+
+251106-12:32:05.831083 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1706:i:2 uci_set option:netmask value:255.255.255.0
+
+251106-12:32:05.832192 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setLanIpIntfObject -> ubus call network reload
+
+251106-12:32:06.279343 [RGService,debug,20215]  - - - rgw_setDnsProxy:129:dnsProxy enable=1, rebindProtection:1
+
+251106-12:32:06.279601 [RGService,debug,20215]  - - - rgw_setDnsProxy:143:rgw_uciget():-1
+
+251106-12:32:06.279633 [RGService,debug,20215]  - - - rgw_uciset:36:uci set dhcp.@dnsmasq[0].port=53
+
+251106-12:32:06.281115 [RGService,debug,20215]  - - - rgw_setDnsProxy:192:no change, ucival:1, newval_buf:1
+
+251106-12:32:06.281498 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDnsProxy -> /etc/init.d/dnsmasq restart
+
+251106-12:32:06.971746 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:848:msg:{
+	"mode":	"server",
+	"UserClassID":	""
+}
+
+251106-12:32:06.972104 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:865:uci_lookup_ptr ok: dhcp.lan.dhcpv6 value:(null)
+
+251106-12:32:06.972143 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:871:json_ra_attrs[0].key:mode value:server
+
+251106-12:32:06.972173 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:880:i:0 uci_set option:dhcpv6 value:server
+
+251106-12:32:06.972203 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:871:json_ra_attrs[1].key:UserClassID value:
+
+251106-12:32:06.972236 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:880:i:1 uci_set option:filter_class value:
+
+251106-12:32:06.972611 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpv6Pool -> kill -HUP $(pidof odhcpd)
+
+251106-12:32:07.040778 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:848:msg:{
+	"mode":	"server",
+	"UserClassID":	""
+}
+
+251106-12:32:07.041095 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:865:uci_lookup_ptr ok: dhcp.lan.dhcpv6 value:(null)
+
+251106-12:32:07.041130 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:871:json_ra_attrs[0].key:mode value:server
+
+251106-12:32:07.041157 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:880:i:0 uci_set option:dhcpv6 value:server
+
+251106-12:32:07.041183 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:871:json_ra_attrs[1].key:UserClassID value:
+
+251106-12:32:07.041211 [RGService,debug,20215]  - - - rgw_setDhcpv6Pool:880:i:1 uci_set option:filter_class value:
+
+251106-12:32:07.041539 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpv6Pool -> kill -HUP $(pidof odhcpd)
+
+251106-12:32:07.089072 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setAllDhcpLanConfig -> uci commit dhcp
+
+251106-12:32:07.091814 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setAllDhcpLanConfig -> kill -HUP $(pidof odhcpd)
+
+251106-12:32:07.118114 [RGService,debug,20215]  - - - rgw_setRa:96:msg:{
+	"mode":	"server",
+	"management":	1,
+	"preference":	"medium",
+	"maxInterval":	600,
+	"minInterval":	200,
+	"lifeTime":	1800,
+	"reachableTime":	0,
+	"retransTime":	0,
+	"hopLimit":	0,
+	"mtu":	0
+}
+
+251106-12:32:07.118450 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[0].key:mode
+
+251106-12:32:07.118483 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[0].key:mode value:server
+
+251106-12:32:07.118510 [RGService,debug,20215]  - - - rgw_setRa:132:i:0 uci_set option:ra value:server
+
+251106-12:32:07.118549 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[1].key:defaultRouter
+
+251106-12:32:07.118575 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[2].key:management
+
+251106-12:32:07.118602 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[2].key:management value:1
+
+251106-12:32:07.118632 [RGService,debug,20215]  - - - rgw_setRa:132:i:2 uci_set option:ra_management value:1
+
+251106-12:32:07.118656 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[3].key:preference
+
+251106-12:32:07.118681 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[3].key:preference value:medium
+
+251106-12:32:07.118709 [RGService,debug,20215]  - - - rgw_setRa:132:i:3 uci_set option:ra_preference value:medium
+
+251106-12:32:07.118733 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[4].key:maxInterval
+
+251106-12:32:07.118760 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[4].key:maxInterval value:600
+
+251106-12:32:07.118788 [RGService,debug,20215]  - - - rgw_setRa:132:i:4 uci_set option:ra_maxinterval value:600
+
+251106-12:32:07.118812 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[5].key:minInterval
+
+251106-12:32:07.118839 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[5].key:minInterval value:200
+
+251106-12:32:07.118867 [RGService,debug,20215]  - - - rgw_setRa:132:i:5 uci_set option:ra_mininterval value:200
+
+251106-12:32:07.118891 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[6].key:lifeTime
+
+251106-12:32:07.118918 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[6].key:lifeTime value:1800
+
+251106-12:32:07.118949 [RGService,debug,20215]  - - - rgw_setRa:132:i:6 uci_set option:ra_lifetime value:1800
+
+251106-12:32:07.118977 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[7].key:reachableTime
+
+251106-12:32:07.119004 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[7].key:reachableTime value:0
+
+251106-12:32:07.119032 [RGService,debug,20215]  - - - rgw_setRa:132:i:7 uci_set option:ra_reachabletime value:0
+
+251106-12:32:07.119057 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[8].key:retransTime
+
+251106-12:32:07.119083 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[8].key:retransTime value:0
+
+251106-12:32:07.119109 [RGService,debug,20215]  - - - rgw_setRa:132:i:8 uci_set option:ra_retranstime value:0
+
+251106-12:32:07.119133 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[9].key:hopLimit
+
+251106-12:32:07.119159 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[9].key:hopLimit value:0
+
+251106-12:32:07.119185 [RGService,debug,20215]  - - - rgw_setRa:132:i:9 uci_set option:ra_hoplimit value:0
+
+251106-12:32:07.119209 [RGService,debug,20215]  - - - rgw_setRa:118:jsonRaAttrs[10].key:mtu
+
+251106-12:32:07.119235 [RGService,debug,20215]  - - - rgw_setRa:121:json_ra_attrs[10].key:mtu value:0
+
+251106-12:32:07.119260 [RGService,debug,20215]  - - - rgw_setRa:132:i:10 uci_set option:ra_mtu value:0
+
+251106-12:32:07.120027 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setRa -> kill -HUP $(pidof odhcpd)
+
+251106-12:32:07.185279 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_deleteDhcpv4PoolOption -> uci del dhcp.lan.dhcp_option_force
+
+251106-12:32:07.187724 [RGService,debug,20215]  - - - doSystemAction:64:dhcp--uci commit dhcp
+
+251106-12:32:07.211142 [RGService,debug,20215]  - - - rgw_restartDnsmasq:680:rgw_restartDnsmasq start restart dnsmasq
+251106-12:32:07.211187 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_restartDnsmasq -> /etc/init.d/dnsmasq restart
+
+251106-12:32:07.665823 [RGService,debug,20215]  - - - rgw_restartDnsmasq:682:rgw_restartDnsmasq restart dnsmasq success
+251106-12:32:07.813760 [RGService,debug,20215]  - - - rgw_setWan:3216:Wan set Message received
+
+251106-12:32:07.813809 [RGService,debug,20215]  - - - dumpWanInfo:2826:wan add or edit:
+
+251106-12:32:07.813834 [RGService,debug,20215]  - - - dumpWanInfo:2827:wanId                         :10101
+
+251106-12:32:07.813857 [RGService,debug,20215]  - - - dumpWanInfo:2828:wanAction                     :3
+
+251106-12:32:07.813901 [RGService,debug,20215]  - - - dumpWanInfo:2829:ipv4ConnStatus                :4
+
+251106-12:32:07.813925 [RGService,debug,20215]  - - - dumpWanInfo:2830:ipv6ConnStatus                :4
+
+251106-12:32:07.813948 [RGService,debug,20215]  - - - dumpWanInfo:2831:connectionType                :IP_Routed
+
+251106-12:32:07.813972 [RGService,debug,20215]  - - - dumpWanInfo:2832:ipMode                        :1
+
+251106-12:32:07.813995 [RGService,debug,20215]  - - - dumpWanInfo:2833:isEnabled                     :1
+
+251106-12:32:07.814017 [RGService,debug,20215]  - - - dumpWanInfo:2834:addrType                      :static
+
+251106-12:32:07.814040 [RGService,debug,20215]  - - - dumpWanInfo:2835:mtu                           :1500
+
+251106-12:32:07.814064 [RGService,debug,20215]  - - - dumpWanInfo:2836:services                      :TR069,INTERNET
+
+251106-12:32:07.814087 [RGService,debug,20215]  - - - dumpWanInfo:2837:itfName                       :eth0
+
+251106-12:32:07.814109 [RGService,debug,20215]  - - - dumpWanInfo:2838:ipv4Addr                      :192.168.0.175
+
+251106-12:32:07.814132 [RGService,debug,20215]  - - - dumpWanInfo:2839:ipv4Mask                      :255.255.255.0
+
+251106-12:32:07.814156 [RGService,debug,20215]  - - - dumpWanInfo:2840:ipv4Gateway                   :192.168.0.205
+
+251106-12:32:07.814179 [RGService,debug,20215]  - - - dumpWanInfo:2841:ipv4Dns                       :192.168.0.205
+
+251106-12:32:07.814202 [RGService,debug,20215]  - - - dumpWanInfo:2842:ipv6PrefixOrigin              :PrefixDelegation
+
+251106-12:32:07.814224 [RGService,debug,20215]  - - - dumpWanInfo:2843:ipv6Prefix                    :
+
+251106-12:32:07.814247 [RGService,debug,20215]  - - - dumpWanInfo:2844:ipv6AddrOrigin                :AutoConfigured
+
+251106-12:32:07.814270 [RGService,debug,20215]  - - - dumpWanInfo:2845:ipv6Addr                      :
+
+251106-12:32:07.814293 [RGService,debug,20215]  - - - dumpWanInfo:2846:ipv6Gateway                   :
+
+251106-12:32:07.814316 [RGService,debug,20215]  - - - dumpWanInfo:2847:ipv6Dns                       :
+
+251106-12:32:07.814339 [RGService,debug,20215]  - - - dumpWanInfo:2848:name                          :EthWanItf_1
+
+251106-12:32:07.814362 [RGService,debug,20215]  - - - dumpWanInfo:2849:ApnIndex                      :0
+
+251106-12:32:07.814387 [RGService,debug,20215]  - - - handleTR069WanInfo:4323:wan services:TR069,INTERNET, not OAM
+
+251106-12:32:07.814411 [RGService,debug,20215]  - - - handleWanInfo:4382:wan services:TR069,INTERNET
+
+251106-12:32:07.814437 [RGService,debug,20215]  - - - rgw_callSysCmd:89:handleWanInfo -> ifconfig eth0 netmask 255.255.255.0
+
+251106-12:32:07.816728 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> uci set dhcp.lan.dhcpv6_pd='0'
+
+251106-12:32:07.820689 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> uci commit dhcp
+
+251106-12:32:07.824982 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> kill -HUP $(pidof odhcpd)
+
+251106-12:32:07.844474 [RGService,debug,20215]  - - - findIncludeIPTVWan:3881:wan size:10
+
+251106-12:32:07.844525 [RGService,debug,20215]  - - - handleIncludeIPTVWanInfo:4306:find no IPTV wan.
+
+251106-12:32:07.844550 [RGService,debug,20215]  - - - rgw_setMcproxy:22:be ready to run the Func:[rgw_setMcproxy]
+251106-12:32:07.844576 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy_file.disabled='1'
+
+251106-12:32:07.847507 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy.disabled='1'
+
+251106-12:32:07.851353 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy.protocol='IGMPV3'
+
+251106-12:32:07.854364 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.@instance[0].disabled='1'
+
+251106-12:32:07.857607 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci commit mcproxy
+
+251106-12:32:07.862042 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> /etc/init.d/mcproxy stop
+
+251106-12:32:07.917528 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> echo '0' > /sys/class/net/br-lan/bridge/multicast_querier
+
+251106-12:32:07.920072 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> echo '0' > /sys/class/net/br-lan/bridge/multicast_snooping
+
+251106-12:32:07.922400 [RGService,debug,20215]  - - - rgw_callSysCmd:89:lanhostdRestart -> killall lanhostd
+
+251106-12:32:07.940243 [RGService,debug,20215]  - - - rgw_setWan:3533:ApnIndex is 0
+
+251106-12:32:08.003927 [RGService,info,20215]  - - - rgw_createAlg:604:Enter.
+
+251106-12:32:08.004349 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_ftp is in.
+
+251106-12:32:08.004636 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_ftp is in.
+
+251106-12:32:08.004934 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_tftp is in.
+
+251106-12:32:08.005193 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_tftp is in.
+
+251106-12:32:08.005527 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_h323 is in.
+
+251106-12:32:08.005790 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_h323 is in.
+
+251106-12:32:08.006044 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_sip is in.
+
+251106-12:32:08.006075 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rut -- rmmod nf_nat_sip
+
+251106-12:32:08.108910 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_sip is not in.
+
+251106-12:32:08.109296 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_sip is in.
+
+251106-12:32:08.109336 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rut -- rmmod nf_conntrack_sip
+
+251106-12:32:08.203274 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:08.220790 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:08.708888 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_sip is not in.
+
+251106-12:32:08.709625 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_sip is not in.
+
+251106-12:32:08.709680 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rutIpt -- insmod /lib/modules/`uname -r`/nf_conntrack_sip.ko
+
+251106-12:32:08.720736 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_sip is not in.
+
+251106-12:32:08.720789 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rutIpt -- insmod /lib/modules/`uname -r`/nf_nat_sip.ko
+
+251106-12:32:08.729556 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_rtsp is in.
+
+251106-12:32:08.729870 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_rtsp is in.
+
+251106-12:32:08.733643 [RGService,debug,20215]  - - - rgw_callSysCmd:89:alg -> iptables -w -A FORWARD_ALG -p udp --dport 500 -j ACCEPT
+
+251106-12:32:08.737742 [RGService,debug,20215]  - - - rgw_callSysCmd:89:alg -> iptables -w -A FORWARD_ALG -p udp --dport 4500 -j ACCEPT
+
+251106-12:32:08.747141 [RGService,debug,20215]  - - - rgw_callSysCmd:89:alg -> iptables -w -A FORWARD_ALG -p udp --dport 1701 -j ACCEPT
+
+251106-12:32:08.751303 [RGService,debug,20215]  - - - rgw_callSysCmd:89:alg -> iptables -w -A FORWARD_ALG -p tcp --dport 1723 -j ACCEPT
+
+251106-12:32:08.756721 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_proto_gre is not in.
+
+251106-12:32:08.756772 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rutIpt -- insmod /lib/modules/`uname -r`/nf_conntrack_proto_gre.ko
+
+251106-12:32:08.762092 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_pptp is in.
+
+251106-12:32:08.762645 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_proto_gre is not in.
+
+251106-12:32:08.762685 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rutIpt -- insmod /lib/modules/`uname -r`/nf_nat_proto_gre.ko
+
+251106-12:32:08.768029 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_pptp is in.
+
+251106-12:32:08.768075 [RGService,info,20215]  - - - rgw_createAlg:622:Exit.
+
+251106-12:32:08.911015 [RGService,debug,20215]  - - - rgw_setWan:3216:Wan set Message received
+
+251106-12:32:08.911059 [RGService,debug,20215]  - - - dumpWanInfo:2826:wan add or edit:
+
+251106-12:32:08.911096 [RGService,debug,20215]  - - - dumpWanInfo:2827:wanId                         :20101
+
+251106-12:32:08.911120 [RGService,debug,20215]  - - - dumpWanInfo:2828:wanAction                     :3
+
+251106-12:32:08.911144 [RGService,debug,20215]  - - - dumpWanInfo:2829:ipv4ConnStatus                :4
+
+251106-12:32:08.911166 [RGService,debug,20215]  - - - dumpWanInfo:2830:ipv6ConnStatus                :4
+
+251106-12:32:08.911189 [RGService,debug,20215]  - - - dumpWanInfo:2831:connectionType                :IP_Routed
+
+251106-12:32:08.911212 [RGService,debug,20215]  - - - dumpWanInfo:2832:ipMode                        :3
+
+251106-12:32:08.911235 [RGService,debug,20215]  - - - dumpWanInfo:2833:isEnabled                     :1
+
+251106-12:32:08.911257 [RGService,debug,20215]  - - - dumpWanInfo:2834:addrType                      :static
+
+251106-12:32:08.911280 [RGService,debug,20215]  - - - dumpWanInfo:2835:mtu                           :1500
+
+251106-12:32:08.911303 [RGService,debug,20215]  - - - dumpWanInfo:2836:services                      :TR069,INTERNET
+
+251106-12:32:08.911326 [RGService,debug,20215]  - - - dumpWanInfo:2837:itfName                       :
+
+251106-12:32:08.911348 [RGService,debug,20215]  - - - dumpWanInfo:2838:ipv4Addr                      :
+
+251106-12:32:08.911371 [RGService,debug,20215]  - - - dumpWanInfo:2839:ipv4Mask                      :
+
+251106-12:32:08.911394 [RGService,debug,20215]  - - - dumpWanInfo:2840:ipv4Gateway                   :
+
+251106-12:32:08.911416 [RGService,debug,20215]  - - - dumpWanInfo:2841:ipv4Dns                       :
+
+251106-12:32:08.911439 [RGService,debug,20215]  - - - dumpWanInfo:2842:ipv6PrefixOrigin              :PrefixDelegation
+
+251106-12:32:08.911461 [RGService,debug,20215]  - - - dumpWanInfo:2843:ipv6Prefix                    :
+
+251106-12:32:08.911484 [RGService,debug,20215]  - - - dumpWanInfo:2844:ipv6AddrOrigin                :AutoConfigured
+
+251106-12:32:08.911507 [RGService,debug,20215]  - - - dumpWanInfo:2845:ipv6Addr                      :
+
+251106-12:32:08.911530 [RGService,debug,20215]  - - - dumpWanInfo:2846:ipv6Gateway                   :
+
+251106-12:32:08.911552 [RGService,debug,20215]  - - - dumpWanInfo:2847:ipv6Dns                       :
+
+251106-12:32:08.911575 [RGService,debug,20215]  - - - dumpWanInfo:2848:name                          :ltewan
+
+251106-12:32:08.911598 [RGService,debug,20215]  - - - dumpWanInfo:2849:ApnIndex                      :1
+
+251106-12:32:08.911623 [RGService,debug,20215]  - - - handleTR069WanInfo:4323:wan services:TR069,INTERNET, not OAM
+
+251106-12:32:08.911647 [RGService,debug,20215]  - - - handleWanInfo:4382:wan services:TR069,INTERNET
+
+251106-12:32:08.911671 [RGService,err,20215]  - - - handleWanInfo:4389:invalid parameter,ipv4Mask:,itfName:
+
+251106-12:32:08.911703 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> uci set dhcp.lan.dhcpv6_pd='0'
+
+251106-12:32:08.914132 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> uci commit dhcp
+
+251106-12:32:08.916795 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> kill -HUP $(pidof odhcpd)
+
+251106-12:32:08.936151 [RGService,debug,20215]  - - - findIncludeIPTVWan:3881:wan size:10
+
+251106-12:32:08.936200 [RGService,debug,20215]  - - - handleIncludeIPTVWanInfo:4306:find no IPTV wan.
+
+251106-12:32:08.936226 [RGService,debug,20215]  - - - rgw_setMcproxy:22:be ready to run the Func:[rgw_setMcproxy]
+251106-12:32:08.936252 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy_file.disabled='1'
+
+251106-12:32:08.939457 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy.disabled='1'
+
+251106-12:32:08.942502 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy.protocol='IGMPV3'
+
+251106-12:32:08.945457 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.@instance[0].disabled='1'
+
+251106-12:32:08.949312 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci commit mcproxy
+
+251106-12:32:08.952866 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> /etc/init.d/mcproxy stop
+
+251106-12:32:09.001586 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> echo '0' > /sys/class/net/br-lan/bridge/multicast_querier
+
+251106-12:32:09.004192 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> echo '0' > /sys/class/net/br-lan/bridge/multicast_snooping
+
+251106-12:32:09.006703 [RGService,debug,20215]  - - - rgw_callSysCmd:89:lanhostdRestart -> killall lanhostd
+
+251106-12:32:09.024068 [RGService,debug,20215]  - - - rgw_setWan:3533:ApnIndex is 1
+
+251106-12:32:09.091711 [RGService,info,20215]  - - - rgw_createAlg:604:Enter.
+
+251106-12:32:09.092138 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_ftp is in.
+
+251106-12:32:09.092419 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_ftp is in.
+
+251106-12:32:09.092735 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_tftp is in.
+
+251106-12:32:09.092989 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_tftp is in.
+
+251106-12:32:09.093311 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_h323 is in.
+
+251106-12:32:09.093572 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_h323 is in.
+
+251106-12:32:09.093658 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_sip is in.
+
+251106-12:32:09.093687 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rut -- rmmod nf_nat_sip
+
+251106-12:32:09.178724 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_sip is not in.
+
+251106-12:32:09.178877 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_sip is in.
+
+251106-12:32:09.178919 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rut -- rmmod nf_conntrack_sip
+
+251106-12:32:09.830773 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_sip is not in.
+
+251106-12:32:09.832520 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_sip is not in.
+
+251106-12:32:09.832644 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rutIpt -- insmod /lib/modules/`uname -r`/nf_conntrack_sip.ko
+
+251106-12:32:09.843877 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_sip is not in.
+
+251106-12:32:09.843942 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rutIpt -- insmod /lib/modules/`uname -r`/nf_nat_sip.ko
+
+251106-12:32:09.862316 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_rtsp is in.
+
+251106-12:32:09.862685 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_rtsp is in.
+
+251106-12:32:09.867110 [RGService,debug,20215]  - - - rgw_callSysCmd:89:alg -> iptables -w -A FORWARD_ALG -p udp --dport 500 -j ACCEPT
+
+251106-12:32:09.872345 [RGService,debug,20215]  - - - rgw_callSysCmd:89:alg -> iptables -w -A FORWARD_ALG -p udp --dport 4500 -j ACCEPT
+
+251106-12:32:09.882309 [RGService,debug,20215]  - - - rgw_callSysCmd:89:alg -> iptables -w -A FORWARD_ALG -p udp --dport 1701 -j ACCEPT
+
+251106-12:32:09.887323 [RGService,debug,20215]  - - - rgw_callSysCmd:89:alg -> iptables -w -A FORWARD_ALG -p tcp --dport 1723 -j ACCEPT
+
+251106-12:32:09.899019 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_proto_gre is not in.
+
+251106-12:32:09.899080 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rutIpt -- insmod /lib/modules/`uname -r`/nf_conntrack_proto_gre.ko
+
+251106-12:32:09.904770 [RGService,debug,20215]  - - - isModuleInserted:71:nf_conntrack_pptp is in.
+
+251106-12:32:09.905365 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_proto_gre is not in.
+
+251106-12:32:09.905406 [RGService,debug,20215]  - - - rgw_doSystemAction:46:rutIpt -- insmod /lib/modules/`uname -r`/nf_nat_proto_gre.ko
+
+251106-12:32:09.911257 [RGService,debug,20215]  - - - isModuleInserted:71:nf_nat_pptp is in.
+
+251106-12:32:09.911310 [RGService,info,20215]  - - - rgw_createAlg:622:Exit.
+
+251106-12:32:11.203328 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:11.220445 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:14.204656 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:14.227352 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:17.203615 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:17.226107 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:20.203290 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:20.221896 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:23.203267 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:23.221319 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:26.203291 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:26.227159 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:26.291604 [RGService,info,20215]  - - - rgw_initQos:6059:Enter. ipMode:3.
+
+251106-12:32:26.291646 [RGService,info,20215]  - - - initQos:1824:Enter.
+251106-12:32:26.593772 [RGService,info,20215]  - - - initQos:1830:Exit.
+251106-12:32:26.593827 [RGService,info,20215]  - - - rgw_initQos:6077:Exit.
+
+251106-12:32:29.203912 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:29.369789 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:32.203271 [RGService,debug,20607]  - - - timer_init_bridge_cb:174:handle 0x5587f63ea0 timer 0x5587f63f00 fd 13
+
+251106-12:32:32.302806 [RGService,debug,20607]  - - - pidCheck:153:cfgmgr pid 21383
+
+251106-12:32:32.394263 [RGService,debug,20607]  - - - pidCheck:153:modemAgt pid 5923
+
+251106-12:32:32.394315 [RGService,info,20607]  - - - itf_main_IDU:54:itf_main_IDU
+251106-12:32:32.404462 [RGService,info,20607]  - - - itf_main:47:RI Product is 5GGW3-OMNI-1
+251106-12:32:33.423873 [RGService,info,20607]  - - - subMsg:56:Object: 404 was subscribed.
+251106-12:32:33.423938 [RGService,info,20607]  - - - subMsg:56:Object: 406 was subscribed.
+251106-12:32:33.423978 [RGService,info,20607]  - - - subMsg:56:Object: 405 was subscribed.
+251106-12:32:33.425416 [RGService,debug,7387]  - - - dbusSignalCallback:118:recive a signal, interface is org.freedesktop.DBus,method is NameAcquired
+
+251106-12:32:33.425463 [RGService,warning,7387]  - - - getSigHandler:70:Not found method: NameAcquired
+251106-12:32:33.425488 [RGService,warning,7387]  - - - dbusSignalCallback:124:Not found sighandler for 
+251106-12:32:33.425519 [RGService,debug,7387]  - - - dbusSignalCallback:118:recive a signal, interface is org.freedesktop.DBus,method is NameAcquired
+
+251106-12:32:33.425544 [RGService,warning,7387]  - - - getSigHandler:70:Not found method: NameAcquired
+251106-12:32:33.425567 [RGService,warning,7387]  - - - dbusSignalCallback:124:Not found sighandler for 
+251106-12:32:33.438182 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /A208
+251106-12:32:33.438794 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 1): 2
+
+251106-12:32:33.448392 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /A209
+251106-12:32:33.449295 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 2): 2
+
+251106-12:32:33.458603 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /A210
+251106-12:32:33.459085 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 3): 2
+
+251106-12:32:33.468824 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /A213
+251106-12:32:33.469317 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 4): 2
+
+251106-12:32:33.479037 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /A259
+251106-12:32:33.479516 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 5): 2
+
+251106-12:32:33.489251 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /A382
+251106-12:32:33.489738 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 6): 2
+
+251106-12:32:33.499471 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /A404
+251106-12:32:33.499928 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 7): 2
+
+251106-12:32:33.509679 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /D208
+251106-12:32:33.510083 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 8): 2
+
+251106-12:32:33.519881 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /D209
+251106-12:32:33.520394 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 9): 2
+
+251106-12:32:33.531368 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /D210
+251106-12:32:33.531790 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 10): 2
+
+251106-12:32:33.541582 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /D213
+251106-12:32:33.542004 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 11): 2
+
+251106-12:32:33.551788 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /D259
+251106-12:32:33.552325 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 12): 2
+
+251106-12:32:33.561988 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /D382
+251106-12:32:33.562766 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 13): 2
+
+251106-12:32:33.572595 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /D404
+251106-12:32:33.573112 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 14): 2
+
+251106-12:32:33.582824 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /M208
+251106-12:32:33.583289 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 15): 2
+
+251106-12:32:33.594585 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /M209
+251106-12:32:33.595173 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 16): 2
+
+251106-12:32:33.604862 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /M210
+251106-12:32:33.605442 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 17): 2
+
+251106-12:32:33.615054 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /M213
+251106-12:32:33.615531 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 18): 2
+
+251106-12:32:33.625249 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /M259
+251106-12:32:33.625754 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 19): 2
+
+251106-12:32:33.635442 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /M382
+251106-12:32:33.635933 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 20): 2
+
+251106-12:32:33.645649 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /M404
+251106-12:32:33.646160 [RGService,info,7399]  - - - AppSubscribeCallback:57:Subscribed (mid: 21): 2
+
+251106-12:32:33.659007 [RGService,info,20607]  - - - InitBridges:2382:Init Bridges... 
+251106-12:32:33.659059 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan1
+251106-12:32:33.670236 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan1
+251106-12:32:33.677244 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan1
+251106-12:32:33.684691 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan1
+251106-12:32:33.692440 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan2
+251106-12:32:33.704958 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan2
+251106-12:32:33.711702 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan2
+251106-12:32:33.722234 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan2
+251106-12:32:33.728528 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan3
+251106-12:32:33.738542 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan3
+251106-12:32:33.744534 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan3
+251106-12:32:33.753796 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan3
+251106-12:32:33.761128 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan4
+251106-12:32:33.769953 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan4
+251106-12:32:33.777185 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan4
+251106-12:32:33.783401 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan4
+251106-12:32:33.791374 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan5
+251106-12:32:33.802689 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan5
+251106-12:32:33.809961 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan5
+251106-12:32:33.823207 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan5
+251106-12:32:33.831102 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan6
+251106-12:32:33.843820 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan6
+251106-12:32:33.850826 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan6
+251106-12:32:33.857119 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan6
+251106-12:32:33.863102 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan7
+251106-12:32:33.873530 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan7
+251106-12:32:33.879221 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan7
+251106-12:32:33.887380 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan7
+251106-12:32:33.895867 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan8
+251106-12:32:33.908552 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan8
+251106-12:32:33.914947 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan8
+251106-12:32:33.923589 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan8
+251106-12:32:33.931135 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan9
+251106-12:32:33.942378 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan9
+251106-12:32:33.949787 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan9
+251106-12:32:33.958074 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan9
+251106-12:32:33.964546 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan10
+251106-12:32:33.982565 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan10
+251106-12:32:33.988186 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan10
+251106-12:32:33.995189 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan10
+251106-12:32:34.003308 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan11
+251106-12:32:34.016583 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan11
+251106-12:32:34.027264 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan11
+251106-12:32:34.034981 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan11
+251106-12:32:34.049556 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan12
+251106-12:32:34.068024 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan12
+251106-12:32:34.078303 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan12
+251106-12:32:34.089329 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan12
+251106-12:32:34.109456 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan13
+251106-12:32:34.125400 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan13
+251106-12:32:34.133597 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan13
+251106-12:32:34.144794 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan13
+251106-12:32:34.157064 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan14
+251106-12:32:34.175953 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan14
+251106-12:32:34.191294 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan14
+251106-12:32:34.203853 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan14
+251106-12:32:34.209288 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan15
+251106-12:32:34.223252 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan15
+251106-12:32:34.233334 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan15
+251106-12:32:34.244609 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan15
+251106-12:32:34.251721 [RGService,info,20607]  - - - uci_cmd:17:uci del_list dhcp.@dnsmasq[0].interface=lan16
+251106-12:32:34.264089 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.lan16
+251106-12:32:34.275525 [RGService,info,20607]  - - - message_call_dbus:234:uci del dhcp.lan16
+251106-12:32:34.282782 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.wan16
+251106-12:32:34.314131 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge1_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.319044 [RGService,info,20607]  - - - do_system:27:do_system: sed -i '/bridge2_mtkbr/d' /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.323433 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge3_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.327602 [RGService,info,20607]  - - - do_system:27:do_system: sed -i '/bridge4_mtkbr/d' /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.332276 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge5_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.337643 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge6_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.340871 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge7_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.343785 [RGService,info,20607]  - - - do_system:27:do_system: sed -i '/bridge8_mtkbr/d' /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.346726 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge9_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.351205 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge10_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.355423 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge11_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.361351 [RGService,info,20607]  - - - do_system:32:do_system: sed -i '/bridge12_mtkbr/d' /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.364470 [RGService,info,20607]  - - - do_system:27:do_system: sed -i '/bridge13_mtkbr/d' /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.368868 [RGService,info,20607]  - - - do_system:27:do_system: sed -i '/bridge14_mtkbr/d' /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.371793 [RGService,info,20607]  - - - do_system:27:do_system: sed -i '/bridge15_mtkbr/d' /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.374729 [RGService,info,20607]  - - - do_system:27:do_system: sed -i '/bridge16_mtkbr/d' /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.377847 [RGService,info,20607]  - - - do_system:32:do_system: echo "289 bridge1_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.380607 [RGService,info,20607]  - - - do_system:32:do_system: echo "290 bridge2_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.383027 [RGService,info,20607]  - - - do_system:32:do_system: echo "291 bridge3_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.387261 [RGService,info,20607]  - - - do_system:32:do_system: echo "292 bridge4_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.395283 [RGService,info,20607]  - - - do_system:27:do_system: echo "293 bridge5_mtkbr" >> /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.400165 [RGService,info,20607]  - - - do_system:32:do_system: echo "294 bridge6_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.402898 [RGService,info,20607]  - - - do_system:32:do_system: echo "295 bridge7_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.405502 [RGService,info,20607]  - - - do_system:32:do_system: echo "296 bridge8_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.408630 [RGService,info,20607]  - - - do_system:32:do_system: echo "297 bridge9_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.411603 [RGService,info,20607]  - - - do_system:32:do_system: echo "298 bridge10_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.414815 [RGService,info,20607]  - - - do_system:32:do_system: echo "299 bridge11_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.417151 [RGService,info,20607]  - - - do_system:32:do_system: echo "300 bridge12_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.420562 [RGService,info,20607]  - - - do_system:32:do_system: echo "301 bridge13_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.423403 [RGService,info,20607]  - - - do_system:32:do_system: echo "302 bridge14_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.426059 [RGService,info,20607]  - - - do_system:32:do_system: echo "303 bridge15_mtkbr" >> /etc/iproute2/rt_tables, result is success.
+
+251106-12:32:34.428979 [RGService,info,20607]  - - - do_system:27:do_system: echo "304 bridge16_mtkbr" >> /etc/iproute2/rt_tables, result is unsuccess.
+
+251106-12:32:34.429025 [RGService,info,20607]  - - - message_call_dbus:234:uci del network.globals
+251106-12:32:34.480709 [RGService,notice,20607]  - - - getAPNByServiceType:1300:getAPNByServiceType: result is false.
+251106-12:32:34.521443 [RGService,notice,20607]  - - - getAPNByServiceType:1300:getAPNByServiceType: result is false.
+251106-12:32:34.983468 [RGService,debug,20607]  - - - checkBridgeConfigValid:428:1: AvailableItf 0
+251106-12:32:35.123098 [RGService,info,20607]  - - - do_system:27:do_system: ebtables -t nat -D PREROUTING -j WebAccess, result is unsuccess.
+
+251106-12:32:35.144370 [RGService,info,20607]  - - - do_system:32:do_system: ebtables -t nat -N WebAccess, result is success.
+
+251106-12:32:35.157670 [RGService,info,20607]  - - - do_system:32:do_system: ebtables -t nat -A PREROUTING -j WebAccess, result is success.
+
+251106-12:32:35.160191 [RGService,debug,20607]  - - - getProduct:62:Product:5GGW3-OMNI-1 ProductType:0
+
+251106-12:32:35.160429 [RGService,debug,20607]  - - - SCMNOPID:112:SCMNOPID FWAG 
+
+251106-12:32:35.185504 [RGService,info,20607]  - - - do_system:27:do_system: echo >/etc/umdns/mqtt.json, result is unsuccess.
+
+251106-12:32:35.186533 [RGService,info,20607]  - - - checkIf5GReceiver:742:checkIf5GReceiver 5GGW3-OMNI-1
+251106-12:32:35.396838 [RGService,info,20607]  - - - addDHCPOption60:219:GetUSIMInfo imsi 0,iccid 0 strlen 1
+
+251106-12:32:35.423115 [RGService,debug,20607]  - - - addDHCPOption60:222:addSendOption60 get cellular info failed
+
+251106-12:32:35.423156 [RGService,info,20607]  - - - addDHCPOption12:326:addSendOption12 enter
+
+251106-12:32:35.726400 [RGService,debug,20215]  - - - rgw_setWan:3216:Wan set Message received
+
+251106-12:32:35.726444 [RGService,debug,20215]  - - - dumpWanInfo:2826:wan add or edit:
+
+251106-12:32:35.726468 [RGService,debug,20215]  - - - dumpWanInfo:2827:wanId                         :10101
+
+251106-12:32:35.726492 [RGService,debug,20215]  - - - dumpWanInfo:2828:wanAction                     :1
+
+251106-12:32:35.726515 [RGService,debug,20215]  - - - dumpWanInfo:2829:ipv4ConnStatus                :2
+
+251106-12:32:35.726538 [RGService,debug,20215]  - - - dumpWanInfo:2830:ipv6ConnStatus                :4
+
+251106-12:32:35.726574 [RGService,debug,20215]  - - - dumpWanInfo:2831:connectionType                :IP_Routed
+
+251106-12:32:35.726598 [RGService,debug,20215]  - - - dumpWanInfo:2832:ipMode                        :1
+
+251106-12:32:35.726620 [RGService,debug,20215]  - - - dumpWanInfo:2833:isEnabled                     :1
+
+251106-12:32:35.726643 [RGService,debug,20215]  - - - dumpWanInfo:2834:addrType                      :static
+
+251106-12:32:35.726666 [RGService,debug,20215]  - - - dumpWanInfo:2835:mtu                           :1500
+
+251106-12:32:35.726689 [RGService,debug,20215]  - - - dumpWanInfo:2836:services                      :TR069,INTERNET
+
+251106-12:32:35.726711 [RGService,debug,20215]  - - - dumpWanInfo:2837:itfName                       :eth0
+
+251106-12:32:35.726734 [RGService,debug,20215]  - - - dumpWanInfo:2838:ipv4Addr                      :192.168.0.175
+
+251106-12:32:35.726757 [RGService,debug,20215]  - - - dumpWanInfo:2839:ipv4Mask                      :255.255.255.0
+
+251106-12:32:35.726780 [RGService,debug,20215]  - - - dumpWanInfo:2840:ipv4Gateway                   :192.168.0.205
+
+251106-12:32:35.726803 [RGService,debug,20215]  - - - dumpWanInfo:2841:ipv4Dns                       :192.168.0.205
+
+251106-12:32:35.726826 [RGService,debug,20215]  - - - dumpWanInfo:2842:ipv6PrefixOrigin              :PrefixDelegation
+
+251106-12:32:35.726848 [RGService,debug,20215]  - - - dumpWanInfo:2843:ipv6Prefix                    :
+
+251106-12:32:35.726871 [RGService,debug,20215]  - - - dumpWanInfo:2844:ipv6AddrOrigin                :AutoConfigured
+
+251106-12:32:35.726894 [RGService,debug,20215]  - - - dumpWanInfo:2845:ipv6Addr                      :
+
+251106-12:32:35.726916 [RGService,debug,20215]  - - - dumpWanInfo:2846:ipv6Gateway                   :
+
+251106-12:32:35.726939 [RGService,debug,20215]  - - - dumpWanInfo:2847:ipv6Dns                       :
+
+251106-12:32:35.726962 [RGService,debug,20215]  - - - dumpWanInfo:2848:name                          :EthWanItf_1
+
+251106-12:32:35.726984 [RGService,debug,20215]  - - - dumpWanInfo:2849:ApnIndex                      :0
+
+251106-12:32:35.727007 [RGService,debug,20215]  - - - rgw_setWan:3308:WAN_EDIT
+
+251106-12:32:35.727029 [RGService,debug,20215]  - - - rgw_setWan:3312:dump old WanInfo.
+
+251106-12:32:35.727051 [RGService,debug,20215]  - - - dumpWanInfo:2826:wan add or edit:
+
+251106-12:32:35.727073 [RGService,debug,20215]  - - - dumpWanInfo:2827:wanId                         :10101
+
+251106-12:32:35.727096 [RGService,debug,20215]  - - - dumpWanInfo:2828:wanAction                     :3
+
+251106-12:32:35.727119 [RGService,debug,20215]  - - - dumpWanInfo:2829:ipv4ConnStatus                :4
+
+251106-12:32:35.727141 [RGService,debug,20215]  - - - dumpWanInfo:2830:ipv6ConnStatus                :4
+
+251106-12:32:35.727164 [RGService,debug,20215]  - - - dumpWanInfo:2831:connectionType                :IP_Routed
+
+251106-12:32:35.727186 [RGService,debug,20215]  - - - dumpWanInfo:2832:ipMode                        :1
+
+251106-12:32:35.727209 [RGService,debug,20215]  - - - dumpWanInfo:2833:isEnabled                     :1
+
+251106-12:32:35.727232 [RGService,debug,20215]  - - - dumpWanInfo:2834:addrType                      :static
+
+251106-12:32:35.727255 [RGService,debug,20215]  - - - dumpWanInfo:2835:mtu                           :1500
+
+251106-12:32:35.727277 [RGService,debug,20215]  - - - dumpWanInfo:2836:services                      :TR069,INTERNET
+
+251106-12:32:35.727300 [RGService,debug,20215]  - - - dumpWanInfo:2837:itfName                       :eth0
+
+251106-12:32:35.727323 [RGService,debug,20215]  - - - dumpWanInfo:2838:ipv4Addr                      :192.168.0.175
+
+251106-12:32:35.727346 [RGService,debug,20215]  - - - dumpWanInfo:2839:ipv4Mask                      :255.255.255.0
+
+251106-12:32:35.727369 [RGService,debug,20215]  - - - dumpWanInfo:2840:ipv4Gateway                   :192.168.0.205
+
+251106-12:32:35.727485 [RGService,debug,20215]  - - - dumpWanInfo:2841:ipv4Dns                       :192.168.0.205
+
+251106-12:32:35.727531 [RGService,debug,20215]  - - - dumpWanInfo:2842:ipv6PrefixOrigin              :PrefixDelegation
+
+251106-12:32:35.727555 [RGService,debug,20215]  - - - dumpWanInfo:2843:ipv6Prefix                    :
+
+251106-12:32:35.727578 [RGService,debug,20215]  - - - dumpWanInfo:2844:ipv6AddrOrigin                :AutoConfigured
+
+251106-12:32:35.727601 [RGService,debug,20215]  - - - dumpWanInfo:2845:ipv6Addr                      :
+
+251106-12:32:35.727624 [RGService,debug,20215]  - - - dumpWanInfo:2846:ipv6Gateway                   :
+
+251106-12:32:35.727646 [RGService,debug,20215]  - - - dumpWanInfo:2847:ipv6Dns                       :
+
+251106-12:32:35.727669 [RGService,debug,20215]  - - - dumpWanInfo:2848:name                          :EthWanItf_1
+
+251106-12:32:35.727692 [RGService,debug,20215]  - - - dumpWanInfo:2849:ApnIndex                      :0
+
+251106-12:32:35.727719 [RGService,debug,20215]  - - - rgw_callSysCmd:89:delWanUci -> uci delete network.EthWanItf_1
+
+251106-12:32:35.730592 [RGService,debug,20215]  - - - rgw_callSysCmd:89:delWanUci -> uci commit network
+
+251106-12:32:35.733625 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1='interface'
+
+251106-12:32:35.737643 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.proto='static'
+
+251106-12:32:35.741735 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.accesstype='mipc'
+
+251106-12:32:35.745156 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.ifname='eth0'
+
+251106-12:32:35.751935 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.ipaddr='192.168.0.175'
+
+251106-12:32:35.759573 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.netmask='255.255.255.0'
+
+251106-12:32:35.762932 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.gateway='192.168.0.205'
+
+251106-12:32:35.767907 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.dns='192.168.0.205'
+
+251106-12:32:35.771385 [RGService,debug,20215]  - - - rgw_checkIfTMO:1662:Product is 5GGW3-OMNI-1
+
+251106-12:32:35.771440 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.mtu='1500'
+
+251106-12:32:35.775292 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.disabled=1
+
+251106-12:32:35.779077 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.auto='true'
+
+251106-12:32:35.782846 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.auto='true'
+
+251106-12:32:35.789188 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.defaultroute=1
+
+251106-12:32:35.793595 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci commit network
+
+251106-12:32:35.796787 [RGService,debug,20215]  - - - rgw_setWan:3382:set ethernet wan name=EthWanItf_1 services=TR069,INTERNET wan->itfName eth0 
+
+251106-12:32:35.796841 [RGService,debug,20215]  - - - rgwd_handleEthWanIp:3092:add interface eth0 IP 192.168.0.175, ipv4Mask 255.255.255.0, ipv4Gateway 192.168.0.205
+
+251106-12:32:35.796868 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgwd_handleEthWanIp -> ifconfig eth0 192.168.0.175 netmask 255.255.255.0
+
+251106-12:32:35.799954 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setEthDefaultRoute -> ip route del default
+
+251106-12:32:35.802619 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setEthDefaultRoute -> ip route add default dev eth0 via 192.168.0.205
+
+251106-12:32:35.806522 [RGService,debug,20215]  - - - rgw_setEthDefaultRoute:3010:not internet server do nothing, wan->services= TR069,INTERNET
+
+251106-12:32:35.808537 [RGService,debug,20215]  - - - rgw_getDnsmasqSection:355:dhcp.(null).(null) value:(null) p:0x5587f8ba60
+
+251106-12:32:35.808591 [RGService,debug,20215]  - - - rgw_getDnsmasqSection:361:s->type:dnsmasq name:cfg01411c
+
+251106-12:32:35.808641 [RGService,debug,20215]  - - - rgw_getDnsmasqSection:381:name:lan index:0
+
+251106-12:32:35.808672 [RGService,debug,20215]  - - - rgw_getDnsmasqSection:398:index:0 dnsmasq instance change from:->cfg01411c
+
+251106-12:32:35.808733 [RGService,debug,20215]  - - - rgw_callSysCmd:89:ethWanDelDnsServer -> uci del dhcp.cfg01411c.server
+
+251106-12:32:35.812421 [RGService,debug,20215]  - - - rgw_callSysCmd:89:ethWanDelDnsServer -> uci commit dhcp
+
+251106-12:32:35.815922 [RGService,debug,20215]  - - - ethWanSetDnsServer:2931:nameserver ptr:192.168.0.205
+
+251106-12:32:35.815977 [RGService,debug,20215]  - - - rgw_callSysCmd:89:ethWanSetDnsServer -> uci add_list dhcp.cfg01411c.server='192.168.0.205'
+
+251106-12:32:35.818728 [RGService,debug,20215]  - - - rgw_callSysCmd:89:ethWanSetDnsServer -> uci commit dhcp
+
+251106-12:32:35.821995 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_delLanDhcp -> uci delete dhcp.lan.dns
+
+251106-12:32:35.824573 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_delLanDhcp -> uci commit dhcp
+
+251106-12:32:35.827420 [RGService,debug,20215]  - - - RouteModeSetDnsServer:2376:failed in checking for DATA APN route mode
+
+251106-12:32:35.827480 [RGService,debug,20215]  - - - rgw_callSysCmd:89:wanUciReload -> ubus call network reload
+
+251106-12:32:35.831818 [RGService,debug,20215]  - - - rgw_callSysCmd:89:dnsmasqRestart -> /etc/init.d/dnsmasq restart
+
+251106-12:32:36.342157 [RGService,debug,20215]  - - - rgw_setWan:3423:dnsmasq restart
+
+251106-12:32:36.342205 [RGService,debug,20215]  - - - handleTR069WanInfo:4323:wan services:TR069,INTERNET, not OAM
+
+251106-12:32:36.342232 [RGService,debug,20215]  - - - handleWanInfo:4382:wan services:TR069,INTERNET
+
+251106-12:32:36.342258 [RGService,debug,20215]  - - - rgw_callSysCmd:89:handleWanInfo -> ifconfig eth0 netmask 255.255.255.0
+
+251106-12:32:36.344784 [RGService,notice,20215]  - - - appsPm_handleWanRelatedPortMapping:926:Enter. wanId=65793, action=0
+251106-12:32:36.344832 [RGService,info,20215]  - - - appsPm_handleWanRelatedPortMapping:964:Exit.
+251106-12:32:36.344923 [RGService,info,20215]  - - - appsPt_handleWanRelatedPortTriggering:586:Enter. wanId=65793, action=0
+251106-12:32:36.344947 [RGService,info,20215]  - - - appsPt_handleWanRelatedPortTriggering:621:Exit.
+251106-12:32:36.344972 [RGService,debug,20215]  - - - appsL3FwdRule_handleWanRelatedL3FwdRule:349:Enter. wanId=65793, action=0
+251106-12:32:36.344995 [RGService,debug,20215]  - - - appsL3FwdRule_handleWanRelatedL3FwdRule:374:Exit.
+251106-12:32:36.345025 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> uci set dhcp.lan.dhcpv6_pd='0'
+
+251106-12:32:36.347908 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> uci commit dhcp
+
+251106-12:32:36.351147 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> kill -HUP $(pidof odhcpd)
+
+251106-12:32:36.372909 [RGService,debug,20215]  - - - findIncludeIPTVWan:3881:wan size:10
+
+251106-12:32:36.372960 [RGService,debug,20215]  - - - handleIncludeIPTVWanInfo:4306:find no IPTV wan.
+
+251106-12:32:36.372985 [RGService,debug,20215]  - - - rgw_setMcproxy:22:be ready to run the Func:[rgw_setMcproxy]
+251106-12:32:36.373011 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy_file.disabled='1'
+
+251106-12:32:36.375958 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy.disabled='1'
+
+251106-12:32:36.379014 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy.protocol='IGMPV3'
+
+251106-12:32:36.382064 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.@instance[0].disabled='1'
+
+251106-12:32:36.385661 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci commit mcproxy
+
+251106-12:32:36.389600 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> /etc/init.d/mcproxy stop
+
+251106-12:32:36.444049 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> echo '0' > /sys/class/net/br-lan/bridge/multicast_querier
+
+251106-12:32:36.446590 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> echo '0' > /sys/class/net/br-lan/bridge/multicast_snooping
+
+251106-12:32:36.449651 [RGService,debug,20215]  - - - rgw_callSysCmd:89:lanhostdRestart -> killall lanhostd
+
+251106-12:32:36.472416 [RGService,debug,20215]  - - - IPPassthroughResetItf:1417:old_wan:[][][][][0]act[3]
+
+251106-12:32:36.472458 [RGService,debug,20215]  - - - IPPassthroughResetItf:1444:restart_lan[0]ethx[0]old_ethx[0]old_ethx1[0]
+
+251106-12:32:36.472486 [RGService,debug,20215]  - - - rgw_callSysCmd:89:IPPassthroughResetItf -> /etc/init.d/odhcpd restart
+
+251106-12:32:36.536798 [RGService,debug,20215]  - - - ResetWifiItf:2539:wanAction:1, services:TR069,INTERNET check fail
+
+251106-12:32:36.536849 [RGService,debug,20215]  - - - rgw_setWan:3533:ApnIndex is 0
+
+251106-12:32:37.993884 [RGService,info,20607]  - - - initcfg:846:initcfg done
+251106-12:32:38.078226 [RGService,info,20607]  - - - checkIf5GReceiver:742:checkIf5GReceiver 5GGW3-OMNI-1
+251106-12:32:38.078267 [RGService,info,20607]  - - - updateDHCPCMD:621:updateDHCPCMD vlanId : 1
+251106-12:32:38.470858 [RGService,info,20607]  - - - addDHCPOption60:219:GetUSIMInfo imsi 0,iccid 0 strlen 1
+
+251106-12:32:38.542184 [RGService,info,20607]  - - - addDHCPOption60:309:addDHCPOption60 ,1.2202.00.0287,NA,0,0,oam+0.0.0.0,oam+::0,payload+0.0.0.0,payload+::0
+
+251106-12:32:38.696975 [RGService,info,20607]  - - - CreateOption125:505:CreateOption125: oui 0106413446433737 len 6
+251106-12:32:38.697026 [RGService,info,20607]  - - - CreateOption125:520:CreateOption125: sn 020c4c504c323234333030374134,len 12
+251106-12:32:38.697058 [RGService,info,20607]  - - - CreateOption125:535:CreateOption125: pc 03083354473031373937 len 8
+251106-12:32:38.779372 [RGService,info,20607]  - - - CreateOption125:539:CreateOption125: enterprise 3561
+251106-12:32:38.779416 [RGService,info,20607]  - - - CreateOption125:553:CreateOption125: optionData  -x 0x7d:00000de9200106413446433737020c4c504c32323433303037413403083354473031373937
+251106-12:32:39.110097 [RGService,info,20607]  - - - checkIf5GReceiver:742:checkIf5GReceiver 5GGW3-OMNI-1
+251106-12:32:39.110137 [RGService,info,20607]  - - - InitBridges:2491:Init Bridges finish.
+251106-12:32:39.110209 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /Device/Modem/State/Cellular/AccessPoint/#
+251106-12:32:39.110732 [RGService,info,7572]  - - - AppSubscribeCallback:57:Subscribed (mid: 1): 2
+
+251106-12:32:39.120380 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /Device/Modem/State/SIM
+251106-12:32:39.120865 [RGService,info,7572]  - - - AppSubscribeCallback:57:Subscribed (mid: 2): 2
+
+251106-12:32:39.130609 [RGService,info,20607]  - - - subTopics:125:Subscribe Mqtt Topic: /Device/Service/LogicalLED/SIM
+251106-12:32:39.131097 [RGService,info,7572]  - - - AppSubscribeCallback:57:Subscribed (mid: 3): 2
+
+251106-12:32:39.802680 [RGService,info,7572]  - - - AppMessageCallback:82:Message mid: 1, topic: /Device/Modem/State/SIM, payloadlen: 224
+
+251106-12:32:39.802759 [RGService,info,7572]  - - - AppMessageCallback:82:Message mid: 2, topic: /Device/Service/LogicalLED/SIM, payloadlen: 141
+
+251106-12:32:39.802789 [RGService,info,7572]  - - - dealMsg:26:dhcpclient dealMsg enter
+251106-12:32:39.803796 [RGService,info,7572]  - - - checkIf5GReceiver:742:checkIf5GReceiver 5GGW3-OMNI-1
+251106-12:32:42.298519 [RGService,debug,20215]  - - - rgw_setWan:3216:Wan set Message received
+
+251106-12:32:42.298563 [RGService,debug,20215]  - - - dumpWanInfo:2826:wan add or edit:
+
+251106-12:32:42.298588 [RGService,debug,20215]  - - - dumpWanInfo:2827:wanId                         :10101
+
+251106-12:32:42.298612 [RGService,debug,20215]  - - - dumpWanInfo:2828:wanAction                     :1
+
+251106-12:32:42.298636 [RGService,debug,20215]  - - - dumpWanInfo:2829:ipv4ConnStatus                :2
+
+251106-12:32:42.298660 [RGService,debug,20215]  - - - dumpWanInfo:2830:ipv6ConnStatus                :4
+
+251106-12:32:42.298684 [RGService,debug,20215]  - - - dumpWanInfo:2831:connectionType                :IP_Routed
+
+251106-12:32:42.298724 [RGService,debug,20215]  - - - dumpWanInfo:2832:ipMode                        :1
+
+251106-12:32:42.298749 [RGService,debug,20215]  - - - dumpWanInfo:2833:isEnabled                     :1
+
+251106-12:32:42.298773 [RGService,debug,20215]  - - - dumpWanInfo:2834:addrType                      :static
+
+251106-12:32:42.298796 [RGService,debug,20215]  - - - dumpWanInfo:2835:mtu                           :1500
+
+251106-12:32:42.298820 [RGService,debug,20215]  - - - dumpWanInfo:2836:services                      :TR069,INTERNET
+
+251106-12:32:42.298844 [RGService,debug,20215]  - - - dumpWanInfo:2837:itfName                       :eth0
+
+251106-12:32:42.298867 [RGService,debug,20215]  - - - dumpWanInfo:2838:ipv4Addr                      :192.168.0.175
+
+251106-12:32:42.298891 [RGService,debug,20215]  - - - dumpWanInfo:2839:ipv4Mask                      :255.255.255.0
+
+251106-12:32:42.298915 [RGService,debug,20215]  - - - dumpWanInfo:2840:ipv4Gateway                   :192.168.0.205
+
+251106-12:32:42.298939 [RGService,debug,20215]  - - - dumpWanInfo:2841:ipv4Dns                       :192.168.0.205
+
+251106-12:32:42.298962 [RGService,debug,20215]  - - - dumpWanInfo:2842:ipv6PrefixOrigin              :PrefixDelegation
+
+251106-12:32:42.298986 [RGService,debug,20215]  - - - dumpWanInfo:2843:ipv6Prefix                    :
+
+251106-12:32:42.299009 [RGService,debug,20215]  - - - dumpWanInfo:2844:ipv6AddrOrigin                :AutoConfigured
+
+251106-12:32:42.299033 [RGService,debug,20215]  - - - dumpWanInfo:2845:ipv6Addr                      :
+
+251106-12:32:42.299056 [RGService,debug,20215]  - - - dumpWanInfo:2846:ipv6Gateway                   :
+
+251106-12:32:42.299079 [RGService,debug,20215]  - - - dumpWanInfo:2847:ipv6Dns                       :
+
+251106-12:32:42.299103 [RGService,debug,20215]  - - - dumpWanInfo:2848:name                          :EthWanItf_1
+
+251106-12:32:42.299127 [RGService,debug,20215]  - - - dumpWanInfo:2849:ApnIndex                      :0
+
+251106-12:32:42.299150 [RGService,debug,20215]  - - - rgw_setWan:3308:WAN_EDIT
+
+251106-12:32:42.299173 [RGService,debug,20215]  - - - rgw_setWan:3312:dump old WanInfo.
+
+251106-12:32:42.299196 [RGService,debug,20215]  - - - dumpWanInfo:2826:wan add or edit:
+
+251106-12:32:42.299220 [RGService,debug,20215]  - - - dumpWanInfo:2827:wanId                         :10101
+
+251106-12:32:42.299243 [RGService,debug,20215]  - - - dumpWanInfo:2828:wanAction                     :1
+
+251106-12:32:42.299267 [RGService,debug,20215]  - - - dumpWanInfo:2829:ipv4ConnStatus                :2
+
+251106-12:32:42.299290 [RGService,debug,20215]  - - - dumpWanInfo:2830:ipv6ConnStatus                :4
+
+251106-12:32:42.299313 [RGService,debug,20215]  - - - dumpWanInfo:2831:connectionType                :IP_Routed
+
+251106-12:32:42.299337 [RGService,debug,20215]  - - - dumpWanInfo:2832:ipMode                        :1
+
+251106-12:32:42.299360 [RGService,debug,20215]  - - - dumpWanInfo:2833:isEnabled                     :1
+
+251106-12:32:42.299384 [RGService,debug,20215]  - - - dumpWanInfo:2834:addrType                      :static
+
+251106-12:32:42.299407 [RGService,debug,20215]  - - - dumpWanInfo:2835:mtu                           :1500
+
+251106-12:32:42.299431 [RGService,debug,20215]  - - - dumpWanInfo:2836:services                      :TR069,INTERNET
+
+251106-12:32:42.299454 [RGService,debug,20215]  - - - dumpWanInfo:2837:itfName                       :eth0
+
+251106-12:32:42.299478 [RGService,debug,20215]  - - - dumpWanInfo:2838:ipv4Addr                      :192.168.0.175
+
+251106-12:32:42.299502 [RGService,debug,20215]  - - - dumpWanInfo:2839:ipv4Mask                      :255.255.255.0
+
+251106-12:32:42.299525 [RGService,debug,20215]  - - - dumpWanInfo:2840:ipv4Gateway                   :192.168.0.205
+
+251106-12:32:42.299549 [RGService,debug,20215]  - - - dumpWanInfo:2841:ipv4Dns                       :192.168.0.205
+
+251106-12:32:42.299573 [RGService,debug,20215]  - - - dumpWanInfo:2842:ipv6PrefixOrigin              :PrefixDelegation
+
+251106-12:32:42.299596 [RGService,debug,20215]  - - - dumpWanInfo:2843:ipv6Prefix                    :
+
+251106-12:32:42.299629 [RGService,debug,20215]  - - - dumpWanInfo:2844:ipv6AddrOrigin                :AutoConfigured
+
+251106-12:32:42.299653 [RGService,debug,20215]  - - - dumpWanInfo:2845:ipv6Addr                      :
+
+251106-12:32:42.299677 [RGService,debug,20215]  - - - dumpWanInfo:2846:ipv6Gateway                   :
+
+251106-12:32:42.299700 [RGService,debug,20215]  - - - dumpWanInfo:2847:ipv6Dns                       :
+
+251106-12:32:42.299724 [RGService,debug,20215]  - - - dumpWanInfo:2848:name                          :EthWanItf_1
+
+251106-12:32:42.299748 [RGService,debug,20215]  - - - dumpWanInfo:2849:ApnIndex                      :0
+
+251106-12:32:42.299775 [RGService,debug,20215]  - - - rgw_callSysCmd:89:delWanUci -> uci delete network.EthWanItf_1
+
+251106-12:32:42.306379 [RGService,debug,20215]  - - - rgw_callSysCmd:89:delWanUci -> uci commit network
+
+251106-12:32:42.319082 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1='interface'
+
+251106-12:32:42.321911 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.proto='static'
+
+251106-12:32:42.324623 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.accesstype='mipc'
+
+251106-12:32:42.328655 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.ifname='eth0'
+
+251106-12:32:42.334106 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.ipaddr='192.168.0.175'
+
+251106-12:32:42.336773 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.netmask='255.255.255.0'
+
+251106-12:32:42.339563 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.gateway='192.168.0.205'
+
+251106-12:32:42.342680 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.dns='192.168.0.205'
+
+251106-12:32:42.350278 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.mtu='1500'
+
+251106-12:32:42.355489 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.disabled=1
+
+251106-12:32:42.358316 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.auto='true'
+
+251106-12:32:42.361278 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.auto='true'
+
+251106-12:32:42.364146 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci set network.EthWanItf_1.defaultroute=1
+
+251106-12:32:42.369561 [RGService,debug,20215]  - - - rgw_callSysCmd:89:addWanUci -> uci commit network
+
+251106-12:32:42.372770 [RGService,debug,20215]  - - - rgw_setWan:3382:set ethernet wan name=EthWanItf_1 services=TR069,INTERNET wan->itfName eth0 
+
+251106-12:32:42.372817 [RGService,debug,20215]  - - - rgwd_handleEthWanIp:3092:add interface eth0 IP 192.168.0.175, ipv4Mask 255.255.255.0, ipv4Gateway 192.168.0.205
+
+251106-12:32:42.372846 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgwd_handleEthWanIp -> ifconfig eth0 192.168.0.175 netmask 255.255.255.0
+
+251106-12:32:42.378026 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setEthDefaultRoute -> ip route del default
+
+251106-12:32:42.380769 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setEthDefaultRoute -> ip route add default dev eth0 via 192.168.0.205
+
+251106-12:32:42.384604 [RGService,debug,20215]  - - - rgw_setEthDefaultRoute:3010:not internet server do nothing, wan->services= TR069,INTERNET
+
+251106-12:32:42.384656 [RGService,debug,20215]  - - - rgw_callSysCmd:89:ethWanDelDnsServer -> uci del dhcp.cfg01411c.server
+
+251106-12:32:42.388129 [RGService,debug,20215]  - - - rgw_callSysCmd:89:ethWanDelDnsServer -> uci commit dhcp
+
+251106-12:32:42.391872 [RGService,debug,20215]  - - - ethWanSetDnsServer:2931:nameserver ptr:192.168.0.205
+
+251106-12:32:42.391925 [RGService,debug,20215]  - - - rgw_callSysCmd:89:ethWanSetDnsServer -> uci add_list dhcp.cfg01411c.server='192.168.0.205'
+
+251106-12:32:42.394831 [RGService,debug,20215]  - - - rgw_callSysCmd:89:ethWanSetDnsServer -> uci commit dhcp
+
+251106-12:32:42.398935 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_delLanDhcp -> uci delete dhcp.lan.dns
+
+251106-12:32:42.401836 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_delLanDhcp -> uci commit dhcp
+
+251106-12:32:42.406469 [RGService,debug,20215]  - - - RouteModeSetDnsServer:2376:failed in checking for DATA APN route mode
+
+251106-12:32:42.406521 [RGService,debug,20215]  - - - rgw_callSysCmd:89:wanUciReload -> ubus call network reload
+
+251106-12:32:42.423975 [RGService,debug,20215]  - - - rgw_callSysCmd:89:dnsmasqRestart -> /etc/init.d/dnsmasq restart
+
+251106-12:32:43.096664 [RGService,debug,20215]  - - - rgw_setWan:3423:dnsmasq restart
+
+251106-12:32:43.096715 [RGService,debug,20215]  - - - handleTR069WanInfo:4323:wan services:TR069,INTERNET, not OAM
+
+251106-12:32:43.096741 [RGService,debug,20215]  - - - handleWanInfo:4382:wan services:TR069,INTERNET
+
+251106-12:32:43.096768 [RGService,debug,20215]  - - - rgw_callSysCmd:89:handleWanInfo -> ifconfig eth0 netmask 255.255.255.0
+
+251106-12:32:43.099452 [RGService,notice,20215]  - - - appsPm_handleWanRelatedPortMapping:926:Enter. wanId=65793, action=1
+251106-12:32:43.099504 [RGService,info,20215]  - - - appsPm_handleWanRelatedPortMapping:964:Exit.
+251106-12:32:43.099535 [RGService,info,20215]  - - - appsPt_handleWanRelatedPortTriggering:586:Enter. wanId=65793, action=1
+251106-12:32:43.099564 [RGService,info,20215]  - - - appsPt_handleWanRelatedPortTriggering:621:Exit.
+251106-12:32:43.099595 [RGService,debug,20215]  - - - appsL3FwdRule_handleWanRelatedL3FwdRule:349:Enter. wanId=65793, action=1
+251106-12:32:43.099622 [RGService,debug,20215]  - - - appsL3FwdRule_handleWanRelatedL3FwdRule:374:Exit.
+251106-12:32:43.099652 [RGService,notice,20215]  - - - appsPm_handleWanRelatedPortMapping:926:Enter. wanId=65793, action=0
+251106-12:32:43.099679 [RGService,info,20215]  - - - appsPm_handleWanRelatedPortMapping:964:Exit.
+251106-12:32:43.099708 [RGService,info,20215]  - - - appsPt_handleWanRelatedPortTriggering:586:Enter. wanId=65793, action=0
+251106-12:32:43.099736 [RGService,info,20215]  - - - appsPt_handleWanRelatedPortTriggering:621:Exit.
+251106-12:32:43.099765 [RGService,debug,20215]  - - - appsL3FwdRule_handleWanRelatedL3FwdRule:349:Enter. wanId=65793, action=0
+251106-12:32:43.099793 [RGService,debug,20215]  - - - appsL3FwdRule_handleWanRelatedL3FwdRule:374:Exit.
+251106-12:32:43.099830 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> uci set dhcp.lan.dhcpv6_pd='0'
+
+251106-12:32:43.102816 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> uci commit dhcp
+
+251106-12:32:43.107192 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpLanConfig -> kill -HUP $(pidof odhcpd)
+
+251106-12:32:43.128771 [RGService,debug,20215]  - - - findIncludeIPTVWan:3881:wan size:10
+
+251106-12:32:43.128823 [RGService,debug,20215]  - - - handleIncludeIPTVWanInfo:4306:find no IPTV wan.
+
+251106-12:32:43.128849 [RGService,debug,20215]  - - - rgw_setMcproxy:22:be ready to run the Func:[rgw_setMcproxy]
+251106-12:32:43.128876 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy_file.disabled='1'
+
+251106-12:32:43.133759 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy.disabled='1'
+
+251106-12:32:43.139010 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.mcproxy.protocol='IGMPV3'
+
+251106-12:32:43.142601 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci set mcproxy.@instance[0].disabled='1'
+
+251106-12:32:43.146209 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> uci commit mcproxy
+
+251106-12:32:43.150393 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> /etc/init.d/mcproxy stop
+
+251106-12:32:43.220578 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> echo '0' > /sys/class/net/br-lan/bridge/multicast_querier
+
+251106-12:32:43.224973 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setMcproxy -> echo '0' > /sys/class/net/br-lan/bridge/multicast_snooping
+
+251106-12:32:43.229451 [RGService,debug,20215]  - - - rgw_callSysCmd:89:lanhostdRestart -> killall lanhostd
+
+251106-12:32:43.252246 [RGService,debug,20215]  - - - IPPassthroughResetItf:1417:old_wan:[][][][][0]act[1]
+
+251106-12:32:43.252286 [RGService,debug,20215]  - - - IPPassthroughResetItf:1444:restart_lan[0]ethx[0]old_ethx[0]old_ethx1[0]
+
+251106-12:32:43.252313 [RGService,debug,20215]  - - - rgw_callSysCmd:89:IPPassthroughResetItf -> /etc/init.d/odhcpd restart
+
+251106-12:32:43.322005 [RGService,debug,20215]  - - - ResetWifiItf:2539:wanAction:1, services:TR069,INTERNET check fail
+
+251106-12:32:43.322057 [RGService,debug,20215]  - - - rgw_setWan:3533:ApnIndex is 0
+
+251106-13:03:19.278451 [RGService,debug,20215]  - - - rgw_setRoute:285:Enter rgw_setRoute.
+251106-13:03:19.278557 [RGService,debug,20215]  - - - isValidL3ForwardingParams:209:my_GatewayIPAddress is 192.168.0.205
+251106-13:03:19.278611 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_routeReloadUci -> ubus call network reload
+
+251106-13:03:19.283591 [RGService,debug,20215]  - - - rgw_setRoute:335:Exit.
+251106-13:08:37.015939 [RGService,debug,20215]  - - - rgw_setRoute:285:Enter rgw_setRoute.
+251106-13:08:37.015985 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_delIpRouteTable -> uci del network.nokia_1
+
+251106-13:08:37.018809 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_delIpRouteTable -> uci commit network
+
+251106-13:08:37.021339 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_delIpRouteTable -> ubus call network reload
+
+251106-13:08:37.026003 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_routeReloadUci -> ubus call network reload
+
+251106-13:08:37.030772 [RGService,debug,20215]  - - - rgw_setRoute:335:Exit.
+251106-13:12:41.436642 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1648:be ready to run the Func:[rgw_setLanIpIntfObject]
+251106-13:12:41.436703 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1663:buffer:{
+	"ifname":	"",
+	"ipaddr":	"192.168.1.1",
+	"netmask":	"255.255.255.0"
+}
+
+251106-13:12:41.437070 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1683:uci_lookup_ptr ok: network.lan.ifname
+
+251106-13:12:41.437116 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1687:jsonRaAttrs[0].key:ifname
+
+251106-13:12:41.437158 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1690:json_ra_attrs[0].key:ifname value:
+
+251106-13:12:41.437198 [RGService,warning,20215]  - - - rgw_setLanIpIntfObject:1696:i:0 uci_set option:ifname value:, skip empty
+
+251106-13:12:41.437236 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1687:jsonRaAttrs[1].key:ipaddr
+
+251106-13:12:41.437275 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1690:json_ra_attrs[1].key:ipaddr value:192.168.1.1
+
+251106-13:12:41.437320 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1706:i:1 uci_set option:ipaddr value:192.168.1.1
+
+251106-13:12:41.437358 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1687:jsonRaAttrs[2].key:netmask
+
+251106-13:12:41.437398 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1690:json_ra_attrs[2].key:netmask value:255.255.255.0
+
+251106-13:12:41.437440 [RGService,debug,20215]  - - - rgw_setLanIpIntfObject:1706:i:2 uci_set option:netmask value:255.255.255.0
+
+251106-13:12:41.438247 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setLanIpIntfObject -> ubus call network reload
+
+251106-13:12:41.459719 [RGService,info,7399]  - - - SmiExtMessageCallback:40:Message mid: 0, topic: /M259, payloadlen: 1010
+
+251106-13:12:41.459798 [RGService,info,7399]  - - - SmiExtMessageCallback:54:SmiExtMessage: actionTyep=3, iid=-1403091520, msgLength=974
+251106-13:12:41.512060 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:769:msg:{
+	"mode":	"server",
+	"minAddress":	"192.168.1.2",
+	"limit":	"253",
+	"subnetMask":	"255.255.255.0",
+	"dnsServers":	"",
+	"domainName":	"",
+	"ipRouters":	"",
+	"dhcpLeaseTime":	"86400s"
+}
+
+251106-13:12:41.512434 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:786:uci_lookup_ptr ok: dhcp.lan.dhcpv4 value:(null)
+
+251106-13:12:41.512491 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[0].key:mode value:server
+
+251106-13:12:41.512526 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:0 uci_set option:dhcpv4 value:server
+
+251106-13:12:41.512554 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[1].key:minAddress value:192.168.1.2
+
+251106-13:12:41.512584 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:1 uci_set option:start value:192.168.1.2
+
+251106-13:12:41.512612 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[2].key:limit value:253
+
+251106-13:12:41.512642 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:2 uci_set option:limit value:253
+
+251106-13:12:41.512670 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[3].key:subnetMask value:255.255.255.0
+
+251106-13:12:41.512700 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:3 uci_set option:netmask value:255.255.255.0
+
+251106-13:12:41.512728 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:792:json_ra_attrs[4].key:dhcpLeaseTime value:86400s
+
+251106-13:12:41.512758 [RGService,debug,20215]  - - - rgw_setDhcpv4Pool:801:i:4 uci_set option:leasetime value:86400s
+
+251106-13:12:41.513546 [RGService,debug,20215]  - - - rgw_callSysCmd:89:rgw_setDhcpv4Pool -> /etc/init.d/dnsmasq restart
+
+251106-20:59:11.089684 [RGService,info,7399]  - - - SmiExtMessageCallback:40:Message mid: 0, topic: /M382, payloadlen: 5584
+
+251106-20:59:11.089744 [RGService,info,7399]  - - - SmiExtMessageCallback:54:SmiExtMessage: actionTyep=3, iid=-1403091520, msgLength=5548
+251106-20:59:11.089806 [RGService,info,7399]  - - - setObj_OID_ACCESSPOINT:116:setObj_OID_ACCESSPOINT: modify apn, new service type is TR069,INTERNET, new workmode is RouteMode, old service type is TR069,INTERNET, old workmode is RouteMode.
+251106-20:59:27.864880 [RGService,info,7399]  - - - SmiExtMessageCallback:40:Message mid: 0, topic: /M382, payloadlen: 5584
+
+251106-20:59:27.864939 [RGService,info,7399]  - - - SmiExtMessageCallback:54:SmiExtMessage: actionTyep=3, iid=-1403091520, msgLength=5548
+251106-20:59:27.865006 [RGService,info,7399]  - - - setObj_OID_ACCESSPOINT:116:setObj_OID_ACCESSPOINT: modify apn, new service type is TR069,INTERNET, new workmode is RouteMode, old service type is TR069,INTERNET, old workmode is RouteMode.

@@ -1,0 +1,10 @@
+Package: mdlogger
+Version: 1.0-1
+Depends: libc, libstdcpp6, libccci, mipc, uci, libuci20130104
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/utils/mdlogger_mt6890
+SourceName: mdlogger
+Section: MTK Properties
+SourceDateEpoch: 1655707985
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 135479
+Description:  Modem logger daemon

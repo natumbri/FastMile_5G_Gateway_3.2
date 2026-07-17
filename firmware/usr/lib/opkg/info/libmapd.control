@@ -1,0 +1,10 @@
+Package: libmapd
+Version: 1.0
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/libs/wlan_daemon/libmapd
+SourceName: libmapd
+Section: libs
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 11698
+Description:  mtk mapd library

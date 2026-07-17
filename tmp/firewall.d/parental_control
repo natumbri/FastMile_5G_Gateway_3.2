@@ -1,0 +1,12 @@
+
+#------------parental control iptables rules--------------
+iptables -t filter -N FORWARD_PARENTCONTROL
+ip6tables -t filter -N FORWARD_PARENTCONTROL
+iptables -t filter -I FORWARD_PC -j FORWARD_PARENTCONTROL
+ip6tables -t filter -I FORWARD_PC -j FORWARD_PARENTCONTROL
+iptables -t filter -N PROFILE_1
+iptables -t filter -N PC_URLFILTER_1
+iptables -t filter -A FORWARD_PARENTCONTROL -j PROFILE_1
+ip6tables -t filter -N PROFILE_1
+ip6tables -t filter -N PC_URLFILTER_1
+ip6tables -t filter -A FORWARD_PARENTCONTROL -j PROFILE_1

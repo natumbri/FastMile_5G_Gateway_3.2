@@ -1,0 +1,5 @@
+#!/bin/sh
+target_file=$1".1"
+
+mv -f $1 $target_file
+

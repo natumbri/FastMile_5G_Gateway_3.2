@@ -1,0 +1,248 @@
+251106-12:32:01.738780 [SyncAgent,info,20369] sa_init_rdk_logger() success.
+251106-12:32:01.740851 [SyncAgent,notice,20369] sa_parse_configuration_file() read "AllInOne" success: 1
+251106-12:32:01.740893 [SyncAgent,notice,20369] sa_parse_configuration_file() read "SeparatedPlane" success: 1
+251106-12:32:01.740916 [SyncAgent,notice,20369] sa_parse_configuration_file() read "ModemCPInterface" success: lo
+251106-12:32:01.740938 [SyncAgent,notice,20369] sa_parse_configuration_file() read "DBUSListeningPort" success: 5001
+251106-12:32:01.740959 [SyncAgent,notice,20369] sa_parse_configuration_file() read "ModemDomainName" success: LocalModem
+251106-12:32:01.740987 [SyncAgent,notice,20369] sa_parse_configuration_file() read "ModemLoopbackIPVersion" success: 4
+251106-12:32:01.741007 [SyncAgent,notice,20369] sa_parse_configuration_file() read "ControllerSSHFSPort" success: 22
+251106-12:32:01.741029 [SyncAgent,notice,20369] sa_parse_configuration_file() read "ConnectionAuthentication" success: 1
+251106-12:32:01.741050 [SyncAgent,info,20369] sa_parse_configuration_file() read "CommunicationKey" failed.
+251106-12:32:01.741070 [SyncAgent,info,20369] sa_parse_configuration_file() read "SyncAgentLogLevel" failed.
+251106-12:32:01.741091 [SyncAgent,info,20369] sa_parse_configuration_file() read "HeartBeatInterval" success: 1
+251106-12:32:01.741111 [SyncAgent,info,20369] sa_parse_configuration_file() read "HeartBeatCounter" = 3 success.
+251106-12:32:01.741132 [SyncAgent,notice,20369] sa_parse_configuration_file() read "SyncAgentListeningIPVersion" success: 4
+251106-12:32:01.741154 [SyncAgent,notice,20369] sa_parse_configuration_file() read "SyncAgentListeningPort" success: 8088
+251106-12:32:01.741175 [SyncAgent,notice,20369] sa_parse_configuration_file() read "ModemWaitForConnectionTimer" success: 30
+251106-12:32:01.741195 [SyncAgent,notice,20369] sa_parse_configuration_file() read "SSHFSModemDirectoryList" success.
+251106-12:32:01.741216 [SyncAgent,notice,20369] sa_parse_configuration_file() read "Local" = /swr success.
+251106-12:32:01.741237 [SyncAgent,notice,20369] sa_parse_configuration_file() read "Remote" = /swr success.
+251106-12:32:01.741937 [SyncAgent,info,20369] sa_parse_configuration_file() success.
+251106-12:32:01.741966 [SyncAgent,info,20369] mosquitto_lib_init() success.
+251106-12:32:01.742578 [SyncAgent,info,20369] mosquitto_loop_start() success.
+251106-12:32:01.742613 [SyncAgent,info,20369] wait for connecting to mqtt broker
+251106-12:32:01.753227 [SyncAgent,info,20369] wait for connecting to mqtt broker
+251106-12:32:01.758168 [SyncAgent,info,20558] succeed to connect to mqtt 
+251106-12:32:01.758245 [SyncAgent,info,20558] success to subscribe topic /HeartBeat/Request 
+251106-12:32:01.758268 [SyncAgent,info,20558] pub modem chip up 
+251106-12:32:01.758572 [SyncAgent,notice,20558] succeed to pub message,topic is /Device/Modem/State/General, content is { "MessageID": "ModemGeneralState", "MessageSender": "SyncAgent", "MessageSequence": 0, "Content": { "LinkStatus": "up", "IPVersion": 4, "IPAddr": "127.0.0.1", "DomainName": "LocalModem", "DBUSPort": 5001 } } 
+251106-12:32:01.763492 [SyncAgent,info,20369] Succeed to create thread to sync channel info from syncMgr
+251106-12:32:01.763596 [SyncAgent,info,20369] Succeed to create thread to send heatbeat info to syncMgr
+251106-12:32:01.773260 [SyncAgent,info,20576] setsockopt() IP_ADD_MEMBERSHIP success.
+251106-12:32:01.781902 [SyncAgent,info,20577] itf_idx_new is 1
+251106-12:32:01.792188 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:02.792408 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:03.792642 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:04.792886 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:05.793115 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:06.793329 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:07.793570 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:08.793814 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:09.794055 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:10.794346 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:11.794604 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:12.794984 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:13.795393 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:14.795929 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:15.796466 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:16.796888 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:17.797321 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:18.797737 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:19.797956 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:20.798180 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:21.798382 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:22.798582 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:23.798799 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:24.799008 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:25.799226 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:26.799432 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:27.802728 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:28.803759 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:29.813150 [SyncAgent,info,20577] hearbeat suspended. heartbeat_stats = 0, tid = 548276599456/20577.
+251106-12:32:29.938433 [SyncAgent,notice,20576] CONFIGURATION message received: !!!SensitiveInfo=>!!! {"MessageId":"SyncChannelConfig","Content":{"IPVersion":4,"IPAddr":"127.0.0.1","Port":53536,"DBUSPort":5001,"VLANId":0,"CommunicationKey":123456}}
+251106-12:32:29.938468 [SyncAgent,notice,20576] CONFIGURATION, "IPVersion" = 4
+251106-12:32:29.938488 [SyncAgent,notice,20576] CONFIGURATION, "IPAddr" = 127.0.0.1
+251106-12:32:29.938509 [SyncAgent,notice,20576] CONFIGURATION, "vlanId" = 0
+251106-12:32:29.938528 [SyncAgent,notice,20576] CONFIGURATION, "Port" = 53536
+251106-12:32:29.956187 [SyncAgent,notice,20576] CONFIGURATION, "local ip address" = 127.0.0.1
+251106-12:32:30.813360 [SyncAgent,info,20577] pub main chip up 
+251106-12:32:30.813504 [SyncAgent,notice,20577] succeed to pub message,topic is /Device/Modem/State/Peer, content is { "MessageID": "ModemPeerState", "MessageSender": "SyncAgent", "MessageSequence": 0, "Content": { "LinkStatus": "up", "IPVersion": 4, "IPAddr": "127.0.0.1" } }
+251106-12:32:30.813743 [SyncAgent,warning,20577] HEARTBEAT message missing. count = -2
+251106-12:32:36.821494 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-12:37:38.895702 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-12:38:03.905857 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-12:39:52.949086 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-12:40:11.956970 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-12:43:54.077240 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-12:44:38.102420 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-12:50:39.296487 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:08:08.875113 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:12:22.987310 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:39:49.908630 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:40:24.923606 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:40:31.926875 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:41:32.952015 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:41:43.956726 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:41:47.959014 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:45:57.096802 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:48:41.192213 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-13:51:36.290077 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:01:38.626880 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:06:00.776775 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:09:38.896153 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:09:50.901233 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:10:08.908547 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:11:03.932718 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:13:04.988000 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:20:19.233199 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:27:32.476965 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:39:28.879663 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:39:38.884554 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:41:01.917337 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:41:23.928960 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-14:54:39.368240 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:09:28.876938 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:09:35.881026 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:09:38.882848 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:10:19.899984 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:10:45.910296 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:12:12.947878 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:19:33.187532 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:30:57.568560 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:38:38.834939 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:40:38.895464 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:42:01.929943 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:46:14.057747 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:46:59.084610 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:47:43.107255 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-15:58:52.491355 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:07:16.777339 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:08:43.827041 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:09:38.856630 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:12:38.935792 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:14:28.987650 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:14:44.997270 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:16:23.053803 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:22:17.247814 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:31:52.566735 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:37:43.766224 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:41:13.881627 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:41:55.898418 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-16:52:09.219222 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:00:52.509905 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:08:22.768522 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:08:38.776601 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:13:25.917186 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:13:36.921886 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:14:43.951421 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:14:54.955846 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:15:19.967622 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:37:20.715063 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:44:05.927245 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-17:44:41.941721 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:14:38.918768 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:16:44.971551 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:26:23.299238 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:27:20.331246 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:30:24.432347 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:37:22.661285 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:43:42.873426 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:43:52.879819 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:44:26.894135 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:46:15.938153 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:47:52.981226 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-18:54:53.218241 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:05:46.587409 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:11:36.784944 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:14:23.879083 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:15:04.897121 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:16:22.929034 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:16:35.934621 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:17:15.951734 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:17:27.956690 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:17:52.967542 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:18:38.993056 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:28:23.320742 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:32:24.458803 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:37:03.615757 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:37:17.625196 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:37:25.630955 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:39:49.715581 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:42:03.786912 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:45:31.896877 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:46:38.926457 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:47:57.958523 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:47:59.959942 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:48:05.963262 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:48:15.969392 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:48:21.974344 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:48:59.997312 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-19:58:26.313546 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-20:02:32.453392 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-20:07:35.625671 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-20:16:56.922557 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-20:17:05.927049 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-20:45:52.884833 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-20:48:15.942706 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:16:25.876825 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:19:47.961181 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:20:38.987747 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:30:36.325710 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:31:06.345843 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:31:28.360513 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:31:53.375537 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:32:02.382874 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:35:09.487334 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:40:36.667497 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:44:24.797815 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:46:49.876676 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:47:19.890072 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:47:36.896700 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:48:54.929006 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-21:49:00.932625 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:00:35.319013 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:18:39.911845 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:20:46.964652 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:26:53.171194 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:38:23.559707 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:38:34.567351 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:48:39.901464 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:48:54.907904 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:50:02.936325 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:50:35.949947 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-22:50:46.954352 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:14:41.748954 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:18:27.882872 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:21:09.954800 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:34:57.419701 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:43:10.697044 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:48:18.877762 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:51:09.949004 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:52:12.977805 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:53:25.018270 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251106-23:54:18.046822 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-00:12:53.677171 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-00:18:30.870952 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-00:21:01.937006 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-00:35:53.425890 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-00:51:18.929720 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-00:52:48.968118 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-00:59:55.212612 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:00:39.238726 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:02:58.317162 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:21:06.929415 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:21:49.946883 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:25:39.065209 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:30:10.216718 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:35:36.404021 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:39:08.524185 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:55:54.046192 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-01:59:20.160352 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-02:00:02.183036 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-02:03:08.288607 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-02:03:12.290834 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-02:04:02.321256 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-02:04:54.350503 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-02:15:26.698212 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-02:21:45.905124 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1
+251107-02:23:02.940015 [SyncAgent,warning,20577] HEARTBEAT message missing. count = 1

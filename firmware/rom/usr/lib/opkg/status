@@ -1,0 +1,4322 @@
+Package: procps-w
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-slic
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: terminfo
+Version: 6.2-3
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-wifi_md_coex
+Version: 5.4.179+1.0-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-sched-connmark
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-sched-core, kmod-ipt-core, kmod-ipt-conntrack-extra
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: atcid
+Version: 1.0-1
+Depends: libc, mipc, libstdcpp6, libuci20130104
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: librgwlog
+Version: 1
+Depends: libc, libnallog
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-wait
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libmodemafectrl
+Version: 1
+Depends: libc, alsa-lib, libmtk_audio_mixer_ctrl
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-ipt-nfqueue
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core, kmod-nfnetlink-queue
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: openssh-sftp-server
+Version: 8.5p1-1
+Depends: libc, libopenssl1.1, zlib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-newgidmap
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libcsrv
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libpam
+Version: 1.5.1-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-lib-textsearch
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-swconfig
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-libphy
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: wapp
+Version: 1.0
+Depends: libc, libkvcutil, libopenssl1.1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: cgi-io
+Version: 2021-09-08-98cef9dd-20
+Depends: libc, libubox20210516, libubus20210630
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libc
+Version: 1.1.24-3
+Depends: libgcc1
+Status: install hold installed
+Essential: yes
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-macvlan
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ebtables
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-l2tp
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-udptunnel4, kmod-udptunnel6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: lxc-stop
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: ptgen
+Version: 1.0
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libbz2-1.0
+ABIVersion: -1.0
+Version: 1.0.8-1
+Depends: libc
+Provides: libbz2
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-crypto-user
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-hash, kmod-crypto-manager
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rgwjson
+Version: 1
+Depends: libc, libcjson
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: lxc-unshare
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: CtrlDeviceMgr
+Version: 1
+Depends: libc, pcd, rdkloggers, libjson-c5, common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: SWMgr
+Version: 1
+Depends: libc, zlib, libarchive, common, libsmi, liboamcore, libctimer, libPortConfig, libcurl4, libjson-c5, libmosquitto, pcd, libxml2, sysevent, libdnsblock, ubuswrapper
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: opkg
+Version: 2021-06-13-1bf042dd-1
+Depends: libc, uclient-fetch, libpthread, libubox20210516
+Status: install user installed
+Essential: yes
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/opkg.conf f38c19f696ea87c0b30eb5bfeb8657237f4625e1a749c58b99f01595edfb6446
+ /etc/opkg/customfeeds.conf 61d1f3aa62fe977614ed0c2f0ad3b2ee2f7b451bfb34812071d86d31a4d43d4a
+Installed-Time: 1651899262
+
+Package: libPortConfig
+Version: 1
+Depends: libc, liboamcore, pcd, cslib, libwldrv
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: InternalServer
+Version: 1
+Depends: libc, liboamcore, libjson-c5, log4c, pcd, libubus20210630, libubox20210516, libblobmsg-json20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-freeze
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: fwa-sec-encrypt
+Version: 5
+Depends: libc, libopenssl1.1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-unfreeze
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ussa
+Version: 1
+Depends: libnal, libc, libubus20210630, libubox20210516, libuv1, libcjson, libblobmsg-json20210516, libjson-script20210516
+Provides: libussa
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: eapol-test
+Version: 2020-06-08-5a8b3662-39
+Depends: libc, libubus20210630
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libpthread
+Version: 1.1.24-3
+Depends: libgcc1
+Status: install hold installed
+Essential: yes
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ubus
+Version: 2021-06-30-4fc532c8-2
+Depends: libc, libubus20210630, libblobmsg-json20210516, ubusd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: alsa-utils-tests
+Version: 1.2.4-1
+Depends: libc, alsa-lib, libpthread
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: pc-sal
+Version: 1
+Depends: libc, libblobmsg-json20210516, libnubus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-crypto-manager
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-aead, kmod-crypto-hash, kmod-crypto-pcompress
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-crypto-pcompress
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: apnCtl
+Version: 1
+Depends: libc, liboamcore, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mapd
+Version: 1.0
+Depends: libc, wapp, 1905daemon, libmapd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libuci20130104
+ABIVersion: 20130104
+Version: 2021-04-14-4b3db117-5
+Depends: libc, libubox20210516
+Provides: libuci
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: procps-vmstat
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: alsa-lib
+Version: 1.2.4-1
+Depends: libc, kmod-sound-core, libpthread, librt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: log_controld
+Version: 1
+Depends: libc, uclibcxx, ubusd, ubus, libubus20210630, uci, libuci20130104, libblobmsg-json20210516, ubox, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libnetfilter-queue1
+ABIVersion: 1
+Version: 1.0.5-4
+Depends: libc, libmnl0, libnfnetlink0
+Provides: libnetfilter-queue
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: rpcd
+Version: 2021-03-11-ccb75178-1
+Depends: libc, libubus20210630, libubox20210516, libuci20130104, libblobmsg-json20210516, libjson-c5
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/rpcd 1a40da0ebe45b1afd131dfc4650592913e38445e7fe42f96d3b95ad5151ac0e6
+Installed-Time: 1651899262
+
+Package: busybox
+Version: 1.34.1-7
+Depends: libc
+Conflicts: busybox-selinux
+Status: install user installed
+Essential: yes
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: dbus-utils
+Version: 1.13.12-1
+Depends: libc, dbus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-lib-zlib-deflate
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: syscfg
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: ddns-scripts-services
+Version: 2.8.2-12
+Depends: libc
+Status: install user installed
+Architecture: all
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-grpunconv
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-hooks
+Version: 4.0.10-1
+Depends: libc, lxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ip-full
+Version: 5.11.0-3
+Depends: libc, libnl-tiny1, libbpf0, libmnl0
+Provides: ip
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+Alternatives: 300:/sbin/ip:/usr/libexec/ip-full
+
+Package: thc-ipv6-address6
+Version: 2.7-1
+Depends: libc, libpcap1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: jq
+Version: 1.5-2
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nfnetlink
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-newgrp
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-hash
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-nf-reject6
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mtk_nvram
+Version: 1.0-1
+Depends: libc, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-tun
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-aead
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-null
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: lxc-ls
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: pcd
+Version: 1
+Depends: libc, libunwind8
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: procps-tload
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: dconfig
+Version: 1.0-1
+Depends: libc, libstdcpp6, libblkid1, libxml2, dtc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-deflate
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-lib-zlib-inflate, kmod-lib-zlib-deflate, kmod-crypto-acompress
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-common
+Version: 4.0.10-1
+Depends: libc, lxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/lxc/default.conf b572a78f97a76d5616cadcc9114828b28ed88a1bac276835538a97438de616c0
+ /etc/lxc/lxc.conf e7aa9eb3b7f9111da9b1809fa8df45b8a3016342d1684d684189701fe74c2a88
+Installed-Time: 1651899262
+
+Package: bash
+Version: 5.0-1
+Depends: libc, libncurses6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: datconf
+Version: 1
+Depends: libc, kvcedit
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: swconfig
+Version: 12
+Depends: libc, libuci20130104, libnl-tiny1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: meta_tst
+Version: 1
+Depends: libc, libstdcpp6, libccci, mipc, mtk_nvram, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: strace
+Version: 5.10-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ebtables
+Version: 2018-06-27-48cff25d-1
+Depends: libc, kmod-ebtables
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libdbus
+Version: 1.13.12-1
+Depends: libc, libpthread
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-br-netfilter
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: LighttpdMgr
+Version: 1
+Depends: libc, hwinfo, featuredb, libunwind8
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-create
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc, lxc-configs, lxc-hooks, lxc-templates, flock
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-checkconfig
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-md5
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-hash
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libDMMgrHandler
+Version: 1
+Depends: libc, liboamcore, rdkloggers
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-gps_drv
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-conninfra
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: openssl-util
+Version: 1.1.1k-1
+Depends: libc, libopenssl1.1, libopenssl-conf
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: atci_service
+Version: 1.0-1
+Depends: libc, libstdcpp6, mipc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: audio-ctrl-service
+Version: 1
+Depends: libc, libstdcpp6, alsa-lib, libsamplerate, libaudioparamparser, libspeech_drv, libmodemafectrl, libxml2, libmtk_audio_mixer_ctrl
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: collectd-mod-ping
+Version: 5.12.0-10
+Depends: libc, collectd, liboping
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libnl-tiny1
+ABIVersion: 1
+Version: 2020-08-05-c291088f-2
+Depends: libc
+Provides: libnl-tiny
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: hal-nokia
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: rgwd
+Version: 1
+Depends: libc, libstdcpp6, libuci20130104, libnubus, libblobmsg-json20210516, libctimer, rdkloggers, pc-dns, librgwlog, libndkimpl, libunwind8, pcd, liboamcore, dbuswrapper, libdbus, hwinfo, simplelib, libsmi, modem-agent
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libustream-wolfssl20201210
+ABIVersion: 20201210
+Version: 2022-01-16-868fd881-1
+Depends: libc, libubox20210516, libwolfssl5.1.1.99a5b54a
+Provides: libustream-wolfssl
+Conflicts: libustream-openssl
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lk
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-lib-crc-ccitt
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-hw_nat
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: lxc-configs
+Version: 4.0.10-1
+Depends: libc, lxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: liblzo2
+ABIVersion: 2
+Version: 2.10-4
+Depends: libc
+Provides: liblzo
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: getrandom
+Version: 2020-10-25-9ef88681-2
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libsamplerate
+Version: 0.1.9-1
+Depends: libc, libsndfile
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: uciXlatCfg
+Version: 1
+Depends: libc, cslib, cs-crypto, common, featuredb, hwinfo, simplelib, rdkloggers
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libuwsc-openssl
+Version: 3.3.2-1
+Depends: libc, libev, libopenssl1.1
+Provides: libuwsc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipsec
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-authenc, kmod-crypto-cbc, kmod-crypto-deflate, kmod-crypto-des, kmod-crypto-echainiv, kmod-crypto-hmac, kmod-crypto-md5, kmod-crypto-sha1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-asn1-decoder
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: collectd-mod-disk
+Version: 5.12.0-10
+Depends: libc, collectd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-pwconv
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libev
+Version: 4.25-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-gre
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-iptunnel
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: vendor_info
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nf-nathelper
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-nat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-pppoe
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ppp, kmod-pppox
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: FirewallMgr
+Version: 1
+Depends: libc, libsmi, liboamcore, rdkloggers, pcd, dbuswrapper, libtimer, libctimer, libcjson
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: localrrm
+Version: 1
+Depends: libc, libndbus, libubox20210516, libuv1, libopenssl1.1, libcjson, cslib, easymesh
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libuuid1
+ABIVersion: 1
+Version: 2.36.1-2
+Depends: libc, librt
+Provides: libuuid
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: readsim
+Version: 1
+Depends: libc, mnld, libubox20210516, mipc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mcf_cmd
+Version: 1.0-1
+Depends: libc, mipc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libcap
+Version: 2.43-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: iputils-traceroute6
+Version: 20101006-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-pppox
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ppp
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-veth
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libDiagMgrHandler
+Version: 1
+Depends: libc, liboamcore, rdkloggers
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-ipt-conntrack
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core, kmod-nf-conntrack
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: thermal_core
+Version: 1.0-1
+Depends: libc, mipc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nf-reject
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: DMMgr
+Version: 1
+Depends: libc, libsmi, pcd, libcjson, hwinfo, libunwind8, libtimer, libctimer, libDMMgrHandler, libPortConfig, ubuswrapper
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: base-files
+Version: 13-r0+177-6368f25f9c
+Depends: libc, netifd, jsonfilter, usign, openwrt-keyring, ubi-utils, fstools, fwtool
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/usb 2735ee99fd20b6c9a01e9671de29d71a07387e9041467155f444b5dad95e9a16
+ /etc/ethers 56bda09b0aa3d1e88107bfa8a1c6e4449d5c1f47245dc1c4037ff9b5db163b7c
+ /etc/group f5cf7813616915771a62a4248a7b3228c6eac425075a65739c83abee9cf4663a
+ /etc/hosts c1a978d90673437b35fa9494e0a54294062c152bb653d490b718052ab88447fd
+ /etc/inittab 09cd24f029d9438e01f3da66e884b82fc5804ca430bcb83194f8ad3db0dd6f33
+ /etc/iproute2/rt_protos a0712b1771c8d5f3e0dcf9a6314880e71aa3498ea1ae873535bdfcf70d814061
+ /etc/iproute2/rt_tables f771e2b81741f70e3faf658dc504f0dc048672fc8caaadea15e46c35da3de8f8
+ /etc/passwd 8b1263fedca6f5f9eb9bc162ba5810d64d8e0305d70f6a20699a96fc5ba3d89e
+ /etc/profile b22ed0c6558fb7c468b3ce5b38f938a3241744bd1cfe70bcdea05b2de5647e30
+ /etc/protocols 7d551355d5540b07b9d86e623cbbc4abecbb94d2a662b3afcc917940eb0e3d52
+ /etc/rc.local 57aadd6646249ff6f4e0f003c573072fc010c16127012e25ecc259e657890af1
+ /etc/services 754ccc71ca347bc79ac4c45139d416b7cf1e65a919dad1db15613a216cd6b9cc
+ /etc/shadow c2d4ffa54b5e1b700d1c05d4715d705b802689a0bb43d7c347b2998dd86bc29e
+ /etc/shells 8b35ce73c18161a7d7ed16fa244410993bd031515260e3e0c11749047df48d0a
+ /etc/shinit 7e7648d7bc6eb02fe0b24a87425d7d4ffc6600abd19f0954616662ce924f2446
+ /etc/sysctl.conf 8c08fb54bfa82e843d1690f16ca1792fd2d98147c3fa804b5ea8224ad09f0fa8
+ /etc/sysupgrade.conf cdc491e4047bb9c9247659bb5ceac8fa1c1357e9d36656011afcf4c5629dc92c
+Installed-Time: 1651899262
+
+Package: kmod-lib-crc16
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-nf-nat
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-conntrack
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-newuidmap
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-input-core
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: cellularcomm
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mosquitto-client-ssl
+Version: 1.6.12-1
+Depends: libc, librt, libcares, libmosquitto-ssl
+Provides: mosquitto-client
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libpcre
+Version: 8.44-3
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libgd
+Version: 2.3.0-3
+Depends: libc, libjpeg, libpng, libwebp
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libubus20210630
+ABIVersion: 20210630
+Version: 2021-06-30-4fc532c8-2
+Depends: libc, libubox20210516
+Provides: libubus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libjson-script20210516
+ABIVersion: 20210516
+Version: 2021-05-16-b14c4688-2
+Depends: libc, libubox20210516
+Provides: libjson-script
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-device
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-crc32c
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-hash
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-pwdx
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ebtables-watchers
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ebtables
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libevent2-pthreads7
+ABIVersion: 7
+Version: 2.1.12-1
+Depends: libc, libpthread, libevent2-core7
+Provides: libevent2-pthreads
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: aee
+Version: 1.0-1
+Depends: libc, zlib, libpthread, libc, libunwind8, libccci, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-copy
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: featuredb
+Version: 1
+Depends: libc, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libwolfssl5.1.1.99a5b54a
+ABIVersion: 5.1.1.99a5b54a
+Version: 5.1.1-stable-6
+Depends: libc
+Provides: libcyassl, libwolfssl, libcyassl5.1.1.99a5b54a
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libmnl_gnss
+Version: 1.0.0-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: netifd
+Version: 2021-10-30-8f82742c-1
+Depends: libc, libuci20130104, libnl-tiny1, libubus20210630, ubus, ubusd, jshn, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-ipt-raw
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: voicemgr
+Version: 1
+Depends: libc, tr069, rdkloggers, libctimer, cslib, syscfg, hwinfo, common, cs-crypto, libcjson, dbuswrapper, libsmi, rgw-sal, rgwjson, voip
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ddns-scripts
+Version: 2.8.2-12
+Depends: libc, ddns-scripts-services
+Status: install user installed
+Architecture: all
+Conffiles:
+ /etc/config/ddns 1ac88bf986580f2b3f0869ba58256c3e335f6f3734aaa09210b0add876ad56b8
+Installed-Time: 1651899262
+
+Package: simplelib
+Version: 4
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libseccomp
+Version: 2.5.1-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: get_intsecurity
+Version: 1
+Depends: libc, hwinfo, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-unprivileged
+Version: 4.0.10-1
+Depends: libc, lxc, shadow-utils, shadow-newuidmap, shadow-newgidmap
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: SWMAgent
+Version: 1
+Depends: libc, common, libjson-c5, libmosquitto, pcd, hal-nokia, rdkloggers, sysevent
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: guestdev
+Version: 1
+Depends: libc, liboamcore, libnubus, libndbus, cslib, rdkloggers, useragent
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-nflog
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core, kmod-nfnetlink-log
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libdal
+Version: 1
+Depends: libc, liboamcore
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-ops_conntrack
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-conntrack
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: AIC
+Version: 1
+Depends: libc, libstdcpp6, rdkloggers, libjson-c5, ubuswrapper, simplelib, liboamcore, libtimer
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: dbuswrapper
+Version: 1
+Depends: libc, libdbus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libestr
+Version: 0.1.11-2
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: dnsmasq
+Version: 2.84-1
+Depends: libc, libubus20210630
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/dhcp 6412adb48299b440defa8a111b52540fad35cb412904acc0cbde55492704c862
+ /etc/dnsmasq.conf 1e6ab19c1ae5e70d609ac7b6246541d52042e4dee1892f825266507ef52d7dfd
+Installed-Time: 1651899262
+
+Package: libtimer
+Version: 1
+Depends: libc, cslib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: procd
+Version: 2021-03-08-2cfc26f8-4
+Depends: libc, ubusd, ubus, libjson-script20210516, ubox, libubox20210516, libubus20210630, libblobmsg-json20210516, libjson-c5, jshn
+Conflicts: procd-selinux
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libarchive
+Version: 3.5.1-1
+Depends: libc, libopenssl1.1, zlib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: resolveip
+Version: 2
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: lxc-monitor
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: liboamcore
+Version: 1
+Depends: libc, libmosquitto, libupnp, simplelib, rdkloggers, hwinfo, cslib, cs-crypto, libctimer, featuredb, syscfg
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: tr143
+Version: 1
+Depends: libc, libsmi, liboamcore, rdkloggers, pcd, dbuswrapper, libdbus, libtimer, libctimer, libcjson
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libbpf0
+ABIVersion: 0
+Version: 5.10.10-2
+Depends: libc, libelf1
+Provides: libbpf
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-crypto-hmac
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-hash, kmod-crypto-manager
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-start
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: mcupm
+Version: 1.0
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ubusd
+Version: 2021-06-30-4fc532c8-2
+Depends: libc, libubox20210516, libblobmsg-json20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: DiagAgent
+Version: 1
+Depends: libc, pcd, modemlog, libDiagAgent, libSAL_DiagAgent
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: tr069
+Version: 1
+Depends: libc, pcd, libunwind8, libtimer, sysevent, liboamcore, libmapper, libdal, libdnsblock, syscfg, ubuswrapper
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libnetfilter-conntrack3
+ABIVersion: 3
+Version: 1.0.8-1
+Depends: libc, libnfnetlink0, kmod-nf-conntrack-netlink, libmnl0
+Provides: libnetfilter-conntrack
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: xmppc
+Version: 1
+Depends: libc, libstrophe, libopenssl1.1, liboamcore, libdnsblock
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: useragent
+Version: 1
+Depends: libc, libcurl4, libjson-c5, libblobmsg-json20210516, libubus20210630, libndbus, cslib, libcjson, simplelib, libopenssl1.1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-chpasswd
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nf-nat6
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-conntrack6, kmod-nf-nat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: vnstat2
+Version: 2.7-1
+Depends: libc, libsqlite3-0
+Conflicts: vnstat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/vnstat.conf 3efaac0e73f0c5cd9b8cd84f1227b3fa70ab912d64ab365fac102fdf807c2f0f
+ /etc/config/vnstat e7f6be11584d4c4c23ec97f950259445b62e55f8a4e5e627dca0c6fd037762f0
+Installed-Time: 1651899262
+
+Package: kmod-crypto-acompress
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libkvcutil
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libSAL_DiagAgent
+Version: 1
+Depends: libc, rdkloggers
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: scd
+Version: 1.0-1
+Depends: libc, mipc, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-su
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-mapfilter
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libelf1
+ABIVersion: 1
+Version: 0.180-1
+Depends: libc, zlib
+Provides: libelf, libelf11
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mtk_miniupnpd
+Version: 1.0
+Depends: libc, libip4tc2, libpthread, librt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-iptunnel
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-usb_net
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: get_intsetting
+Version: 1
+Depends: libc, hwinfo, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libmtk_audio_mixer_ctrl
+Version: 1
+Depends: libc, alsa-lib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libxtables12
+ABIVersion: 12
+Version: 1.8.7-1
+Depends: libc
+Provides: libxtables
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: iptables-mod-physdev
+Version: 1.8.7-1
+Depends: libc, iptables, kmod-ipt-physdev
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rdkloggers
+Version: 1
+Depends: libc, log4c, libmosquitto, libjson-c5, common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: liboping
+Version: 1.10.0-2
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: alsa-utils-seq
+Version: 1.2.4-1
+Depends: libc, alsa-lib, libpthread
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: memtester
+Version: 4.5.0-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: notifySwmgntEvent
+Version: 1
+Depends: libc, whw_che
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-pptp
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ppp, kmod-gre, kmod-pppox
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lppe_service
+Version: 1
+Depends: libc, libstdcpp6, mipc, sensor
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: get_ac
+Version: 1
+Depends: libc, hwinfo, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libmbedtls12
+ABIVersion: 12
+Version: 2.16.12-6
+Depends: libc
+Provides: libmbedtls
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-top
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-nathelper-rtsp
+Version: 5.4.179+2.14-9
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core, kmod-ipt-conntrack-extra, kmod-ipt-nat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: block-mount
+Version: 2021-01-04-c53b1882-1
+Depends: libc, ubox, libubox20210516, libuci20130104, libblobmsg-json20210516, libjson-c5
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libnandapi
+Version: 1.0
+Depends: libc, uclibcxx
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-chfn
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-pwunconv
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: iptables-mod-iprange
+Version: 1.8.7-1
+Depends: libc, iptables, kmod-ipt-iprange
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mosquitto-ssl
+Version: 1.6.12-1
+Depends: libc, librt, libopenssl1.1, libwebsockets-openssl
+Provides: mosquitto
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/mosquitto/mosquitto.conf 61b902dd34bbf58b2e5290c734d96f1c0e9bdcc20a7639e3184bd05f48f7223e
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: WifiMgr
+Version: 1
+Depends: libc, liboamcore, libmosquitto, libupnp, simplelib, rdkloggers, hwinfo, cslib, cs-crypto, libctimer, log4c, featuredb, pcd, libwldrv, easymesh, ubuswrapper, libsmi
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: collectd-mod-interface
+Version: 5.12.0-10
+Depends: libc, collectd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: firewall
+Version: 2021-03-23-61db17ed-1
+Depends: libc, libubox20210516, libubus20210630, libuci20130104, libip4tc2, libip6tc2, libxtables12, kmod-ipt-core, kmod-ipt-conntrack, kmod-nf-conntrack6, kmod-ipt-nat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/firewall de732cfb093ff5b51c2877db734651b513f2fb920d28881bf0e2ba9bbc0d5f80
+ /etc/firewall.user bd68324966481011f5e36570258ad97dd422655c16f3119d48325ed8459de510
+Installed-Time: 1651899262
+
+Package: ntpd
+Version: 4.2.8p15-4
+Depends: libc, libopenssl1.1, libpthread, libcap, libevent2-pthreads7, ntp-utils
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libxml2
+Version: 2.9.12-1
+Depends: libc, libpthread, zlib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-useradd
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mipc-wan
+Version: 1.0-1
+Depends: libc, mipc, libubus20210630, libubox20210516, libjson-c5, libuci20130104, libdtmf_detect
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-conntrack-extra
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core, kmod-ipt-conntrack
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-nf-ipt
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: iptables-mod-nfqueue
+Version: 1.8.7-1
+Depends: libc, iptables, kmod-nfnetlink-queue, kmod-ipt-nfqueue
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-groupadd
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: SyncAgent
+Version: 1
+Depends: libc, pcd, rdkloggers, libjson-c5, common, mosquitto, libunwind8, cslib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lsyncd
+Version: 2.2.3-2
+Depends: libc, rsync, liblua
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libmnl0
+ABIVersion: 0
+Version: 1.0.4-2
+Depends: libc
+Provides: libmnl
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libblkid1
+ABIVersion: 1
+Version: 2.36.1-2
+Depends: libc, libuuid1
+Provides: libblkid
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: collectd-mod-network
+Version: 5.12.0-10
+Depends: libc, collectd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mcproxy
+Version: 2014-12-31-b7bd2d0809a0d1f177181c361b9a6c83e193b79a-2
+Depends: libc, libpthread, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/mcproxy.conf ed5496e6f07ba4e3a8ba13fb291ebb3eab764ec3fa9e5029d81f89a7e61633b9
+ /etc/config/mcproxy c78b13a2ca0d2d73c34b23b0ce4ef0fe27aceaf407b4154ac76e2ccf4979bb77
+Installed-Time: 1651899262
+
+Package: libgnutls
+Version: 3.7.1-2
+Depends: libc, libnettle8, libgmp10, libatomic1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libsqlite3-0
+ABIVersion: -0
+Version: 3330000-1
+Depends: libc, libpthread, zlib
+Provides: libsqlite3
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: liblua
+Version: 5.4.3-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libspeech_drv
+Version: 1
+Depends: libc, libaudioparamparser
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libupnp
+Version: 1.6.22-2
+Depends: libc, libpthread
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: sensor
+Version: 2.0
+Depends: libc, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: tcpdump
+Version: 4.9.3-4
+Depends: libc, libpcap1, librpc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ubi-utils
+Version: 2.1.2-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: WebSocketServer
+Version: 1
+Depends: libc, liboamcore, libjson-c5, libmosquitto, simplelib, log4c, pcd, libubus20210630, libubox20210516, libblobmsg-json20210516, ubuswrapper
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: MdmAppsrcInstall
+Version: 1
+Depends: libc, AppsrcInstall
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-info
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-monitord
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ip6tables
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-reject6, kmod-nf-ipt6, kmod-ipt-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: odhcp6c
+Version: 2021-01-09-53f07e90-16
+Depends: libc, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ContainerMgr
+Version: 1
+Depends: libc, libuci20130104, rdkloggers, liboamcore, libcsrv, libmosquitto, pcd, common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: fstools
+Version: 2021-01-04-c53b1882-1
+Depends: libc, ubox, ubi-utils
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-udptunnel4
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: uclient-fetch
+Version: 2021-05-14-6a6011df-1
+Depends: libc, libuclient20201210
+Provides: wget
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Alternatives: 200:/usr/bin/wget:/bin/uclient-fetch
+
+Package: lpa-sdk
+Version: 1
+Depends: libc, curl, bbdcellularhandler
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-udptunnel6
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: wifihost
+Version: 2-2.0
+Depends: libc, libopenssl1.1, simplelib, rdkloggers, pcd, libunwind8, libdbus, libndbus, easymesh, useragent
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: modem-agent
+Version: 1
+Depends: libc, pcd, libunwind8, liboamcore, libnal, librgwlog, sysevent, libctimer
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-groupmems
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: wifihost_mtk
+Version: 2-2.0
+Depends: libc, wifihost
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: DhcpApi
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: iptables-mod-ipopt
+Version: 1.8.7-1
+Depends: libc, iptables, kmod-ipt-ipopt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libpng
+Version: 1.6.37-10
+Depends: libc, zlib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-lib-zlib-inflate
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: ethtool
+Version: 5.10-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: uci
+Version: 2021-04-14-4b3db117-5
+Depends: libc, libuci20130104
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: inetutils
+Version: 1.9.4-1
+Depends: libc, libreadline8, libncurses6, libmosquitto, libjson-c5
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libwebsockets-openssl
+Version: 3.1.0-2
+Depends: libc, zlib, libcap, libopenssl1.1
+Provides: libwebsockets
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-fs-ext4
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-lib-crc16, kmod-crypto-hash, kmod-crypto-crc32c
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: sigma_daemon
+Version: 1
+Depends: libc, libpthread, librt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-passwd
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: AppMgr
+Version: 1
+Depends: libc, libmosquitto, libjson-c5, libctimer, libxml2, common, liboamcore, rdkloggers, cs-crypto, libcsrv, libsmi, hwinfo, featuredb, libPortConfig, pcd, cslib, ContainerMgr, libwldrv, libcurl4, libdnsblock
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-pwck
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: collectd
+Version: 5.12.0-10
+Depends: libc, libpthread, zlib, libltdl7, libip4tc2, jshn
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/collectd cda0744d4895bf60ad375cd12aafb01bbb3ffd37339866af16a6dae348e6f705
+Installed-Time: 1651899262
+
+Package: kmod-ebtables-ipv4
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ebtables
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ppp-mod-pppol2tp
+Version: 2.4.8.git-2020-10-03-3
+Depends: libc, kmod-pppol2tp
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ebtables-ipv6
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ebtables
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libip4tc2
+ABIVersion: 2
+Version: 1.8.7-1
+Depends: libc, libxtables12
+Provides: libip4tc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: spmfw
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: dbus
+Version: 1.13.12-1
+Depends: libc, libexpat, libdbus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: flock
+Version: 2.36.1-2
+Depends: libc, librt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Alternatives: 200:/usr/bin/flock:/usr/bin/util-linux-flock
+
+Package: kmod-conninfra
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: curl
+Version: 7.79.1-1
+Depends: libc, libcurl4
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ConnectionMgr
+Version: 1
+Depends: libc, libsmi, liboamcore, rdkloggers, pcd, dbuswrapper, libtimer, libctimer, libcjson
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rrdtool1
+Version: 1.0.50-3
+Depends: libc, librrd1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-cryptodev
+Version: 5.4.179+1.11-gem6xxx-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-authenc, kmod-crypto-hash
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: log4c
+Version: 1.2.3
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libgmp10
+ABIVersion: 10
+Version: 6.2.1-1
+Depends: libc
+Provides: libgmp
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libfastjson
+Version: 0.99.8-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-pgrep
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rpcd-mod-file
+Version: 2021-03-11-ccb75178-1
+Depends: libc, libubus20210630, libubox20210516, rpcd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libnubus
+Version: 1
+Depends: libc, libubox20210516, libubus20210630
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: mtd
+Version: 26
+Depends: libc, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: odhcpd-ipv6only
+Version: 2020-02-16-a90cc2e147b0f6e429c4e5e3e4e42e00b01ec32c
+Depends: libc, libubox20210516, libuci20130104, libubus20210630, libnl-tiny1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mtk_phonecall_ioplugin
+Version: 1
+Depends: libc, alsa-lib, audio-ctrl-service
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-cbc
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-manager
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-usermod
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-pmap
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libblobmsg-json20210516
+ABIVersion: 20210516
+Version: 2021-05-16-b14c4688-2
+Depends: libc, libjson-c5, libubox20210516
+Provides: libblobmsg-json
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: procps-top
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libnetfilter-cthelper0
+ABIVersion: 0
+Version: 1.0.0-2
+Depends: libc, libmnl0
+Provides: libnetfilter-cthelper
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: mtk_agpsd
+Version: 1.0-1
+Depends: libc, libstdcpp6, libopenssl1.1, mipc, libjson-c5, libcares
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: liblxc
+Version: 4.0.10-1
+Depends: libc, lxc, libcap, libpthread, libseccomp, libopenssl1.1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ebtables-utils
+Version: 2018-06-27-48cff25d-1
+Depends: libc, kmod-ebtables, ebtables
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-groupmod
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-pkill
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libwebp
+Version: 1.1.0-2
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: lxc-init
+Version: 4.0.10-1
+Depends: libc, lxc, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libccci
+Version: 0.1-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libiwinfo-data
+Version: 2021-04-30-c45f0b58-2.1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libmosquitto-ssl
+Version: 1.6.12-1
+Depends: libc, libpthread, librt, libcares, libopenssl1.1
+Provides: libmosquitto
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-crypto-echainiv
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-aead
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-authenc
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-manager, kmod-crypto-null
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: watchdog
+Version: 5.15-1
+Depends: libc, librpc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libstrophe
+Version: 0.9.3-1
+Depends: libc, libopenssl1.1, libexpat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: AppsrcInstall
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: power_daemon
+Version: 1.0.0-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: urandom-seed
+Version: 3
+Depends: libc, getrandom
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mddb_installer
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: pc-dns
+Version: 1
+Depends: libc, libblobmsg-json20210516, libnubus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: ipset
+Version: 7.6-1
+Depends: libc, kmod-ipt-ipset, libmnl0, libipset13
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc
+Version: 4.0.10-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-auto
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-start, lxc-stop
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/lxc-auto db1cc3e2a41339f7142a60b56aee459a5e22019dcfac01915760cbd10487ea50
+Installed-Time: 1651899262
+
+Package: ated_ext
+Version: 2
+Depends: libc, libblkid1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libcomerr0
+ABIVersion: 0
+Version: 1.45.6-2
+Depends: libc, libuuid1
+Provides: libcomerr
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ppp
+Version: 2.4.8.git-2020-10-03-3
+Depends: libc, kmod-ppp
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/ppp/chap-secrets 6981fa176a79f8c12be5826c421b16253a616747018ba7e76752a9d36d1d51d4
+ /etc/ppp/filter 579583b318e0cff706ffc134620b42d3fbce8fc31aeb0ad7eea1cc859868e902
+ /etc/ppp/options 01f7358a5528be037dde329a2ecfb7a63382aababf21d4f5bc085f5acef95133
+Installed-Time: 1651899262
+
+Package: shadow-expiry
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-sound-core
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-input-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: collectd-mod-uptime
+Version: 5.12.0-10
+Depends: libc, collectd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-vipw
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-user-nic
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libDiagAgent
+Version: 1
+Depends: libc, rdkloggers, libctimer, cslib, dbuswrapper, hal-nokia
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libnettle8
+ABIVersion: 8
+Version: 3.6-1
+Depends: libc, libgmp10
+Provides: libnettle
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-destroy
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-gpio-button-hotplug
+Version: 5.4.179-3
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ikconfig
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: SyncMgr
+Version: 1
+Depends: libc, pcd, rdkloggers, common, mosquitto, simplelib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rtty-openssl
+Version: 6.6.1-1
+Depends: libc, libuwsc-openssl
+Provides: rtty
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: logd
+Version: 2020-10-25-9ef88681-2
+Depends: libc, libubox20210516, libubus20210630, libblobmsg-json20210516, libuci20130104
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-mt_wifi
+Version: 5.4.179+1.0-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-hw_nat, kmod-warp, kmod-wifi_md_coex
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mipc
+Version: 1.0
+Depends: libc, uclibcxx, libpthread
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-nologin
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-config
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ppp-mod-pptp
+Version: 2.4.8.git-2020-10-03-3
+Depends: libc, kmod-pptp, kmod-mppe, resolveip
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: HAMgr
+Version: 1
+Depends: libc, pcd, rdkloggers, common, libsmi, liboamcore, dbuswrapper, hwinfo, libcsrv, ubuswrapper
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libreadline8
+ABIVersion: 8
+Version: 8.1-1
+Depends: libc, libncursesw6
+Provides: libreadline
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ip-bridge
+Version: 5.11.0-3
+Depends: libc, libnl-tiny1, libmnl0
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rsyslog
+Version: 8.40.0-2
+Depends: libc, libestr, libfastjson, libuuid1, zlib, libgnutls
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libnallog
+Version: 1
+Depends: libc, rdkloggers
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libdtmf_detect
+Version: 1
+Depends: libc, alsa-lib, uci, libuci20130104
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/audio 2e054a89b52a27b3a8f5fbaff6fde9572e3d5154588fe821c3a8e48b08ba8fe4
+Installed-Time: 1651899262
+
+Package: librt
+Version: 1.1.24-3
+Depends: libpthread
+Status: install hold installed
+Essential: yes
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: sigma_dut
+Version: 1
+Depends: libc, libpthread, librt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: voip
+Version: 1-1.0
+Depends: libc, libstdcpp6, alsa-lib, cslib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: Web
+Version: 1
+Depends: libc, libctimer, liboamcore, libubox20210516, libuv1, libopenssl1.1, libcurl4, libdbus, libubus20210630, libuci20130104, libunwind8, libmosquitto, libjson-c5, libblobmsg-json20210516, pcd, libupnp, log4c, libpcre, simplelib, libxml2, ubus_service, libcjson
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libsmi
+Version: 1
+Depends: libc, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: ubuswrapper
+Version: 1
+Depends: libc, libubus20210630, libubox20210516, libblobmsg-json20210516, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: mtk_netagent
+Version: 1.0-1
+Depends: libc, libstdcpp6, mipc, libubox20210516, libubus20210630, uci
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: 1905daemon
+Version: 1.0
+Depends: libc, wapp, libnl-tiny1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: cs-crypto
+Version: 1
+Depends: libc, libopenssl1.1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow
+Version: 4.8.1-3
+Depends: libc, shadow-chage, shadow-chfn, shadow-chgpasswd, shadow-chpasswd, shadow-chsh, shadow-expiry, shadow-faillog, shadow-gpasswd, shadow-groupadd, shadow-groupdel, shadow-groupmems, shadow-groupmod, shadow-groups, shadow-grpck, shadow-grpconv, shadow-grpunconv, shadow-lastlog, shadow-login, shadow-logoutd, shadow-newgidmap, shadow-newgrp, shadow-newuidmap, shadow-newusers, shadow-nologin, shadow-passwd, shadow-pwck, shadow-pwconv, shadow-pwunconv, shadow-su, shadow-useradd, shadow-userdel, shadow-usermod, shadow-vipw
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-userdel
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libopenssl1.1
+ABIVersion: 1.1
+Version: 1.1.1k-1
+Depends: libc
+Provides: libopenssl
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-gpasswd
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rsync
+Version: 3.2.3-3
+Depends: libc, libpopt0, zlib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: openssh-keygen
+Version: 8.5p1-1
+Depends: libc, libopenssl1.1, zlib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: collectd-mod-iwinfo
+Version: 5.12.0-10
+Depends: libc, collectd, libiwinfo20210430
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-groupdel
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-btmtk_uart
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: homeagent
+Version: 1
+Depends: libc, libnubus, libblobmsg-json20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: bbdcellularhandler
+Version: 1
+Depends: libc, mnld, hwinfo, libubox20210516, mipc, cellularcomm, lbs_em, libctimer, rdkloggers, wanip
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: librpc
+Version: 2015-11-04-a921e3ded051746f9f7cd5e5a312fb6771716aac
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: LanhostMgr
+Version: 1
+Depends: libc, liboamcore, libnubus, libuci20130104, cslib, hwinfo, featuredb, libmosquitto, pcd, libsmi, rdkloggers, dbuswrapper, libtimer, libctimer, libcjson, libnal, easymesh, homeagent
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libipset13
+ABIVersion: 13
+Version: 7.6-1
+Depends: libc, kmod-ipt-ipset, libmnl0
+Provides: libipset
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: sysevent
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: uclibcxx
+Version: 0.2.5-3
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: hwnat
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: thc-ipv6-alive6
+Version: 2.7-1
+Depends: libc, libpcap1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libaudioparamparser
+Version: 1
+Depends: libc, libstdcpp6, libxml2, uci, libuci20130104
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/speech_property ff9047d18de320c367d1c00e09c600d9498c2871c630416612c88b9225438d19
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: lpa-command
+Version: 1
+Depends: libc, lpa-sdk
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-chage
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: nwf
+Version: 1.0
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libip6tc2
+ABIVersion: 2
+Version: 1.8.7-1
+Depends: libc, libxtables12
+Provides: libip6tc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nfnetlink-log
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nfnetlink
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-crypto-ecb
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-manager
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: iptables
+Version: 1.8.7-1
+Depends: libc, kmod-ipt-core, libip4tc2, libip6tc2, libxtables12
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: openwrt-keyring
+Version: 2021-02-20-49283916-2
+Depends: libc
+Provides: lede-keyring
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: 464xlat
+Version: 12
+Depends: libc, kmod-nat46, ip
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: openvpn-openssl
+Version: 2.5.3-3
+Depends: libc, kmod-tun, liblzo2, libopenssl1.1
+Provides: openvpn, openvpn-crypto
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/openvpn 069584bd1b77d5841df8698411d7ede62bf26bf3727a6a2ad4ab4296d23844da
+ /etc/openvpn.user 74d30bb379f0bd977919821284c85e776b1da4f28141dee0083d1d6e5a28072a
+Installed-Time: 1651899262
+
+Package: lxc-usernsexec
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libsndfile
+Version: 2019-04-21-25824cb9-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: buildinfo
+Version: 2019-09-15
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nf-conntrack-netlink
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nfnetlink, kmod-ipt-conntrack
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-libphy
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-des
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libopenssl-afalg
+Version: 1.1.1k-1
+Depends: libc, libopenssl1.1, kmod-crypto-user, libopenssl-conf
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libext2fs2
+ABIVersion: 2
+Version: 1.45.6-2
+Depends: libc, libuuid1, libblkid1, libss2, libcomerr0
+Provides: libext2fs
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libubox20210516
+ABIVersion: 20210516
+Version: 2021-05-16-b14c4688-2
+Depends: libc
+Provides: libubox
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: common
+Version: 1
+Depends: libc, libstdcpp6, libunwind8
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-nf-nathelper-extra
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-nat, kmod-lib-textsearch, kmod-ipt-raw, kmod-asn1-decoder
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: nwcc_conf
+Version: 2020-05-15
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: jshn
+Version: 2021-05-16-b14c4688-2
+Depends: libc, libjson-c5, libubox20210516, libblobmsg-json20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: modemlog
+Version: 1
+Depends: libc, rdkloggers
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: procps
+Version: 3.2.8-1
+Depends: libc, libncurses6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: collectd-mod-vmem
+Version: 5.12.0-10
+Depends: libc, collectd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-core
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-reject, kmod-nf-ipt, kmod-nf-nat, kmod-nf-conntrack
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: e2fsprogs
+Version: 1.45.6-2
+Depends: libc, libuuid1, libext2fs2
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/e2fsck.conf dece11e2b15f487d7d2bf9f96abe2eaaf9cd33f02d7b9725b9116023d7786cac
+Installed-Time: 1651899262
+
+Package: usb_init
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: wanip
+Version: 1
+Depends: libc, rdkloggers
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libcares
+Version: 1.17.2-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libndkimpl
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-ipsec
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-execute
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ppp
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-lib-crc-ccitt, kmod-slhc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: EthWanMgr
+Version: 1
+Depends: libc, liboamcore, libsmi, pcd, libjson-c5, hwinfo, libunwind8, libubus20210630, libubox20210516, libmosquitto, log4c, simplelib, libtimer, libctimer
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libopenssl-conf
+Version: 1.1.1k-1
+Depends: libc, libopenssl1.1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/ssl/openssl.cnf 8c0a2ed7df71e3c29ba8a68b13762abe3872c4a75f24c08da58bfd12f6870c8b
+Installed-Time: 1651899262
+
+Package: libncurses6
+ABIVersion: 6
+Version: 6.2-3
+Depends: libc, terminfo
+Provides: libncursesw, libncurses, libncursesw6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-faillog
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-groups
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: perfmgr
+Version: 1
+Depends: libc, libstdcpp6, pcd, libunwind8, libmosquitto, libjson-c5, hwinfo, rdkloggers, libctimer, liboamcore, libsmi
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: cfgmgr
+Version: 1
+Depends: libc, zlib, pcd, libuci20130104, libunwind8, liboamcore, libtimer, sysevent, libcjson, ubuswrapper, libnal, libndkimpl, rgwjson, rgw-sal, pc-sal, libwldrv, homeagent, libnubus, libndbus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libjpeg-turbo
+Version: 2.0.6-1
+Depends: libc
+Provides: libjpeg
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-ipt-ipset
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core, kmod-nfnetlink
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: StatMgrLib
+Version: 1
+Depends: libc, libsmi, liboamcore, rdkloggers, pcd, dbuswrapper, libdbus, libtimer, libctimer, libcjson, hal-nokia
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libctimer
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: ledmgr
+Version: 1
+Depends: libc, libstdcpp6, libunwind8, libmosquitto, libjson-c5, rdkloggers, libctimer, liboamcore
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: atf
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: preloader
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-null
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-hash
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libunwind8
+ABIVersion: 8
+Version: 1.5.0-1
+Depends: libc, zlib
+Provides: libunwind
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-utils
+Version: 4.8.1-3
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: collectd-mod-load
+Version: 5.12.0-10
+Depends: libc, collectd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: tc-mod-iptables
+Version: 5.11.0-3
+Depends: libc, libxtables12
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libpcap1
+ABIVersion: 1
+Version: 1.9.1-3.1
+Depends: libc
+Provides: libpcap
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: cslib
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-newusers
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libiwinfo20210430
+ABIVersion: 20210430
+Version: 2021-04-30-c45f0b58-2.1
+Depends: libc, libnl-tiny1, libuci20130104, libubus20210630, libiwinfo-data
+Provides: libiwinfo
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libss2
+ABIVersion: 2
+Version: 1.45.6-2
+Depends: libc, libcomerr0
+Provides: libss
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libjson-c5
+ABIVersion: 5
+Version: 0.15-1
+Depends: libc
+Provides: libjson-c
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libmapd
+Version: 1.0
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: uhttpd
+Version: 2021-03-21-15346de8-2
+Depends: libc, libubox20210516, libblobmsg-json20210516, libjson-script20210516, libjson-c5
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/config/uhttpd 34b88c64a0434b70a0b9308a2049571cb2f1a72c9e11f1b588db619a84f8d8bd
+Installed-Time: 1651899262
+
+Package: cellularmgr
+Version: 1
+Depends: libc, tr069, cslib, syscfg, bbdcellularhandler, hwinfo, common, libsmi, libcjson, dbuswrapper, liboamcore, pcd, libunwind8
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-iptunnel4
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: medmcu
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nf-conntrack
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libmapper
+Version: 1
+Depends: libc, libupnp, liboamcore, cs-crypto, hwinfo, syscfg, DhcpApi, libwldrv
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-iptunnel6
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-ipsec4
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipsec, kmod-iptunnel4
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libcurl4
+ABIVersion: 4
+Version: 7.79.1-1
+Depends: libc, libopenssl1.1, zlib, libnghttp2-14, ca-bundle
+Provides: libcurl
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipsec6
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipsec, kmod-iptunnel6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: iptables-mod-conntrack-extra
+Version: 1.8.7-1
+Depends: libc, iptables, kmod-ipt-conntrack-extra, kmod-ipt-raw
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-snapshot
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: usign
+Version: 2020-05-23-f1f65026-1
+Depends: libc, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libdnsblock
+Version: 1
+Depends: libc, liboamcore
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: tc-tiny
+Version: 5.11.0-3
+Depends: libc, kmod-sched-core, libxtables12, tc-mod-iptables, libmnl0
+Provides: tc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Alternatives: 200:/sbin/tc:/usr/libexec/tc-tiny
+
+Package: ip6tables
+Version: 1.8.7-1
+Depends: libc, kmod-ip6tables, iptables
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mnld
+Version: 1.0.0-1
+Depends: libc, librt, libpthread, zlib, libcurl4, libopenssl1.1, libmnl_gnss
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: zlib
+Version: 1.2.11-3
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: shadow-grpconv
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-chsh
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-slabtop
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: parentalCtl
+Version: 1
+Depends: libc, libstdcpp6, libuci20130104, libnubus, pc-dns, librgwlog, libndkimpl, libunwind8, libnfnetlink0, libnetfilter-queue1, hwinfo
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-autostart
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nf-ipt6
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-ipt, kmod-nf-nat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: dpm
+Version: 1.0
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: sspm
+Version: 1.0
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: conntrack
+Version: 1.4.6-3
+Depends: libc, libnetfilter-conntrack3, libnetfilter-cttimeout1, libnetfilter-cthelper0, libnetfilter-queue1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-fs-autofs4
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: gpssupportcheck
+Version: 1
+Depends: libc, libubox20210516, hwinfo
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: wlandrv-stub
+Version: 1
+Depends: libc
+Provides: libwldrv
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: collectd-mod-rrdtool
+Version: 5.12.0-10
+Depends: libc, collectd, librrd1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ca-bundle
+Version: 20210119-1
+Depends: libc
+Provides: ca-certs
+Status: install user installed
+Architecture: all
+Installed-Time: 1651899262
+
+Package: shadow-logoutd
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lbs_em
+Version: 1
+Depends: libc, uclibcxx
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libuclient20201210
+ABIVersion: 20201210
+Version: 2021-05-14-6a6011df-1
+Depends: libc, libubox20210516
+Provides: libuclient
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-chgpasswd
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: collectd-mod-curl
+Version: 5.12.0-10
+Depends: libc, collectd, libcurl4
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rgw-sal
+Version: 1
+Depends: libc, libblobmsg-json20210516, libnubus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: collectd-mod-memory
+Version: 5.12.0-10
+Depends: libc, collectd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-ipopt
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: statmgr
+Version: 1
+Depends: libc, libstdcpp6, pcd, libmosquitto, libjson-c5, libcurl4, libubus20210630, hwinfo, rdkloggers, libctimer, dbuswrapper, syscfg, libPortConfig, liboamcore, libsmi, libdnsblock, ubuswrapper
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: buttonmgr
+Version: 1
+Depends: libc, libstdcpp6, libmosquitto, libjson-c5, hal-nokia, rdkloggers, common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nat46
+Version: 5.4.179+2020-08-17-362640b4-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libtrm
+Version: 1.0
+Depends: libc, libpthread
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mtktest
+Version: 1
+Depends: libc, simplelib, libstdcpp6, hal-nokia
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-nf-conntrack6
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nf-conntrack
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libgcc1
+ABIVersion: 1
+Version: 8.4.0-3
+Provides: libgcc
+Status: install hold installed
+Essential: yes
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: bluedroid
+Version: 6.0.0
+Depends: libc, zlib, libstdcpp6
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libstdcpp6
+ABIVersion: 6
+Version: 8.4.0-3
+Provides: libstdcpp
+Status: install hold installed
+Essential: yes
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: vnstati2
+Version: 2.7-1
+Depends: libc, libsqlite3-0, vnstat2, libgd
+Conflicts: vnstat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-watch
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: easymesh
+Version: 1
+Depends: libnal, libc, libndbus, libubox20210516, libuv1, libopenssl1.1, libcjson, cslib, ussa, libubus20210630
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: whw_che
+Version: 1-1.0
+Depends: libc, libcjson, libcurl4, libnal, libndbus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: vpnbypass
+Version: 1.3.2-1
+Depends: libc, ipset, iptables
+Status: install user installed
+Architecture: all
+Conffiles:
+ /etc/config/vpnbypass 222c25d7a99bab8d878b5d27b7b65bd1d124608b15ff3cfa0c5c43c8d11855d7
+Installed-Time: 1651899262
+
+Package: 8021xd
+Version: 1.0
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-lastlog
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: hwinfo
+Version: 1
+Depends: libc, libstdcpp6, cs-crypto, featuredb, simplelib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: librrd1
+Version: 1.0.50-3
+Depends: libc, zlib
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: switch
+Version: 1
+Depends: libc, libnl-tiny1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libndbus
+Version: 1
+Depends: libc, libcsrv, libdbus
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: script-utils
+Version: 2.36.1-2
+Depends: libc, librt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-snice
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libexpat
+Version: 2.2.10-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: ubox
+Version: 2020-10-25-9ef88681-2
+Depends: libc, libubox20210516, ubusd, ubus, libubus20210630, libuci20130104
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+Alternatives: 100:/sbin/rmmod:/sbin/kmodloader, 100:/sbin/insmod:/sbin/kmodloader, 100:/sbin/lsmod:/sbin/kmodloader, 100:/sbin/modinfo:/sbin/kmodloader, 100:/sbin/modprobe:/sbin/kmodloader
+
+Package: kernel
+Version: 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: procps-skill
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: iptables-mod-nflog
+Version: 1.8.7-1
+Depends: libc, iptables, kmod-nfnetlink-log, kmod-ipt-nflog
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: blkid
+Version: 2.36.1-2
+Depends: libc, libblkid1, libuuid1
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-ps
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-login
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rpcd-mod-iwinfo
+Version: 2021-03-11-ccb75178-1
+Depends: libc, libubus20210630, libubox20210516, rpcd, libiwinfo20210430
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: openssh-server-pam
+Version: 8.5p1-1
+Depends: libc, libopenssl1.1, zlib, libpthread, openssh-keygen, libpam
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/pam.d/sshd e2825348b2eb6c7231cf9b406e853be73d798eb61e1ea99d0aafdb357c862ac9
+ /etc/security/access-sshd-local.conf 202a02a16956d1e6dabcfe7ff68233441db1e04026852981706fb8e21a81245f
+ /etc/ssh/sshd_config baec21d2725558cd9f723773b7d8302af02c631c8ceeaa2fab890c49cabaa57c
+Installed-Time: 1651899262
+
+Package: ntpdate
+Version: 4.2.8p15-4
+Depends: libc, libopenssl1.1, libpthread, libcap, libevent2-pthreads7
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libnal
+Version: 1
+Depends: libc, liboamcore, libnallog, libnubus, libwldrv, ubuswrapper, sysevent, easymesh, useragent
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-nfnetlink-queue
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-nfnetlink
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: adbd_usb
+Version: 1
+Depends: libc, uci, libuci20130104, ubox, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: dtc
+Version: 1.6.0-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libltdl7
+ABIVersion: 7
+Version: 2.4.6-2
+Depends: libc
+Provides: libltdl
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: alsa-utils
+Version: 1.2.4-1
+Depends: libc, alsa-lib, alsa-ucm-conf, libncursesw6, libpthread
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libdw1
+ABIVersion: 1
+Version: 0.180-1
+Depends: libc, libelf1, libbz2-1.0
+Provides: libdw
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-cgroup
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libatomic1
+ABIVersion: 1
+Version: 8.4.0-3
+Depends: libgcc1
+Provides: libatomic
+Status: install hold installed
+Essential: yes
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-console
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-mppe
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ppp, kmod-crypto-arc4, kmod-crypto-sha1, kmod-crypto-ecb
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-grpck
+Version: 4.8.1-3
+Depends: libc, shadow-common
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libnfnetlink0
+ABIVersion: 0
+Version: 1.0.1-4
+Depends: libc
+Provides: libnfnetlink
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: ntp-utils
+Version: 4.2.8p15-4
+Depends: libc, libopenssl1.1, libpthread, libcap, libevent2-pthreads7
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: mdlogger
+Version: 1.0-1
+Depends: libc, libstdcpp6, libccci, mipc, uci, libuci20130104
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: uhttpd-mod-ubus
+Version: 2021-03-21-15346de8-2
+Depends: libc, uhttpd, libubus20210630, libblobmsg-json20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: hwcap
+Version: 1
+Depends: libc, libubox20210516, hwinfo
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libcjson
+Version: 1.7.15-3
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ccci_mdinit
+Version: 1
+Depends: libc, libccci, uci, libuci20130104, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: InitMgr
+Version: 1
+Depends: libc, rdkloggers, libsmi, featuredb, cs-crypto, hwinfo, libxml2, libPortConfig, liboamcore, libcurl4, libubox20210516, libopenssl1.1, ubuswrapper, syscfg
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: fwtool
+Version: 2019-11-12-8f7fe925-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: jsonfilter
+Version: 2018-02-04-c7e938d6-1
+Depends: libc, libubox20210516, libjson-c5
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libnetfilter-cttimeout1
+ABIVersion: 1
+Version: 1.0.0-2
+Depends: libc, libmnl0
+Provides: libnetfilter-cttimeout
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: alsa-ucm-conf
+Version: 1.2.4-1
+Depends: libc
+Status: install user installed
+Architecture: all
+Installed-Time: 1651899262
+
+Package: EventMgr
+Version: 1
+Depends: libc, liboamcore, libjson-c5, libmosquitto, simplelib, log4c, pcd, libubus20210630, libubox20210516, libblobmsg-json20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-attach
+Version: 4.0.10-1
+Depends: libc, lxc, lxc-common, libpthread, libcap, liblxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: iperf3
+Version: 3.10.1-1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kvcedit
+Version: 1
+Depends: libc, libkvcutil
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libpopt0
+ABIVersion: 0
+Version: 1.16-2
+Depends: libc
+Provides: libpopt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: wireless-tools
+Version: 29-6
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: collectd-mod-cpu
+Version: 5.12.0-10
+Depends: libc, collectd
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-crypto-arc4
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mrdump_tool
+Version: 1.0-1
+Depends: libc, zlib, libnandapi
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: libuv1
+ABIVersion: 1
+Version: 1.40.0-3
+Depends: libc, libpthread, librt
+Provides: libuv
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-crypto-sha1
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-crypto-hash
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-physdev
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core, kmod-br-netfilter
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-pppol2tp
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ppp, kmod-pppox, kmod-l2tp
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: DiagMgr
+Version: 1
+Depends: libc, libsmi, liboamcore, rdkloggers, pcd, dbuswrapper, libdbus, libtimer, libctimer, libcjson, StatMgrLib, tr143, libDiagMgrHandler
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: shadow-common
+Version: 4.8.1-3
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Conffiles:
+ /etc/login.defs 0f24021e2c162303099201915ac38278730c48bbe8848a87f083856fb27a2c3e
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: urngd
+Version: 2020-01-21-c7f7b6b6-1
+Depends: libc, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-slhc
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-lib-crc-ccitt
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ntp-keygen
+Version: 4.2.8p15-4
+Depends: libc, libopenssl1.1, libpthread, libcap, libevent2-pthreads7
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: lxc-templates
+Version: 4.0.10-1
+Depends: libc, lxc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: mii_mgr
+Version: 1
+Depends: libc
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: procps-free
+Version: 3.2.8-1
+Depends: libc, procps
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: rpcd-mod-rrdns
+Version: 20170710
+Depends: libc, rpcd, libubox20210516, libubus20210630
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ccci_fsd
+Version: 1
+Depends: libc, mtk_nvram, libubox20210516
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ppp-mod-pppoe
+Version: 2.4.8.git-2020-10-03-3
+Depends: libc, kmod-pppoe
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: ubus_service
+Version: 1
+Depends: libc, libjson-c5, liboamcore, hwinfo, cs-crypto, featuredb, sysevent, simplelib, libunwind8, libsmi, ubuswrapper
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libnghttp2-14
+ABIVersion: -14
+Version: 1.43.0-1
+Depends: libc
+Provides: libnghttp2
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-warp
+Version: 5.4.179+1.0-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: kmod-sched-core
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9)
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-nat
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core, kmod-nf-nat
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+Auto-Installed: yes
+
+Package: libevent2-core7
+ABIVersion: 7
+Version: 2.1.12-1
+Depends: libc
+Provides: libevent2-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+
+Package: kmod-ipt-iprange
+Version: 5.4.179-1
+Depends: kernel (= 5.4.179-1-08eaca884515a2981b34c5da95c3c2c9), kmod-ipt-core
+Status: install user installed
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Time: 1651899262
+

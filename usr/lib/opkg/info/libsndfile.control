@@ -1,0 +1,15 @@
+Package: libsndfile
+Version: 2019-04-21-25824cb9-1
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/packages/libs/libsndfile
+SourceName: libsndfile
+License: LGPLv2.1
+LicenseFiles: COPYING
+Section: libs
+SourceDateEpoch: 1649813324
+CPE-ID: cpe:/a:libsndfile_project:libsndfile
+Maintainer: Peter Wagner <tripolar@gmx.at>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 198759
+Description:  libsndfile is a library of C routines for reading and writing files
+ containing sampled audio data.

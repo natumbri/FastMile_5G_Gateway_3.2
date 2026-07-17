@@ -1,0 +1,1229 @@
+{
+  "MosqTopics": [
+    "/Device/Service/LogicalLED/ACSLinkState",
+    "/Device/Service/LogicalLED/CriticalAlarm",
+    "/Device/Service/LogicalLED/MajorAlarm",
+    "/Device/Service/LogicalLED/MinorAlarm",
+    "/Device/Service/LogicalLED/WarningAlarm",
+    "/Device/Service/LogicalLED/IndeterminateAlarm",
+    "/Device/Service/LogicalLED/CellularNetwork",
+    "/Device/Service/LogicalLED/CellSignal",
+    "/Device/Service/LogicalLED/CellMeasurementCellularNetwork",
+    "/Device/Service/LogicalLED/CellMeasurementCellSignal",
+    "/Device/Service/LogicalLED/SIM",
+    "/Device/Service/LogicalLED/WPS",
+    "/Device/Service/LogicalLED/DefaultPDNConnection",
+    "/Device/Service/LogicalLED/ControllerTemperature",
+    "/Device/Service/LogicalLED/ModemTemperature",
+    "/Device/Service/LogicalLED/Process",
+    "/Device/Service/LogicalLED/SWUpgrade",
+    "/Device/Service/LogicalLED/FactoryReset",
+    "/Device/Service/LogicalLED/Accelerometer",
+    "/Device/Service/LogicalLED/BT",
+    "/Device/Service/LogicalLED/EthWAN",
+    "/Device/Service/LogicalLED/ActiveWAN",
+    "/Device/Service/LogicalLED/EndUserTrafficBlock",
+    "/Device/Service/LogicalLED/AllTrafficBlock"
+  ],
+  "LEDNumber": 5,
+  "InitDelay": 12,
+  "FWAG": {
+    "PhysicalLEDInitList": {
+      "PhysicalLEDList": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "LEDModeList": [
+        "Off",
+        "Off",
+        "Off",
+        "Off",
+        "Off"
+      ],
+      "LEDColorList": [
+        "White",
+        "White",
+        "White",
+        "White",
+        "White"
+      ],
+      "LEDBrightnessList": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "OperatorControlledTimerMappingList": [
+      {
+        "DBParameter": "X_ALU-COM_StatusLED_TIMEOUT",
+        "LogicalLEDList": [
+          {
+            "LogicalLed": "WPS",
+            "Event": 2
+          }
+        ]
+      },
+      {
+        "DBParameter": "X_ALU-COM_SignalLED_TIMEOUT",
+        "LogicalLEDList": [
+          {
+            "LogicalLed": "CellMeasurementCellSignal",
+            "Event": 0
+          },
+          {
+            "LogicalLed": "CellMeasurementCellSignal",
+            "Event": 1
+          },
+          {
+            "LogicalLed": "CellMeasurementCellSignal",
+            "Event": 2
+          },
+          {
+            "LogicalLed": "CellMeasurementCellularNetwork",
+            "Event": 1
+          },
+          {
+            "LogicalLed": "CellMeasurementCellularNetwork",
+            "Event": 2
+          },
+          {
+            "LogicalLed": "CellMeasurementCellularNetwork",
+            "Event": 3
+          }
+        ]
+      }
+    ],
+    "LEDPatternList": [
+      {
+        "LEDPattern": "SlowBlinking",
+        "LightDuration": 1000,
+        "BlinkInterval": 2000
+      },
+      {
+        "LEDPattern": "FastBlinking",
+        "LightDuration": 100,
+        "BlinkInterval": 500
+      },
+      {
+        "LEDPattern": "ColorGeneration",
+        "LEDColor": "Red",
+        "LEDBrightness": 1,
+        "RGBValue": [
+          255,
+          0,
+          0
+        ]
+      },
+      {
+        "LEDPattern": "ColorGeneration",
+        "LEDColor": "Red",
+        "LEDBrightness": 2,
+        "RGBValue": [
+          128,
+          0,
+          0
+        ]
+      },
+      {
+        "LEDPattern": "ColorGeneration",
+        "LEDColor": "Green",
+        "LEDBrightness": 1,
+        "RGBValue": [
+          0,
+          255,
+          0
+        ]
+      },
+      {
+        "LEDPattern": "ColorGeneration",
+        "LEDColor": "Green",
+        "LEDBrightness": 2,
+        "RGBValue": [
+          0,
+          128,
+          0
+        ]
+      },
+      {
+        "LEDPattern": "ColorGeneration",
+        "LEDColor": "Yellow",
+        "LEDBrightness": 1,
+        "RGBValue": [
+          0,
+          0,
+          255
+        ]
+      },
+      {
+        "LEDPattern": "ColorGeneration",
+        "LEDColor": "Yellow",
+        "LEDBrightness": 2,
+        "RGBValue": [
+          0,
+          0,
+          128
+        ]
+      },
+      {
+        "LEDPattern": "ColorGeneration",
+        "LEDColor": "White",
+        "LEDBrightness": 1,
+        "RGBValue": [
+          120,
+          240,
+          60
+        ]
+      }
+    ],
+    "LEDMappingList": [
+      {
+        "LogicalLED": "Process",
+        "Event": 0,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          70
+        ],
+        "LEDColorList": [
+          "Green"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "On"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "Process",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          70
+        ],
+        "LEDColorList": [
+          "Red"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "On"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "BT",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          125,
+          125
+        ],
+        "LEDColorList": [
+          "Blue",
+          "Blue"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "SlowBlinking",
+          "SlowBlinking"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "BT",
+        "Event": 2,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          125,
+          125
+        ],
+        "LEDColorList": [
+          "Blue",
+          "Blue"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "On"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 10,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "BT",
+        "Event": 3,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          125,
+          125
+        ],
+        "LEDColorList": [
+          "Blue",
+          "Blue"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "",
+          ""
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "SIM",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          110
+        ],
+        "LEDColorList": [
+          "Red"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "SlowBlinking"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "SIM",
+        "Event": 2,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          110
+        ],
+        "LEDColorList": [
+          "Red"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "SlowBlinking"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "ActiveWAN",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          115
+        ],
+        "LEDColorList": [
+          "Green"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "FastBlinking"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "ActiveWAN",
+        "Event": 2,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          115
+        ],
+        "LEDColorList": [
+          "Green"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "On"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "ActiveWAN",
+        "Event": 3,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          115
+        ],
+        "LEDColorList": [
+          "Red"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "On"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "WPS",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          120
+        ],
+        "LEDColorList": [
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "SlowBlinking"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false
+      },
+      {
+        "LogicalLED": "WPS",
+        "Event": 2,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          120
+        ],
+        "LEDColorList": [
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "FastBlinking"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 5,
+        "OperationControlCapability": false
+      },
+      {
+        "LogicalLED": "CriticalAlarm",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          95,
+          105
+        ],
+        "LEDColorList": [
+          "Red",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "EndUserTrafficBlock",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          96,
+          106
+        ],
+        "LEDColorList": [
+          "Red",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "AllTrafficBlock",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          97,
+          107
+        ],
+        "LEDColorList": [
+          "Red",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "FactoryReset",
+        "Event": 3,
+        "PhysicalLEDList": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          130,
+          130,
+          130,
+          130,
+          130
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "SlowBlinking",
+          "SlowBlinking",
+          "SlowBlinking",
+          "SlowBlinking",
+          "SlowBlinking"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false
+      },
+      {
+        "LogicalLED": "FactoryReset",
+        "Event": 4,
+        "PhysicalLEDList": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          135,
+          135,
+          135,
+          135,
+          135
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "FastBlinking",
+          "FastBlinking",
+          "FastBlinking",
+          "FastBlinking",
+          "FastBlinking"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false
+      },
+      {
+        "LogicalLED": "CellSignal",
+        "Event": 0,
+        "PhysicalLEDList": [
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          90,
+          90,
+          90
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "Off",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "SWUpgrade",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1
+        ],
+        "PriorityList": [
+          140
+        ],
+        "LEDColorList": [
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1
+        ],
+        "LEDModeList": [
+          "FastBlinking"
+        ],
+        "LEDActionDelay": [
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "CellSignal",
+        "Event": 1,
+        "PhysicalLEDList": [
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          90,
+          90,
+          90
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "On",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellSignal",
+        "Event": 2,
+        "PhysicalLEDList": [
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          90,
+          90,
+          90
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "On",
+          "On"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellMeasurementCellSignal",
+        "Event": 100,
+        "PhysicalLEDList": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          101,
+          91,
+          91,
+          91
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "FastBlinking",
+          "FastBlinking",
+          "FastBlinking",
+          "FastBlinking"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellMeasurementCellSignal",
+        "Event": 0,
+        "PhysicalLEDList": [
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          91,
+          91,
+          91
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "Off",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 5,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellMeasurementCellSignal",
+        "Event": 1,
+        "PhysicalLEDList": [
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          91,
+          91,
+          91
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "On",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 5,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellMeasurementCellSignal",
+        "Event": 2,
+        "PhysicalLEDList": [
+          3,
+          4,
+          5
+        ],
+        "PriorityList": [
+          91,
+          91,
+          91
+        ],
+        "LEDColorList": [
+          "White",
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "On",
+          "On"
+        ],
+        "LEDActionDelay": [
+          0,
+          0,
+          0
+        ],
+        "DurationTime": 5,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellularNetwork",
+        "Event": 0,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          100,
+          100
+        ],
+        "LEDColorList": [
+          "Red",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "CellularNetwork",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          100,
+          100
+        ],
+        "LEDColorList": [
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellularNetwork",
+        "Event": 2,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          100,
+          100
+        ],
+        "LEDColorList": [
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "",
+          "On"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellularNetwork",
+        "Event": 3,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          100,
+          100
+        ],
+        "LEDColorList": [
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "",
+          "On"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 0,
+        "OperationControlCapability": true,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellMeasurementCellularNetwork",
+        "Event": 0,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          101,
+          101
+        ],
+        "LEDColorList": [
+          "Red",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "On",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 5,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_StatusLED_Enable"
+      },
+      {
+        "LogicalLED": "CellMeasurementCellularNetwork",
+        "Event": 1,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          101,
+          101
+        ],
+        "LEDColorList": [
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "",
+          "Off"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 5,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellMeasurementCellularNetwork",
+        "Event": 2,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          101,
+          101
+        ],
+        "LEDColorList": [
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "",
+          "On"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 5,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      },
+      {
+        "LogicalLED": "CellMeasurementCellularNetwork",
+        "Event": 3,
+        "PhysicalLEDList": [
+          1,
+          2
+        ],
+        "PriorityList": [
+          101,
+          101
+        ],
+        "LEDColorList": [
+          "White",
+          "White"
+        ],
+        "LEDBrightnessList": [
+          1,
+          1
+        ],
+        "LEDModeList": [
+          "",
+          "On"
+        ],
+        "LEDActionDelay": [
+          0,
+          0
+        ],
+        "DurationTime": 5,
+        "OperationControlCapability": false,
+        "OperationControlDBParameter": "X_ALU-COM_SignalLED_Enable"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+Package: libncurses6
+Version: 6.2-3
+Depends: libc, terminfo
+Provides: libncursesw, libncurses, libncursesw6
+Source: package/libs/ncurses
+SourceName: libncurses
+License: MIT
+LicenseFiles: README
+Section: libs
+SourceDateEpoch: 1649813324
+ABIVersion: 6
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 235016
+Description:  Terminal handling library (Unicode)

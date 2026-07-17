@@ -1,0 +1,7 @@
+{
+    "imagedownload":false,
+    "firstRequestRetryInterval":0,
+    "firstRequestRetryIntervalCnt":3,
+    "serverConnectionTimeout":5,
+    "sourceStartPort":60961
+}

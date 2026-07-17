@@ -1,0 +1,188 @@
+251107-01:43:14.856670 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:43:14.857014 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:43:14.857121 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:43:14.906192 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:43:14.906284 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:43:14.906311 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:43:14.906332 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-01:45:14.923495 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-01:45:14.923572 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:45:14.923613 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:45:14.923667 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:45:14.956657 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:45:14.956750 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:45:14.956779 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:45:14.956802 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-01:47:14.975155 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-01:47:14.975238 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:47:14.975280 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:47:14.975335 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:47:15.016246 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:47:15.016337 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:47:15.016363 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:47:15.016384 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-01:49:15.035116 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-01:49:15.035200 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:49:15.035242 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:49:15.035297 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:49:15.066803 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:49:15.066996 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:49:15.067079 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:49:15.067285 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-01:51:15.083590 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-01:51:15.083673 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:51:15.083714 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:51:15.083791 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:51:15.126248 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:51:15.126457 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:51:15.126557 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:51:15.126640 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-01:53:15.142660 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-01:53:15.142741 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:53:15.142783 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:53:15.142837 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:53:15.176218 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:53:15.176320 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:53:15.176354 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:53:15.176380 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-01:55:15.197539 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-01:55:15.197688 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:55:15.197774 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:55:15.197875 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:55:15.236394 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:55:15.236568 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:55:15.236641 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:55:15.236700 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-01:57:15.257451 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-01:57:15.257543 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:57:15.257592 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:57:15.257653 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:57:15.296245 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:57:15.296334 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:57:15.296361 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:57:15.296382 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-01:59:15.315252 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-01:59:15.315336 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-01:59:15.315378 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-01:59:15.315433 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-01:59:15.346496 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-01:59:15.346774 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:59:15.346865 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-01:59:15.346935 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:01:15.366783 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:01:15.366868 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:01:15.366911 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:01:15.366967 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:01:15.406197 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:01:15.406289 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:01:15.406316 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:01:15.406337 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:03:15.423755 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:03:15.423838 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:03:15.423880 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:03:15.423934 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:03:15.456344 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:03:15.456540 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:03:15.456625 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:03:15.456694 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:05:15.478571 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:05:15.478655 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:05:15.478697 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:05:15.478752 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:05:15.516427 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:05:15.516614 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:05:15.516697 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:05:15.516766 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:07:15.538737 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:07:15.538895 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:07:15.538994 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:07:15.539108 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:07:15.576231 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:07:15.576408 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:07:15.576518 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:07:15.576582 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:09:15.598458 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:09:15.598597 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:09:15.598679 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:09:15.598778 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:09:15.636145 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:09:15.636235 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:09:15.636262 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:09:15.636284 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:11:15.656908 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:11:15.656992 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:11:15.657034 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:11:15.657089 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:11:15.716160 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:11:15.716255 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:11:15.716281 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:11:15.716303 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:13:15.737262 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:13:15.737416 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:13:15.737509 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:13:15.737670 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:13:15.776262 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:13:15.776455 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:13:15.776538 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:13:15.776608 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:15:15.798500 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:15:15.798586 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:15:15.798628 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:15:15.798682 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:15:15.856166 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:15:15.856262 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:15:15.856291 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:15:15.856312 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:17:15.878129 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:17:15.878230 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:17:15.878288 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:17:15.878360 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:17:15.956195 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:17:15.956281 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:17:15.956308 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:17:15.956330 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:19:15.973371 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:19:15.973455 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:19:15.973497 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:19:15.973551 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:19:16.036204 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:19:16.036299 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:19:16.036326 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:19:16.036347 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:21:16.057087 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:21:16.057255 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:21:16.057356 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:21:16.057473 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:21:16.096451 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:21:16.096664 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:21:16.096763 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:21:16.097003 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.
+251107-02:23:16.118936 [lanhostd,info,11776] lh_handle_add_bridge 5047: try to add new br br-lan1.
+251107-02:23:16.119095 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4727: Open netlink socket(br-lan1) fd 25 (Success).
+251107-02:23:16.119287 [lanhostd,info,11776] lh_init_netlink_socket_for_br 4756: uloop_fd_add(br_info[1].g_netlink_socket. fd 25 flags 1)
+251107-02:23:16.119413 [lanhostd,err,11776] open_arp_socket 977: setsockopt and bind failed errno 19, socket 27, br br-lan1
+251107-02:23:16.156141 [lanhostd,err,11776] lh_init_arp_socket_for_br 4680: Open ARP socket(br-lan1) (Failed)
+
+251107-02:23:16.156226 [lanhostd,info,11776] lh_close_netlink_socket 4638: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:23:16.156254 [lanhostd,info,11776] lh_close_netlink_socket 4642: uloop_fd_delete: br_info[1].g_netlink_socket.fd=25 for br br-lan1
+251107-02:23:16.156275 [lanhostd,err,11776] lh_handle_add_bridge 5051: init sockets(br-lan1) failed. Ignore.

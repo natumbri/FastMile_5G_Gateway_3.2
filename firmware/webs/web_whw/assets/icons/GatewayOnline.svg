@@ -1,0 +1,14 @@
+<svg width="170" height="170" viewBox="0 0 170 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="85" cy="85" r="85" fill="#E4F1FF"/>
+<mask id="mask0" mask-type="alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="170" height="170">
+<path d="M85 170C131.944 170 170 131.944 170 85C170 38.0558 131.944 0 85 0C38.0558 0 0 38.0558 0 85C0 131.944 38.0558 170 85 170Z" fill="#E4F1FF"/>
+</mask>
+<g mask="url(#mask0)">
+<rect y="110" width="170" height="60" fill="#C7E2FF"/>
+</g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M112.443 131.021C112.443 134.421 109.893 137.214 106.857 137.214H63.8714C60.8356 137.214 58.2856 134.421 58.2856 131.021" fill="#A1B0B8"/>
+<path d="M112.443 132C112.443 134.671 109.893 136.978 106.857 136.978H63.8714C60.8356 136.978 58.2856 134.793 58.2856 132H112.443Z" fill="#0168FF"/>
+<path opacity="0.8" d="M112.442 132C112.442 134.671 109.892 136.978 106.857 136.978H63.8709C60.8352 136.978 58.2852 134.793 58.2852 132H112.442Z" fill="#666666"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M55.1284 32.7858H114.871L114.993 131.507H55.2498L55.1284 32.7858Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M100.421 32.7858H110.257L110.379 131.021H100.543L100.421 32.7858Z" fill="#FAF5FA"/>
+</svg>

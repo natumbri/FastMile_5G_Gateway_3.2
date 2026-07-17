@@ -1,0 +1,13 @@
+Package: logd
+Version: 2020-10-25-9ef88681-2
+Depends: libc, libubox20210516, libubus20210630, libblobmsg-json20210516, libuci20130104
+Source: package/system/ubox
+SourceName: logd
+License: GPL-2.0
+Section: base
+Require-User: logd=514:logd=514
+SourceDateEpoch: 1651899105
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 15708
+Description:  OpenWrt system log implementation

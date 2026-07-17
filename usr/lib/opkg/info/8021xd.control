@@ -1,0 +1,10 @@
+Package: 8021xd
+Version: 1.0
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/wlan_daemon/802.1x
+SourceName: 8021xd
+Section: MTK Properties
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 83122
+Description:  802.1X Daemon

@@ -1,0 +1,119 @@
+#!/bin/sh
+#
+
+#This script is only for TMO Extender, should not run in CPE
+
+WORKMODE_CONF=/etc/workmode
+
+usage() {
+    echo "Usage: $0 <route | bridge | show>"   
+	exit
+}
+#
+# main
+#
+[ $# -ne 1 ] && usage
+
+image_type=`cat /etc/buildinfo | grep UNIT_TYPE | awk -F '=' '{print $2}'`
+[ "$image_type" != "ha0236ga" -a "$image_type" != "ha0336ga" ] && echo "$0 is only for TMO extender." && exit
+
+if [ "$1" == "bridge" ]
+then
+   uci set network.lan.ifname='eth0 eth1 nva0'
+   uci set network.lan.proto='dhcp'
+   uci delete network.lan.ipaddr
+   uci delete network.lan.netmask  
+   
+   #For ipv6 
+   uci set network.lan6=alias
+   uci set network.lan6.interface='lan'
+   uci set network.lan6.proto='dhcpv6'
+
+   #NO WAN
+   uci delete network.wan
+   uci delete network.wan6
+   
+   uci commit network
+   
+   /etc/init.d/dnsmasq disable
+   /etc/init.d/dnsmasq stop
+   /etc/init.d/odhcpd  disable
+   /etc/init.d/odhcpd  stop
+   
+   #Enable the new wireless network.
+   ifup wifi
+   wifi
+   
+   #Start port_monitor.sh as single instance, 
+   killall port_monitor.sh &>/dev/null
+   port_monitor.sh &
+   
+elif [ "$1" == "route" ]
+then
+   # Don't need port monitor in route mode.
+   killall port_monitor.sh &>/dev/null
+
+   uci set network.lan.ifname='eth1 ecd0 nva0'
+   uci set network.lan.proto='static'
+   uci set network.lan.ipaddr='192.168.1.1'
+   uci set network.lan.netmask='255.255.255.0'   
+
+   #Set WAN
+   uci set network.wan=interface
+   uci set network.wan.ifname='eth0'
+   uci set network.wan.proto='dhcp'
+   uci set network.wan6=interface
+   uci set network.wan6.ifname='eth0'
+   uci set network.wan6.proto='dhcpv6'
+   
+   #Delete ipv6 part 
+   uci delete network.lan6
+   
+   uci commit network   
+   
+   /etc/init.d/dnsmasq enable
+   /etc/init.d/odhcpd  enable
+   
+   #Enable the new wireless network.
+   ifup wifi
+   wifi
+elif [ "$1" == "factory" ]
+then
+   # Don't need port monitor in factory mode.
+   killall port_monitor.sh &>/dev/null
+
+   operatorID=`ri_host get OperatorID | awk '{print $2}'`
+   [ "$operatorID" != "0000" ] && usage
+   
+   uci set network.lan.ifname='eth0 eth1'
+   uci set network.lan.proto='static'
+   uci set network.lan.ipaddr='192.168.1.1'
+   uci set network.lan.netmask='255.255.255.0'   
+
+   #NO WAN
+   uci delete network.wan
+   uci delete network.wan6
+   
+   #Delete lan ipv6 part if exists 
+   uci delete network.lan6
+   
+   uci commit network
+   
+   /etc/init.d/dnsmasq enable
+   /etc/init.d/odhcpd  enable
+   
+   #Enable the new wireless network.
+   ifup wifi
+   wifi
+elif [ "$1" == "show" ] 
+then
+   cat $WORKMODE_CONF
+   exit 0
+else
+   usage 
+   exit 0
+fi
+
+#Save workmode to the file
+echo "$1" > $WORKMODE_CONF
+

@@ -1,0 +1,10 @@
+Package: thermal_core
+Version: 1.0-1
+Depends: libc, mipc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/thermal_core_mt6890
+SourceName: thermal_core
+Section: sys
+SourceDateEpoch: 1651197370
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 16344
+Description:  This package is a daemon for thermal monitoring and policy change.

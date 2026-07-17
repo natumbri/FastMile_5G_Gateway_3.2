@@ -1,0 +1,10 @@
+Package: pcd
+Version: 1
+Depends: libc, libunwind8
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/pcd-1.1.6/pcd
+SourceName: pcd
+Section: libs
+SourceDateEpoch: 1629701081
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 154107
+Description:  portable, efficient C(API) to determine call-chain

@@ -1,0 +1,14 @@
+Package: libupnp
+Version: 1.6.22-2
+Depends: libc, libpthread
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/libupnp-1.6.22/libupnp
+SourceName: libupnp
+Section: libs
+SourceDateEpoch: 1607060561
+Maintainer: Ted Hess <thess@kitschensync.net>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 500267
+Description:  The portable SDK for UPnP Devices (libupnp) provides developers with an API and
+ open source code for building control points, devices, and bridges that are
+ compliant with Version 1.0 of the  Universal Plug and Play Device Architecture
+ Specification.

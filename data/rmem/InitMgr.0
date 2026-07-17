@@ -206,3 +206,5 @@
 251106-20:58:02.168284 [InitMgr,info,28156] get_IGDDeviceInfoObject currObj->ManufacturerOUI = A4FC77
 251106-21:00:24.491271 [InitMgr,info,31278] get_IGDDeviceInfoObject currObj->ManufacturerOUI = A4FC77
 251106-21:00:25.295932 [InitMgr,info,31316] get_IGDDeviceInfoObject currObj->ManufacturerOUI = A4FC77
+251106-23:25:00.937422 [InitMgr,info,16436] get_IGDDeviceInfoObject currObj->ManufacturerOUI = A4FC77
+251106-23:25:01.064773 [InitMgr,info,16462] get_IGDDeviceInfoObject currObj->ManufacturerOUI = A4FC77

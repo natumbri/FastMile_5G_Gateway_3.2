@@ -1,0 +1,3 @@
+/usr/bin/serial_control
+/usr/bin/modem_usb_control
+/usr/lib/libStatMgr.so

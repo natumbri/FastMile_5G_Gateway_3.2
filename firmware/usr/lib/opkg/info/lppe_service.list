@@ -1,0 +1,3 @@
+/etc/init.d/lppe_service
+/usr/bin/lppe_service
+/usr/lib/libmock_nlp_impl.so

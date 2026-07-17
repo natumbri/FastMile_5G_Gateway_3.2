@@ -1,0 +1,10 @@
+Package: tr143
+Version: 1
+Depends: libc, libsmi, liboamcore, rdkloggers, pcd, dbuswrapper, libdbus, libtimer, libctimer, libcjson
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBDFWA_Appsrc/feeds/Services/Tr143
+SourceName: tr143
+Section: nokia
+SourceDateEpoch: 1623377418
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 62669
+Description:  service tr143 for DiagMgr

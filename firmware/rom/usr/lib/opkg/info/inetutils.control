@@ -1,0 +1,11 @@
+Package: inetutils
+Version: 1.9.4-1
+Depends: libc, libreadline8, libncurses6, libmosquitto, libjson-c5
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/inetutils-1.9.4/inetutils
+SourceName: inetutils
+Section: net
+SourceDateEpoch: 1616638205
+Maintainer: Entware team, entware.wl500g.info
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 34295
+Description:  Inetutils is a collection of common network programs.

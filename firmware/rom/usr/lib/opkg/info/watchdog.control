@@ -1,0 +1,12 @@
+Package: watchdog
+Version: 5.15-1
+Depends: libc, librpc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_OSS/watchdog-5.15/watchdog
+SourceName: watchdog
+License: LGPL-2.1
+Section: base
+SourceDateEpoch: 1607060561
+Maintainer: Michael Meskes <meskes@debian.org>
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 60870
+Description:  OpenWrt watchdog deamon

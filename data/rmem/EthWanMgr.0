@@ -95,3 +95,19 @@ curwan->connstate:0,ipv4addr:,ipv4mask:,ipv4gateway:,ipv4dns:,itfname:eth0,mtu:1
 251106-18:32:35.457480 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:513|newwan->connstate:1,ipv4addr:192.168.0.175,ipv4mask:255.255.255.0,ipv4gateway:192.168.0.205,ipv4dns:192.168.0.205,itfname:,mtu:0,vlanid:0,vlaniftname:,realitfname:eth0,
 curwan->connstate:1,ipv4addr:192.168.0.175,ipv4mask:255.255.255.0,ipv4gateway:192.168.0.205,ipv4dns:192.168.0.205,itfname:eth0,mtu:0,vlanid:1,vlaniftname:,realitfname:eth0 
 251106-18:32:35.457511 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:523|wanconfig no changes
+251107-00:32:35.671425 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:111|Enter ethwan_set_itfstate...
+251107-00:32:35.671501 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:120|ITFSTATE_INTERFACE:eth0
+251107-00:32:35.671528 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:126|ITFSTATE_PROTO:dhcp
+251107-00:32:35.671551 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:140|Found wanid:1
+251107-00:32:35.671574 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:155|ITFSTATE_IP:192.168.0.175
+251107-00:32:35.671598 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:175|ITFSTATE_MASK:255.255.255.0
+251107-00:32:35.671621 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:181|ITFSTATE_GATEWAY:192.168.0.205
+251107-00:32:35.671643 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:187|ITFSTATE_DNS:192.168.0.205
+251107-00:32:35.671666 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:193|ITFSTATE_MTU:0
+251107-00:32:35.671688 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:205|ITFSTATE_CONNSTATE:Connected
+251107-00:32:35.671733 [EthWanMgr,debug,3239] ethwanmgr_ubus.c:ethwan_set_itfstate:230|ethwan_new.connstate:1
+251107-00:32:35.671789 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:508|EDIT_EXISTING
+251107-00:32:35.671814 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:509|======================================================================== 
+251107-00:32:35.671848 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:513|newwan->connstate:1,ipv4addr:192.168.0.175,ipv4mask:255.255.255.0,ipv4gateway:192.168.0.205,ipv4dns:192.168.0.205,itfname:,mtu:0,vlanid:0,vlaniftname:,realitfname:eth0,
+curwan->connstate:1,ipv4addr:192.168.0.175,ipv4mask:255.255.255.0,ipv4gateway:192.168.0.205,ipv4dns:192.168.0.205,itfname:eth0,mtu:0,vlanid:1,vlaniftname:,realitfname:eth0 
+251107-00:32:35.671871 [EthWanMgr,info,3239] ethwanmgr_wan.c:process_wanconfigchange:523|wanconfig no changes

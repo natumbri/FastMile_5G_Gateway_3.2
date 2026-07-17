@@ -1,0 +1,33 @@
+#!/bin/bash
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": {
+      $3
+	}
+}
+"
+	echo $output
+  exit 
+}
+
+main()
+{
+	#P1: originator
+	#P2: input json
+#  local state=$(fw_printenv SWMState 2>/dev/null|awk -F= '{print $2}')
+  local state=$(grep SWMState /configs/SWMState 2>/dev/null|awk -F= '{print $2}')
+  state=$(echo $state)
+ 	OUTPUT="\"SWMState\":\"${state}\""
+	
+	fct_output 0 "" "${OUTPUT}"
+}
+
+main "$1" "$2"

@@ -1,0 +1,6 @@
+/lib/modules/5.4.179/algif_hash.ko
+/lib/modules/5.4.179/algif_skcipher.ko
+/lib/modules/5.4.179/af_alg.ko
+/etc/modules.d/09-crypto-user
+/lib/modules/5.4.179/algif_rng.ko
+/lib/modules/5.4.179/algif_aead.ko

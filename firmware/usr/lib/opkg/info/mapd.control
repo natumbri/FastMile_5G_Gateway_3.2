@@ -1,0 +1,10 @@
+Package: mapd
+Version: 1.0
+Depends: libc, wapp, 1905daemon, libmapd
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/wlan_daemon/mapd_bin_mt6890
+SourceName: mapd
+Section: MTK Properties
+SourceDateEpoch: 1655707985
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 722728
+Description:  wifi app daemon

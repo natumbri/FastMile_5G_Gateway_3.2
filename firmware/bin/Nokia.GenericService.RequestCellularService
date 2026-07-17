@@ -1,0 +1,188 @@
+#!/bin/bash
+DEBUG=1
+LOGFILE=/tmp/init_script.log
+
+WATCHDOG_LOCK_FD=197
+WATCHDOG_LOCK_FILE=/tmp/RequestCellularService.lock
+QUEUE_FILE=/tmp/RequestCellularService.queue
+
+fct_debug()
+{
+  [ $DEBUG -eq 0 ] && return
+  local date="$(date '+%Y-%m-%d %H:%M:%S')"
+  local uptime="$(cat /proc/uptime | awk '{print $1}')"
+  echo "$(basename $0)[${date} ${uptime}] : ${*}"  >>$LOGFILE
+}	
+fct_get_json()
+{
+  #P1: json file
+  #P2: object path
+  #P3: variable name
+  local value
+  value=$(cat $1|jq $2|sed 's/"//g')
+  if [ "R${value}" = "R" ]||[ "${value}" = "null" ];then
+  	fct_exit 1 "Failed to get $2 from $1"
+  fi
+  eval "${3}=\${value}"
+}
+fct_get_flock()
+{
+	eval "exec ${WATCHDOG_LOCK_FD}>${WATCHDOG_LOCK_FILE}"
+	#flock -w 10 -x "${WATCHDOG_LOCK_FD}"
+	while true
+	do
+		flock -x "${WATCHDOG_LOCK_FD}"
+		if [ $? -eq 0 ];then
+		  break
+		fi
+	done
+}
+fct_release_flock()
+{
+  flock -u "${WATCHDOG_LOCK_FD}"
+  eval "exec ${WATCHDOG_LOCK_FD}>/dev/null"
+}
+fct_exit()
+{
+	#P1: result
+	#P2: reason
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\"
+}
+"
+	echo $output
+	
+	if [ $1 -ne 0 ];then
+		fct_debug "Return $1 - $2"
+	else
+		fct_debug "Return $1"
+	fi
+	exit 
+}
+fct_output()
+{
+	#P1: result
+	#P2: reason
+	#P3: output
+	#P4: property value
+	local output="
+{
+  \"result\": $1,
+	\"reason\": \"$2\",
+	\"FunctionResult\": {
+      $3
+	}
+}
+"
+	echo $output
+  exit 
+}
+
+
+fct_check_process()
+{ 
+  #P1: process name
+  pidof $1 &>/dev/null
+  if [ $? -ne 0 ];then
+  	if [ "$1" = "cfgmgr" ];then
+      fct_exit 1 "Database is not ready"
+    elif [ "$1" = "tr_agent" ];then
+      fct_exit 1 "tr_agent is not started, try again after successful WAN connection"
+    else
+      fct_exit 1 "Database is not ready"
+    fi
+  fi
+
+}
+fct_check_input_vlaue()
+{
+	#P1: Input value to be checked
+	#P2: parameter name
+  	[ "R$1" = "R" ] && fct_exit 1 "No $2 value assigned in input parameters"
+	echo "$1" |grep  -F '$(' &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+
+	echo "$1" |grep -F " " &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+	echo "$1" |grep  "[*?&|/\`\]" &>/dev/null
+	[ $? -eq 0 ] && fct_exit 1 "Wrong $2 value assigned"
+}	
+fct_check_input_parameter()
+{
+	#P1: json
+	#P2: Key
+	local value
+	value=$(echo "$1" |jq ".paralist[0].$2"|sed 's/"//g')
+	if [ "R$value" = "R" ] || [ "$value" = "null" ];then
+		fct_exit 1 "Invalid input parameter- $2"
+	fi
+	value=$(echo $value)
+	fct_check_input_vlaue "${value}" $2
+#	export ${2}=${value}
+#	eval ${2}=\'${value}\'
+	INPUT="${value}"
+}	
+		
+fct_add_request_to_queue()
+{
+	#P1: detach or attach
+	fct_get_flock
+	
+	#If same request is present in queue tail, return
+	if [ -f ${QUEUE_FILE} ];then
+		local last_request=$(cat ${QUEUE_FILE} |tail -n 1 )
+		if [ "R${last_request}" != "R" ] && [ "${last_request}" = "$1" ];then
+			fct_debug "Info: $1 request is already appended in queue, no need to add it again"
+			fct_release_flock
+			return
+		fi
+	fi
+	
+	echo "$1" >> ${QUEUE_FILE}
+	fsync ${QUEUE_FILE}
+	fct_debug "Info: Append request to queue file - $1"
+	local lines=$(cat ${QUEUE_FILE} |wc -l )
+	if [ ${lines} -eq 1 ];then
+		/sbin/start-stop-daemon -S -b -n "cell_utility.sh" -x /bin/bash -- -c "exec /bin/cell_utility.sh"
+		fct_debug "Info: Start cell utility"
+	elif [ ${lines} -gt 1 ];then
+		pidof cell_utility.sh &>/dev/null
+		if [ $? -ne 0 ];then
+			/sbin/start-stop-daemon -S -b -n "cell_utility.sh" -x /bin/bash -- -c "exec /bin/cell_utility.sh"
+			fct_debug "Info: Start cell utility"
+		fi
+	fi
+	fct_release_flock
+}			
+main()
+{
+	#P1: originator
+	#P2: input json
+	local nbr ParameterNamesNbr i ParameterNames instance first
+	
+	INPUT= && fct_check_input_parameter "$2" Action
+	Action="${INPUT}"
+	fct_debug "RequestCellularService is called - ${Action}"
+
+	type cell_utility.sh &>/dev/null
+	if [ $? -ne 0 ];then
+		fct_exit 1 "Fail to find cell utility"
+	fi
+
+
+	if [ "$Action" = "1" ];then
+		fct_add_request_to_queue attach
+	elif [ "$Action" = "2" ];then
+		fct_add_request_to_queue detach
+	else
+		fct_exit 1 "Invalid input parameter - Wrong value of Action"
+	fi
+
+	fct_exit 0 ""
+
+}
+###################
+set -o noglob
+main "$1" "$2"

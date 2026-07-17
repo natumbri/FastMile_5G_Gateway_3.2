@@ -1,0 +1,12 @@
+{
+	"model": {
+		"id": "evb6890v1_64_cpe",
+		"name": "evb6890v1_64_cpe"
+	},
+	"network": {
+		"lan": {
+			"device": "eth0",
+			"protocol": "static"
+		}
+	}
+} 

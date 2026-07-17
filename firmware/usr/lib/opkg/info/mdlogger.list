@@ -1,0 +1,4 @@
+/usr/bin/emdlogger1
+/etc/init.d/mdlogger
+/etc/config/mdlog
+/etc/hotplug.d/iface/96-mdlogger-iface

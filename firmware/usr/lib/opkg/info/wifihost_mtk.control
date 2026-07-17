@@ -1,0 +1,10 @@
+Package: wifihost_mtk
+Version: 2-2.0
+Depends: libc, wifihost
+Source: feeds/wifihost/wifihost_mtk
+SourceName: wifihost_mtk
+Section: Nokia
+SourceDateEpoch: 1653386319
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 178140
+Description:  wifihost_mtk

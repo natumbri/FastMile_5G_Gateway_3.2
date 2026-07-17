@@ -1,0 +1,10 @@
+Package: wanip
+Version: 1
+Depends: libc, rdkloggers
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_Tools_MT68XX/feeds/MW/HAL/wanip
+SourceName: wanip
+Section: nokia
+SourceDateEpoch: 1654244805
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 5035
+Description:  wan ip HAL support

@@ -1,0 +1,10 @@
+Package: power_daemon
+Version: 1.0.0-1
+Depends: libc
+Source: /ca_fwaci_repo/ca_fwaci/5GGW3-OMNI-1hg/BBD_SDK_MT68XX/feeds/mtk/system/power_daemon
+SourceName: power_daemon
+Section: MTK Properties
+SourceDateEpoch: 1649813324
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 1697
+Description:  power_daemon is the Deamon for MediaTek Power management module.

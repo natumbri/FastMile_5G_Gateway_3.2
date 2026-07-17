@@ -1,0 +1,10 @@
+Package: buildinfo
+Version: 2019-09-15
+Depends: libc
+Source: package/utils/buildinfo
+SourceName: buildinfo
+Section: libs
+SourceDateEpoch: 1660555160
+Architecture: aarch64_cortex-a55_neon-vfpv4
+Installed-Size: 372
+Description:  NSB Buildinfo

@@ -1,0 +1,5 @@
+/usr/bin/wifihostd
+/usr/bin/wlancli
+/lib/libwifimgrc.so
+/lib/libwldrv.so
+/lib/librpc_wldrv.so

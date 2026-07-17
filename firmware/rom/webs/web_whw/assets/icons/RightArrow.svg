@@ -1,0 +1,5 @@
+<svg width="112" height="9" viewBox="0 0 112 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="108.008" y1="1" x2="111.301" y2="4.29289" stroke="#DCDCDC" stroke-linecap="round"/>
+<line x1="0.5" y1="-0.5" x2="5.15685" y2="-0.5" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 107.301 8)" stroke="#DCDCDC" stroke-linecap="round"/>
+<path d="M0.5 4.5H111.5" stroke="#DCDCDC" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
