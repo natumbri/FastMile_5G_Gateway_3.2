@@ -1,7 +1,0 @@
-/etc/config/netagent
-/etc/init.d/mtk_netagent
-/usr/bin/mtk_ia
-/usr/bin/mtk_netagent
-/usr/bin/nettest.sh
-/usr/bin/mtk_deact_data_call
-/usr/bin/mtk_act_data_call

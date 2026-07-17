@@ -1,9 +1,0 @@
-/lib/modules/5.4.179/cls_route.ko
-/lib/modules/5.4.179/sch_tbf.ko
-/lib/modules/5.4.179/cls_tcindex.ko
-/etc/modules.d/70-sched-core
-/lib/modules/5.4.179/cls_matchall.ko
-/lib/modules/5.4.179/act_gact.ko
-/lib/modules/5.4.179/act_skbedit.ko
-/lib/modules/5.4.179/sch_hfsc.ko
-/lib/modules/5.4.179/cls_basic.ko

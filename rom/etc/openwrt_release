@@ -1,7 +1,0 @@
-DISTRIB_ID='OpenWrt'
-DISTRIB_RELEASE='21.02.2'
-DISTRIB_REVISION='r0+177-6368f25f9c'
-DISTRIB_TARGET='gem6xxx/evb6890v1_64_cpe_emmc'
-DISTRIB_ARCH='aarch64_cortex-a55_neon-vfpv4'
-DISTRIB_DESCRIPTION='OpenWrt 21.02.2 r16495-bf0c965af0'
-DISTRIB_TAINTS='no-all busybox override'

@@ -1,5 +1,0 @@
-/sbin/aee_core_forwarder
-/etc/init.d/aee_aed
-/lib/libaed.so
-/sbin/aee_aed
-/etc/config/aee

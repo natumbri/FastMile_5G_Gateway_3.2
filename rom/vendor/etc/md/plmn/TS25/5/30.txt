@@ -1,3 +1,0 @@
-53001,vodafone NZ,voda NZ
-53005,Spark NZ,Spark NZ
-53024,2degrees,2degrees

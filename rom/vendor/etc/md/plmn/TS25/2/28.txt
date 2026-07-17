@@ -1,3 +1,0 @@
-22801,Swisscom,Swisscom
-22802,Sunrise,Sunrise
-22803,Salt,Salt

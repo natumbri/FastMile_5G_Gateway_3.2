@@ -1,8 +1,0 @@
-/bin/ppp6-up
-/usr/bin/EthWanMgr
-/bin/dhcp.script
-/bin/ppp-up
-/bin/ppp6-down
-/bin/dhcpv6.script
-/bin/dhcp_detect.script
-/bin/ppp-down

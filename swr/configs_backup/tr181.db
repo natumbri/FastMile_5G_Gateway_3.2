@@ -1,8 +1,0 @@
-<?xml version="1.0"?>
-<TR-181 version="2.1">
-<attr>
-<Device.ManagementServer.ConnectionRequestURL dnoc="2"></Device.ManagementServer.ConnectionRequestURL>
-<Device.FaultMgmt.ExpeditedEvent.1. dnoc="2"></Device.FaultMgmt.ExpeditedEvent.1.>
-<Device.FaultMgmt.QueuedEvent.1. dnoc="1"></Device.FaultMgmt.QueuedEvent.1.>
-</attr>
-</TR-181>

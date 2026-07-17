@@ -1,9 +1,0 @@
-/usr/bin/mtk_wan_mipc.sh
-/usr/bin/mtk_usb_tether_off.sh
-/usr/bin/mtk_netdiag.sh
-/etc/default_apn.json
-/lib/netifd/proto/mipc.sh
-/usr/bin/mipc_wan_cli
-/usr/bin/mtk_usb_tether_on.sh
-/usr/bin/mtk_wan_eth1.sh
-/etc/init.d/telnetd

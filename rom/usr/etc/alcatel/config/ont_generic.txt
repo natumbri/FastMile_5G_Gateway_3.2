@@ -1,8 +1,0 @@
-VoIPProfileSigned~http://aur.alcatel.com/VoIPSchema/VoIPProfileSigned~PROPERTY_SET~NULL_NOT_ALLOWED~NONE~ ~0~1~1
-    VoIPProfile~http://aur.alcatel.com/VoIPSchema/VoIPProfile~PROPERTY_SET~NULL_NOT_ALLOWED~NONE~ ~0~1~1
-        ProfileFormat~http://aur.alcatel.com/VoIPSchema/ProfileFormat~UINT~NULL_ALLOWED~NONE~1,2~1~0~0
-        ONTGeneric~http://aur.alcatel.com/VoIPSchema/ONTGeneric~PROPERTY_SET~NULL_NOT_ALLOWED~NONE~ ~0~0~1
-            PowerSheddingDefault~http://aur.alcatel.com/VoIPSchema/PowerSheddingDefault~PROPERTY_SET~NULL_ALLOWED~NONE~ ~0~2~0
-               Interface~http://aur.alcatel.com/VoIPSchema/Interface~STRING~NULL_ALLOWED~NONE~ ~99~0~0
-               TimerValue~http://aur.alcatel.com/VoIPSchema/TimerValue~UINT~NULL_ALLOWED~NONE~0,4294967295~10~0~0
-    VoIPProfileSignature~http://aur.alcatel.com/VoIPSchema/VoIPProfileSignature~STRING~NULL_ALLOWED~NONE~ ~99~0~0               

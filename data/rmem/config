@@ -1,6 +1,0 @@
-s1000000
-n2
--*CFGDBG cfg_base_api.c cfg_getObj:*
--*CFGDBG cfg_base_api.c cfg_getNextObjInSubTree:*
--*cmd[uci show*
--*APP name:*StatMgr*

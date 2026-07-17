@@ -1,2 +1,0 @@
-Change Channel: node 1 28:74:F5:72:0A:AF from ch=11/20 to ch=11/20 @ Thu Nov  6 13:34:13
-Change Channel: node 1 28:74:F5:72:0A:AF from ch=161/80 to ch=161/80 @ Thu Nov  6 13:34:13

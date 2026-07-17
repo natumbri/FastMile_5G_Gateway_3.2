@@ -1,3 +1,0 @@
-#!/bin/sh
-
-sleep 30 && /usr/sbin/iptables -F

@@ -1,7 +1,0 @@
-/usr/bin/fm_gnss
-/usr/bin/mnld_test
-/etc/MNL_Config.xml
-/usr/lib/libgnsshal.so
-/usr/bin/mnld
-/etc/init.d/mnld
-/usr/bin/gpslog

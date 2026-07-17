@@ -1,3 +1,0 @@
-27801,vodafone MT,voda MT
-27821,go mobile,gomobile
-27877,Melita Mobile,Melita

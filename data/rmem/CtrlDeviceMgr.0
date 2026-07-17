@@ -1,7 +1,0 @@
-251106-12:32:33.097458 [CtrlDeviceMgr,info,6673] CtrlDeviceMgr success
-251106-12:32:33.102895 [CtrlDeviceMgr,info,6673] json_object_array_get_idx() arrayObject success. i = 0, name = /usr/lib/libledmgr.so
-251106-12:32:33.105129 [CtrlDeviceMgr,info,6673] load service library, library path is /usr/lib/libledmgr.so
-251106-12:32:33.119761 [CtrlDeviceMgr,info,6673] lib_symbol_load() arrayObject success. i = 0, name = /usr/lib/libledmgr.so
-251106-12:32:33.119812 [CtrlDeviceMgr,info,6673] json_object_array_get_idx() arrayObject success. i = 1, name = /usr/lib/libbuttonmgr.so
-251106-12:32:33.119832 [CtrlDeviceMgr,info,6673] load service library, library path is /usr/lib/libbuttonmgr.so
-251106-12:32:33.143513 [CtrlDeviceMgr,info,6673] lib_symbol_load() arrayObject success. i = 1, name = /usr/lib/libbuttonmgr.so

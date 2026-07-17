@@ -1,3 +1,0 @@
-24801,Telia,Telia
-24802,Elisa EE,ELISA
-24803,Tele2 EE,Tele2 EE

@@ -1,3 +1,0 @@
-28301,Beeline AM,Beeline
-28305,MTS ARM,MTS Arm
-28310,Ucom AM,Ucom

@@ -1,3 +1,0 @@
-60400,Orange MA,Orange
-60401,MOR IAM,IAM
-60402,inwi,inwi

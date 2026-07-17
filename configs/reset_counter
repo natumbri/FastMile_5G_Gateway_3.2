@@ -1,7 +1,0 @@
-ResetByButton=0
-ResetByWebGUI=2
-ResetByTr069=0
-ResetByWatchDog=0
-ResetByMobileApp=0
-ResetByOther=95
-ResetSum=97

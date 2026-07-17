@@ -1,3 +1,0 @@
-51502,Globe Telecom-PH,GLOBE
-51503,SMART,SMART
-51505,PH Sun Cellular,SUN

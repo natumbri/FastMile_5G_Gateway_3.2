@@ -1,4 +1,0 @@
-/etc/mosquitto/mosquitto.conf
-/usr/bin/mosquitto_passwd
-/usr/sbin/mosquitto
-/lib/upgrade/keep.d/mosquitto-ssl

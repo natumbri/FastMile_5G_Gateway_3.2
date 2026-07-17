@@ -1,2 +1,0 @@
-62901,Airtel,Airtel
-62910,COG MTN,MTN-CG

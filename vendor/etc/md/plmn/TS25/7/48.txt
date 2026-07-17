@@ -1,3 +1,0 @@
-74801,Antel,Antel
-74807,Movistar,Movistar
-74810,CLARO URUGUAY,CLARO UY

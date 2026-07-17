@@ -1,5 +1,0 @@
-
-config interface 'aee'
-	option mode '1'
-	option level '4'
-

@@ -1,4 +1,0 @@
-pre_ch_2g=11
-pre_bw_2g=1
-pre_ch_5g=161
-pre_bw_5g=3

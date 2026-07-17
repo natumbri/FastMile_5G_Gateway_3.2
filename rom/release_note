@@ -1,8 +1,0 @@
-ecd:
-- version: 1.6.24
-- revision: mm_1_6_24
-- branch: master
-- date: Thu Jun 16 19:18:28 UTC 2022
-- build variant: linux_arm64_musl_mtk_el_840_release
-- ecd NIL version: 6.0
-- commit: 71ad864713849a5351ee0457599c383dddb42af0
